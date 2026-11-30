@@ -43,11 +43,12 @@ function Splash({ onDone, shift }) {
 
   useEffect(() => {
     Animated.sequence([
-      Animated.timing(rise, { toValue: 1, duration: 700, easing: Easing.out(Easing.cubic), useNativeDriver: true }),
-      Animated.delay(150),
-      Animated.timing(drop, { toValue: 1, duration: 550, easing: Easing.in(Easing.quad), useNativeDriver: true }),
+      Animated.timing(rise, { toValue: 1, duration: 420, easing: Easing.out(Easing.cubic), useNativeDriver: true }),
+      Animated.delay(80),
+      Animated.timing(drop, { toValue: 1, duration: 340, easing: Easing.in(Easing.quad), useNativeDriver: true }),
     ]).start();
-    const timer = setTimeout(onDone, 2300);
+    // The mark settles at 840ms; hold it briefly, then move on.
+    const timer = setTimeout(onDone, 1300);
     return () => clearTimeout(timer);
   }, []);
 
