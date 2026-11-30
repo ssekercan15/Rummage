@@ -84,5 +84,5 @@ const styles = StyleSheet.create({
   rowCount: { fontSize: s(13), color: COLORS.muted },
   wide: { width: '100%', marginTop: s(4) },
   newRow: { flexDirection: 'row', gap: s(8), marginTop: s(4) },
-  input: { flex: 1, minWidth: 0, height: s(38), borderWidth: 1, borderColor: COLORS.paper, borderRadius: s(19), paddingHorizontal: s(14), fontFamily: FONTS.serif, fontSize: s(16), color: COLORS.paper },
+  input: { flex: 1, minWidth: 0, height: s(38), borderWidth: 1, borderColor: COLORS.paper, borderRadius: s(19), paddingHorizontal: s(14), fontFamily: FONTS.serif, fontSize: s(16), color: COLORS.paper, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
 });

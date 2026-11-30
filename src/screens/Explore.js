@@ -495,7 +495,8 @@ const styles = StyleSheet.create({
   profile: { position: 'absolute', left: s(337), top: s(71) },
   scrim: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 },
   searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(22), paddingRight: s(4), justifyContent: 'center', backgroundColor: COLORS.ink },
-  input: { fontFamily: FONTS.serif, fontSize: s(17), color: COLORS.soft, padding: 0 },
+  // Web only: drop the browser's blue focus ring; the pill border already frames the field.
+  input: { fontFamily: FONTS.serif, fontSize: s(17), color: COLORS.soft, padding: 0, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
   chips: { position: 'absolute', left: 0, right: 0, top: s(168), height: s(39) },
   chipsContent: { paddingHorizontal: s(30), gap: s(7) },
   chip: { height: s(39), borderWidth: 0.5, borderColor: COLORS.blue, borderRadius: s(31), flexDirection: 'row', gap: s(6), alignItems: 'center', justifyContent: 'center' },
@@ -508,7 +509,7 @@ const styles = StyleSheet.create({
   rangeTrack: { position: 'absolute', left: s(4), right: s(9), top: s(19.5), height: s(5), backgroundColor: '#4c4c4c' },
   rangeFill: { position: 'absolute', top: s(19.5), height: s(5), backgroundColor: COLORS.paper },
   yearBox: { position: 'absolute', left: s(28), top: s(142), width: s(82), height: s(41), borderWidth: 1, borderColor: '#414141', borderRadius: s(2), paddingHorizontal: s(11), justifyContent: 'center' },
-  yearInput: { fontFamily: FONTS.serifItalic, fontSize: s(17), color: COLORS.paper, padding: 0 },
+  yearInput: { fontFamily: FONTS.serifItalic, fontSize: s(17), color: COLORS.paper, padding: 0, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
   rangeKnob: { position: 'absolute', top: s(8.5), width: s(KNOB), height: s(KNOB), borderRadius: s(KNOB / 2), backgroundColor: COLORS.paper },
   mode: { position: 'absolute', top: s(25), height: s(38), borderWidth: 1, borderColor: COLORS.paper, borderRadius: s(10), alignItems: 'center', justifyContent: 'center' },
   bw: { left: s(17), width: s(52) },
