@@ -91,10 +91,11 @@ export function BottomNav({ active, onExplore, onArchive }) {
   const { insets } = useFit();
   return (
     <View style={[styles.nav, { bottom: Math.max(s(27), insets.bottom) }]}>
-      <Pressable style={[styles.navItem, { paddingLeft: s(25) }]} onPress={onExplore} accessibilityRole="button">
+      {/* Each label hugs its own end of the bar, so the space outside them matches. */}
+      <Pressable style={[styles.navItem, { alignItems: 'flex-start' }]} onPress={onExplore} accessibilityRole="button">
         <T style={[styles.navText, active === 'explore' && styles.navOn]}>Explore</T>
       </Pressable>
-      <Pressable style={[styles.navItem, { paddingLeft: s(30) }]} onPress={onArchive} accessibilityRole="button">
+      <Pressable style={[styles.navItem, { alignItems: 'flex-end' }]} onPress={onArchive} accessibilityRole="button">
         <T style={[styles.navText, active === 'archive' && styles.navOn]} numberOfLines={1}>My Archive</T>
       </Pressable>
     </View>
@@ -112,8 +113,8 @@ export const styles = StyleSheet.create({
   column: { gap: s(GRID_GAP) },
   add: { position: 'absolute', right: s(7), bottom: s(8), width: s(35), height: s(35), alignItems: 'center', justifyContent: 'center' },
   addPlus: { fontFamily: FONTS.serifBold, fontSize: s(40), lineHeight: s(40), marginTop: -s(3), color: COLORS.paper },
-  nav: { position: 'absolute', left: s(60), width: s(275), height: s(37), backgroundColor: 'rgba(0,0,0,0.73)', borderRadius: s(12), flexDirection: 'row' },
-  navItem: { width: s(137.5), alignItems: 'flex-start', justifyContent: 'center' },
+  nav: { position: 'absolute', left: s(60), width: s(275), height: s(37), backgroundColor: 'rgba(0,0,0,0.73)', borderRadius: s(12), flexDirection: 'row', paddingHorizontal: s(25) },
+  navItem: { flex: 1, justifyContent: 'center' },
   navText: { fontSize: s(19) },
   navOn: { color: COLORS.tan },
 });
