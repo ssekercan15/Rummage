@@ -317,6 +317,8 @@ export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, 
 
   const deferred = useDeferredValue(filters);
   const shown = useMemo(() => results(deferred), [deferred]);
+  // The grid's order, so a photo opened from it can swipe on to its neighbours.
+  const shownIds = useMemo(() => shown.map((p) => p.id), [shown]);
   // Download the photos just past the end of the grid before they're needed.
   useEffect(() => {
     const next = shown.slice(count, count + PREFETCH).map((p) => imageFor(p)?.uri).filter(Boolean);
@@ -393,7 +395,7 @@ export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, 
         initialNumToRender={12}
         maxToRenderPerBatch={16}
         windowSize={15}
-        renderItem={({ item }) => <PhotoTile photo={item} height={TILE} onPress={onOpenPhoto} />}
+        renderItem={({ item }) => <PhotoTile photo={item} height={TILE} onPress={(id) => onOpenPhoto(id, shownIds)} />}
         onEndReached={() => setCount((c) => Math.min(c + BATCH, shown.length))}
         onEndReachedThreshold={AHEAD}
         ListHeaderComponent={related && shown.length ? <T style={styles.related}>No exact matches for “{deferred.q.trim()}”. Showing related images.</T> : null}

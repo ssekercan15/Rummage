@@ -1,10 +1,26 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Dimensions, PanResponder, StyleSheet } from 'react-native';
 import { glide, SWEEP_IN } from './motion';
 import { COLORS } from './theme';
 
 const WIDTH = Dimensions.get('window').width;
 const START = 10; // px of sideways movement before the swipe takes over
+export const EDGE = 28; // px from the left edge: a swipe starting here always means back
+
+// A screen inside can claim sideways swipes for itself (the photo screen pages between
+// photos): it calls the context's setter with a function that gets the gesture and returns
+// true to keep it (null to stop). Swipes that start at the left edge always go back.
+export const SwipeClaim = createContext(null);
+
+// Swipes are measured from where the finger went down, recorded by each screen itself:
+// PanResponder's gestureState only fills in its start once a swipe is granted, and on the
+// web a mouse never resets it between swipes. Use trackStart(ref) as
+// onStartShouldSetPanResponderCapture, then swipeOf(event, ref.current) while moving.
+export const trackStart = (ref) => (e) => {
+  ref.current = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY };
+  return false;
+};
+export const swipeOf = (e, start) => ({ x0: start.x, y0: start.y, dx: e.nativeEvent.pageX - start.x, dy: e.nativeEvent.pageY - start.y });
 
 // A screen that sweeps in from the right when opened and can be swiped right to go
 // back. It tracks the finger exactly (no jump when the swipe starts), dims the screen
@@ -16,6 +32,9 @@ export default function SwipeBack({ enabled, sweepIn, onBack, backRef, pointerEv
   const enabledRef = useRef(enabled);
   const onBackRef = useRef(onBack);
   const leaving = useRef(false);
+  const claim = useRef(null);
+  const start = useRef({ x: 0, y: 0 });
+  const [setClaim] = useState(() => (fn) => { claim.current = fn; });
   useEffect(() => { enabledRef.current = enabled; onBackRef.current = onBack; });
 
   useEffect(() => {
@@ -46,7 +65,11 @@ export default function SwipeBack({ enabled, sweepIn, onBack, backRef, pointerEv
   // The refs below are read only inside gesture handlers, never while rendering.
   // eslint-disable-next-line react-hooks/refs
   const [pan] = useState(() => PanResponder.create({
-    onMoveShouldSetPanResponderCapture: (_, g) => enabledRef.current && !leaving.current && g.dx > START && g.dx > Math.abs(g.dy) * 2,
+    onStartShouldSetPanResponderCapture: trackStart(start),
+    onMoveShouldSetPanResponderCapture: (e) => {
+      const w = swipeOf(e, start.current);
+      return enabledRef.current && !leaving.current && w.dx > START && w.dx > Math.abs(w.dy) * 2 && (w.x0 < EDGE || !claim.current?.(w));
+    },
     onPanResponderGrant: () => x.stopAnimation(),
     onPanResponderMove: (_, g) => x.setValue(Math.max(0, g.dx - START)),
     onPanResponderRelease: (_, g) => release(g),
@@ -60,7 +83,7 @@ export default function SwipeBack({ enabled, sweepIn, onBack, backRef, pointerEv
       {/* Shade over the screen underneath, lifting as this one sweeps away */}
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, styles.dim, { opacity: sweepIn || enabled ? dim : 0 }]} />
       <Animated.View {...pan.panHandlers} pointerEvents={pointerEvents} style={[StyleSheet.absoluteFill, styles.screen, { transform: [{ translateX: x }] }]}>
-        {children}
+        <SwipeClaim.Provider value={setClaim}>{children}</SwipeClaim.Provider>
       </Animated.View>
     </>
   );

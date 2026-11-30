@@ -1,13 +1,35 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { Image } from 'expo-image';
-import { BackIcon, Masonry, PillButton } from '../components';
-import { SWEEP_IN } from '../motion';
-import { imageFor, largeImageFor, sameTimePeriod, similarSubject } from '../library';
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Animated, Dimensions, Linking, PanResponder, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
+import { glide, SWEEP_IN, SWEEP_OUT } from '../motion';
+import { byId, imageFor, sameTimePeriod, setFor, similarSubject } from '../library';
+import { EDGE, swipeOf, SwipeClaim, trackStart } from '../swipeBack';
 import { COLORS, FONTS, s, T, useFit } from '../theme';
 
 const BATCH = 12;
 const LINES = 4; // text blocks show this many lines until "More"
+const WIDTH = Dimensions.get('window').width;
+const START = 10; // px of sideways movement before a swipe takes over
+const HERO_W = 351;
+const HERO_H = 400;
+const HERO_GAP = 12;
+const MAX_DOTS = 7;
+
+// Dots under a set's image. Long sets show a sliding window of MAX_DOTS, with the
+// end dots smaller to say "there's more this way".
+function Dots({ count, index }) {
+  const first = count <= MAX_DOTS ? 0 : Math.min(Math.max(index - Math.floor(MAX_DOTS / 2), 0), count - MAX_DOTS);
+  const shown = Math.min(count, MAX_DOTS);
+  return (
+    <View style={styles.dots} accessibilityRole="text" accessibilityLabel={`${index + 1} of ${count} in this set`}>
+      {Array.from({ length: shown }, (_, k) => {
+        const i = first + k;
+        const edge = count > MAX_DOTS && ((k === 0 && first > 0) || (k === shown - 1 && first + shown < count));
+        return <View key={i} style={[styles.dot, i === index && styles.dotOn, edge && styles.dotSmall]} />;
+      })}
+    </View>
+  );
+}
 
 // A block of text that shows LINES lines, with More/Less once it runs longer.
 function Expandable({ label, text, children }) {
@@ -87,29 +109,145 @@ function Context({ photo, onSearch }) {
   );
 }
 
-export default function Photo({ photo, saved, onBack, onSave, onOpenPhoto, onSearch }) {
+// sequence: ids of the grid this photo was opened from, and at: its place there. Swiping
+// left or right moves along that grid (onMove(id, at)). When the photo is part of a set,
+// swiping on the image moves through the set first (onMove(id)), with dots underneath.
+export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOpenPhoto, onSearch, onMove }) {
   const { barShift } = useFit();
   const scroll = useRef(null);
-  const [tab, setTab] = useState(photo.year ? 'time' : 'subject');
-  const [count, setCount] = useState(BATCH);
+  const [chosenTab, setTab] = useState(photo.year ? 'time' : 'subject');
+  const tab = photo.year ? chosenTab : 'subject';
+  // How many related photos show; a new photo starts again from one batch.
+  const [shownCount, setShownCount] = useState({ id: photo.id, n: BATCH });
+  const count = shownCount.id === photo.id ? shownCount.n : BATCH;
+  const setCount = (change) => setShownCount((c) => ({ id: photo.id, n: typeof change === 'function' ? change(c.id === photo.id ? c.n : BATCH) : change }));
   useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [photo.id]);
 
-  // Work out the related photos only once the page has finished sweeping in,
-  // so that heavy work never makes the motion stutter.
-  const [ready, setReady] = useState(false);
+  const set = useMemo(() => setFor(photo), [photo]);
+  const setIndex = set ? set.indexOf(photo) : 0;
+  const step = s(HERO_W + HERO_GAP);
+  const [pageX] = useState(() => new Animated.Value(0)); // the whole page, between photos
+  const [trackX] = useState(() => new Animated.Value(-setIndex * step)); // the image row, within a set
+  const scrollY = useRef(0);
+  const rootY = useRef(0);
+  const rootRef = useRef(null);
+  const busy = useRef(false); // a move is animating; ignore new swipes until it lands
+  const entering = useRef(0); // the side the next photo slides in from (1 right, -1 left)
+  const gesture = useRef(null);
+  // Latest values, for the gesture handlers (which are made once).
+  const live = useRef({});
+  useLayoutEffect(() => { live.current = { photo, set, setIndex, sequence, at, onMove }; });
+
+  // A new photo: line its set's image row up, and slide the page in if it came from a swipe.
+  useLayoutEffect(() => {
+    trackX.setValue(-setIndex * step);
+    if (!entering.current) return;
+    pageX.setValue(entering.current * WIDTH);
+    entering.current = 0;
+    Animated.timing(pageX, { toValue: 0, ...SWEEP_IN }).start(() => { busy.current = false; });
+  }, [photo.id, setIndex, step, pageX, trackX]);
+
+  // The photo a swipe leads to: dir 1 is the next one (swiping left), -1 the one before.
+  const neighbour = (mode, dir) => {
+    const v = live.current;
+    if (mode === 'set') {
+      const p = v.set?.[v.setIndex + dir];
+      return p ? { id: p.id } : null;
+    }
+    const i = (v.at ?? -1) + dir;
+    const id = v.sequence?.[i];
+    return i >= 0 && id && id !== v.photo.id && byId.has(id) ? { id, at: i } : null;
+  };
+  // A swipe that starts on the image of a set moves through the set, until its end.
+  // w: a swipe from swipeOf, { x0, y0, dx, dy } measured from where the finger went down.
+  const inHero = (w) => {
+    const top = rootY.current + s(113) - scrollY.current;
+    return w.y0 >= top && w.y0 <= top + s(HERO_H);
+  };
+  const modeFor = (w) => {
+    const dir = w.dx < 0 ? 1 : -1;
+    if (live.current.set && inHero(w) && neighbour('set', dir)) return 'set';
+    return neighbour('page', dir) ? 'page' : null;
+  };
+
+  // Swiping right with nothing before this photo is left to the back swipe.
+  const setClaim = useContext(SwipeClaim);
+  useEffect(() => {
+    if (!setClaim) return undefined;
+    // Mid-move, keep the swipe too (it's ignored), so a quick second swipe never turns into "back".
+    setClaim((w) => w.x0 >= EDGE && (busy.current || modeFor(w) !== null));
+    return () => setClaim(null);
+  });
+
+  const finish = (e, g) => {
+    const { mode, dir, blocked } = gesture.current || {};
+    gesture.current = null;
+    if (!mode) return;
+    const travel = -(swipeOf(e, start.current).dx + g.vx * 180) * dir; // how far toward the neighbour, counting a flick
+    const target = !blocked && travel > (mode === 'set' ? step : WIDTH) * 0.3 ? neighbour(mode, dir) : null;
+    if (mode === 'set') {
+      const base = -live.current.setIndex * step;
+      if (!target) { Animated.spring(trackX, { toValue: base, ...glide(g.vx) }).start(); return; }
+      busy.current = true;
+      Animated.timing(trackX, { toValue: base - dir * step, ...SWEEP_IN }).start(() => {
+        busy.current = false;
+        live.current.onMove(target.id);
+      });
+      return;
+    }
+    if (!target) { Animated.spring(pageX, { toValue: 0, ...glide(g.vx) }).start(); return; }
+    busy.current = true;
+    Animated.timing(pageX, { toValue: -dir * WIDTH, ...SWEEP_OUT }).start(() => {
+      entering.current = dir;
+      live.current.onMove(target.id, target.at);
+    });
+  };
+
+  const start = useRef({ x: 0, y: 0 });
+  // The refs below are read only inside gesture handlers, never while rendering.
+  // eslint-disable-next-line react-hooks/refs
+  const [pan] = useState(() => PanResponder.create({
+    onStartShouldSetPanResponderCapture: trackStart(start),
+    onMoveShouldSetPanResponderCapture: (e) => {
+      const w = swipeOf(e, start.current);
+      if (busy.current || Math.abs(w.dx) <= START || Math.abs(w.dx) < Math.abs(w.dy) * 2) return false;
+      if (w.dx > 0 && w.x0 < EDGE) return false; // from the left edge: back
+      const mode = modeFor(w);
+      if (w.dx > 0 && !mode) return false; // nothing before this photo: back
+      // Nothing after it: still follow the finger a little, then glide back.
+      gesture.current = { mode: mode || 'page', dir: w.dx < 0 ? 1 : -1, blocked: !mode };
+      return true;
+    },
+    onPanResponderGrant: () => { pageX.stopAnimation(); trackX.stopAnimation(); },
+    onPanResponderMove: (e) => {
+      const { mode, blocked } = gesture.current || {};
+      const moved = swipeOf(e, start.current).dx;
+      const dx = (moved - Math.sign(moved) * START) * (blocked ? 0.25 : 1);
+      if (mode === 'set') trackX.setValue(-live.current.setIndex * step + dx);
+      else pageX.setValue(dx);
+    },
+    onPanResponderRelease: (e, g) => finish(e, g),
+    onPanResponderTerminate: (e, g) => finish(e, g),
+  }));
+
+  // Work out the related photos only once the page has finished sweeping in (also after
+  // each swipe to another photo), so that heavy work never makes the motion stutter.
+  const [readyId, setReadyId] = useState(null);
+  const ready = readyId === photo.id;
   useEffect(() => {
     // Wait out the sweep-in, then use the next idle moment. (InteractionManager is gone from
     // React Native; requestIdleCallback is its replacement where available.)
     let idle = null;
+    const done = () => setReadyId(photo.id);
     const timer = setTimeout(() => {
-      if (typeof requestIdleCallback === 'function') idle = requestIdleCallback(() => setReady(true), { timeout: 300 });
-      else setReady(true);
-    }, SWEEP_IN.duration);
+      if (typeof requestIdleCallback === 'function') idle = requestIdleCallback(done, { timeout: 300 });
+      else done();
+    }, SWEEP_IN.duration + 60);
     return () => {
       clearTimeout(timer);
       if (idle !== null && typeof cancelIdleCallback === 'function') cancelIdleCallback(idle);
     };
-  }, []);
+  }, [photo.id]);
   const matches = useMemo(() => (!ready ? [] : tab === 'time' ? sameTimePeriod(photo) : similarSubject(photo)), [ready, photo, tab]);
   const meta = [photo.dateText || photo.year, photo.who].filter(Boolean).join(' · ');
 
@@ -118,15 +256,30 @@ export default function Photo({ photo, saved, onBack, onSave, onOpenPhoto, onSea
     setCount(BATCH);
   };
   const loadMoreNearEnd = ({ nativeEvent: { contentOffset, contentSize, layoutMeasurement } }) => {
+    scrollY.current = contentOffset.y;
     if (contentOffset.y + layoutMeasurement.height > contentSize.height - s(500)) {
       setCount((c) => Math.min(c + BATCH, matches.length));
     }
   };
 
   return (
-    <View style={[styles.root, { top: 0 - s(barShift) }]}>
-      <ScrollView ref={scroll} style={styles.scroll} showsVerticalScrollIndicator={false} onScroll={loadMoreNearEnd} scrollEventThrottle={200}>
-        <Image source={largeImageFor(photo)} placeholder={imageFor(photo)} placeholderContentFit="cover" style={styles.hero} contentFit="cover" recyclingKey={photo.id} transition={200} accessibilityLabel={photo.title} />
+    <View ref={rootRef} {...pan.panHandlers} style={[styles.root, { top: 0 - s(barShift) }]}
+      onLayout={() => rootRef.current?.measureInWindow?.((x, y) => { rootY.current = y; })}>
+      <Animated.View style={[StyleSheet.absoluteFill, { transform: [{ translateX: pageX }] }]}>
+      <ScrollView ref={scroll} style={styles.scroll} showsVerticalScrollIndicator={false} onScroll={loadMoreNearEnd} scrollEventThrottle={16}>
+        <View style={styles.heroBox}>
+          <Animated.View style={[styles.track, { transform: [{ translateX: trackX }] }]}>
+            {(set || [photo]).map((p, i) => (
+              <View key={p.id} style={styles.heroSlot}>
+                {/* Only this image and its neighbours load; the rest of a long set waits. */}
+                {Math.abs(i - setIndex) <= 1 && (
+                  <ArchiveImage photo={p} prefer="large" placeholder={imageFor(p)} placeholderContentFit="cover" style={styles.hero} transition={200} accessibilityLabel={p.title} />
+                )}
+              </View>
+            ))}
+          </Animated.View>
+        </View>
+        {set && <Dots count={set.length} index={setIndex} />}
         <View style={styles.info}>
           <T style={styles.title}>{photo.title}</T>
           <T style={styles.meta}>{meta}</T>
@@ -149,6 +302,7 @@ export default function Photo({ photo, saved, onBack, onSave, onOpenPhoto, onSea
         </View>
         <Masonry photos={matches.slice(0, count)} onPress={onOpenPhoto} />
       </ScrollView>
+      </Animated.View>
       <View style={styles.bar}>
         <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}><BackIcon /></Pressable>
         {/* Outline until the photo is in a folder, then blue */}
@@ -163,7 +317,14 @@ const styles = StyleSheet.create({
   scroll: { position: 'absolute', left: 0, right: 0, top: s(113), bottom: 0 },
   bar: { position: 'absolute', left: s(21), right: s(21), top: s(59), height: s(38), flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   back: { width: s(38), height: s(38), marginLeft: -s(7), alignItems: 'center', justifyContent: 'center' },
-  hero: { width: s(351), height: s(400), marginHorizontal: s(21), backgroundColor: COLORS.tile, borderRadius: s(1) },
+  heroBox: { width: s(HERO_W), height: s(HERO_H), marginHorizontal: s(21), overflow: 'hidden', borderRadius: s(1) },
+  track: { flexDirection: 'row', gap: s(HERO_GAP) },
+  heroSlot: { width: s(HERO_W), height: s(HERO_H), backgroundColor: COLORS.tile },
+  hero: { width: s(HERO_W), height: s(HERO_H) },
+  dots: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: s(7), marginTop: s(12) },
+  dot: { width: s(7), height: s(7), borderRadius: s(3.5), backgroundColor: '#555' },
+  dotOn: { backgroundColor: COLORS.paper },
+  dotSmall: { width: s(4.5), height: s(4.5), borderRadius: s(2.25) },
   info: { paddingTop: s(16), paddingHorizontal: s(21) },
   title: { fontFamily: FONTS.serifBold, fontSize: s(23), lineHeight: s(28) },
   meta: { marginTop: s(4), marginBottom: s(4), fontSize: s(14), color: COLORS.muted },

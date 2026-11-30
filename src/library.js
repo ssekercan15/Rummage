@@ -256,3 +256,37 @@ export function shuffledMix(reason, random = Math.random) {
   }
   return order;
 }
+
+// Sets: photos that belong together, swiped through on the photo screen with dots underneath.
+//   - pages of the same book (archives.design pages, ordered by page number)
+//   - prints and pages gathered in one Public Domain Image Archive collection
+//   - several photos of one museum object (Index of Medieval Art records with the same
+//     title, place and date whose catalogue numbers sit close together)
+const SETS = (() => {
+  const groups = new Map();
+  const add = (key, p) => { if (!groups.has(key)) groups.set(key, []); groups.get(key).push(p); };
+  const pageOf = (p) => Number((p.title.match(/page\s*(\d+)/i) || [])[1]) || 0;
+  LIB.forEach((p) => {
+    if (p.id.startsWith('ad-')) add(`book:${p.title.replace(/[,:;]?\s*page\s*\d+.*$/i, '')}`, p);
+    else if (p.id.startsWith('pd-') && p.ctx?.coll?.name) add(`coll:${p.ctx.coll.name}`, p);
+    else if (p.id.startsWith('ix-')) add(`obj:${p.title}|${p.ctx?.place}|${p.dateText}`, p);
+  });
+  const sets = new Map();
+  groups.forEach((list, key) => {
+    let runs = [list];
+    if (key.startsWith('book:')) list.sort((a, b) => pageOf(a) - pageOf(b));
+    if (key.startsWith('obj:')) {
+      // Same title, place and date can still be different objects; photos of one object
+      // were catalogued together, so split wherever the numbers jump.
+      const num = (p) => Number(p.id.replace(/\D/g, ''));
+      list.sort((a, b) => num(a) - num(b));
+      runs = [];
+      list.forEach((p, i) => (i && num(p) - num(list[i - 1]) <= 30 ? runs[runs.length - 1].push(p) : runs.push([p])));
+    }
+    runs.filter((r) => r.length > 1).forEach((r) => r.forEach((p) => sets.set(p.id, r)));
+  });
+  return sets;
+})();
+
+// The set a photo belongs to (in order), or null when it stands alone.
+export const setFor = (photo) => SETS.get(photo.id) || null;

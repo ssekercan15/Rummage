@@ -55,9 +55,16 @@ function Rummage({ savedProfile, savedFolders }) {
       return next;
     });
   };
-  const openPhoto = (id) => {
+  // list: ids of the grid the photo was tapped in, so the photo screen can swipe along it.
+  const openPhoto = (id, list) => {
     updateProfile((p) => recordOpen(p, byId.get(id)));
-    push({ name: 'photo', id });
+    const at = list ? list.indexOf(id) : -1;
+    push({ name: 'photo', id, list: at >= 0 ? list : null, at: at >= 0 ? at : null });
+  };
+  // Swiping on the photo screen swaps the photo in place; at changes only when moving along the grid.
+  const movePhoto = (id, at) => {
+    updateProfile((p) => recordOpen(p, byId.get(id)));
+    setStack((st) => [...st.slice(0, -1), { ...st[st.length - 1], id, at: at ?? st[st.length - 1].at }]);
   };
   const startOver = () => {
     clearProfile();
@@ -153,7 +160,7 @@ function Rummage({ savedProfile, savedFolders }) {
             <Collection collection={collections[entry.index]} onBack={goBack} onOpenPhoto={openPhoto} onAdd={(id) => toggleSaved(entry.index, id)} />
           )}
           {entry.name === 'photo' && (
-            <Photo photo={byId.get(entry.id)} saved={collections.some((c) => c.photos.includes(entry.id))} onBack={goBack} onSave={() => setSheet({ photoId: entry.id })} onOpenPhoto={openPhoto} onSearch={searchFor} />
+            <Photo photo={byId.get(entry.id)} sequence={entry.list} at={entry.at} onMove={movePhoto} saved={collections.some((c) => c.photos.includes(entry.id))} onBack={goBack} onSave={() => setSheet({ photoId: entry.id })} onOpenPhoto={openPhoto} onSearch={searchFor} />
           )}
         </SwipeBack>
       ))}

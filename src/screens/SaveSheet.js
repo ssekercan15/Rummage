@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
-import { Image } from 'expo-image';
-import { PillButton } from '../components';
-import { byId, imageFor } from '../library';
+import { ArchiveImage, PillButton } from '../components';
+import { byId } from '../library';
 import BottomSheet from '../sheet';
 import { COLORS, FONTS, s, T } from '../theme';
 
@@ -34,7 +33,7 @@ export default function SaveSheet({ photoId, collections, onToggle, onCreate, on
               const thumb = byId.get(c.photos[0]);
               return (
                 <View key={c.name} style={styles.row}>
-                  {thumb ? <Image source={imageFor(thumb)} style={styles.thumb} contentFit="cover" /> : <View style={styles.thumb} />}
+                  {thumb ? <ArchiveImage photo={thumb} style={styles.thumb} /> : <View style={styles.thumb} />}
                   <View style={styles.rowText}>
                     <T style={styles.rowName} numberOfLines={1}>{c.name}</T>
                     <T style={styles.rowCount}>{c.photos.length} image{c.photos.length === 1 ? '' : 's'}</T>

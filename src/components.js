@@ -2,8 +2,33 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { Image } from 'expo-image';
 import Svg, { Circle, Defs, LinearGradient, Path, Stop } from 'react-native-svg';
 import { MARK_OVER, MARK_UNDER } from './data/icons';
-import { imageFor } from './library';
+import { useState } from 'react';
+import { imageFor, largeImageFor } from './library';
 import { COLORS, FONTS, GRID_GAP, GRID_GUTTER, s, T, TILE, useFit } from './theme';
+
+// A photo from an archive's image server. Servers sometimes fail one image size but serve
+// the other (or fail now and then), so on an error this tries the photo's other size before
+// giving up; if every size fails it says so instead of leaving a blank grey square.
+// prefer: 'small' for grids and thumbnails, 'large' for the photo screen.
+export function ArchiveImage({ photo, prefer = 'small', style, ...rest }) {
+  const small = imageFor(photo);
+  const large = largeImageFor(photo);
+  const sources = (prefer === 'large' ? [large, small] : [small, large])
+    .filter((src, i, all) => src && all.findIndex((o) => (o?.uri ?? o) === (src?.uri ?? src)) === i);
+  const [failed, setFailed] = useState({ id: photo.id, count: 0 });
+  const tries = failed.id === photo.id ? failed.count : 0; // a new photo starts over
+  if (tries >= sources.length) {
+    return (
+      <View style={[style, styles.missing]} accessibilityLabel={`${photo.title} (image unavailable)`}>
+        <T style={styles.missingText}>Image unavailable</T>
+      </View>
+    );
+  }
+  return (
+    <Image key={tries} source={sources[tries]} style={style} contentFit="cover" recyclingKey={`${photo.id}-${tries}`}
+      onError={() => setFailed({ id: photo.id, count: tries + 1 })} {...rest} />
+  );
+}
 
 function Gradients() {
   return (
@@ -64,7 +89,7 @@ function AddButton({ onPress, label }) {
 export function PhotoTile({ photo, height, onPress, onAdd }) {
   return (
     <Pressable onPress={() => onPress(photo.id)} accessibilityRole="imagebutton" accessibilityLabel={photo.title} style={[styles.tile, { height: s(height) }]}>
-      <Image source={imageFor(photo)} style={styles.fillImage} contentFit="cover" recyclingKey={photo.id} transition={150} />
+      <ArchiveImage photo={photo} style={styles.fillImage} transition={150} />
       {onAdd && <AddButton onPress={() => onAdd(photo.id)} label={`Add ${photo.title} to this folder`} />}
     </Pressable>
   );
@@ -73,14 +98,17 @@ export function PhotoTile({ photo, height, onPress, onAdd }) {
 // Masonry heights from the Figma frames (drawn for 168pt-wide tiles), scaled to today's tile width.
 const HEIGHTS = [[220, 160, 240], [150, 250, 200]].map((col) => col.map((h) => (h * TILE) / 168));
 
+// onPress(id, ids): ids is this grid's order, so the photo screen can swipe along it.
 export function Masonry({ photos, onPress, onAdd, style }) {
+  const ids = photos.map((p) => p.id);
+  const open = (id) => onPress(id, ids);
   const cols = [[], []];
   photos.forEach((p, i) => cols[i % 2].push(p));
   return (
     <View style={[styles.masonry, style]}>
       {cols.map((col, c) => (
         <View key={c} style={styles.column}>
-          {col.map((p, i) => <PhotoTile key={p.id} photo={p} height={HEIGHTS[c][i % 3]} onPress={onPress} onAdd={onAdd} />)}
+          {col.map((p, i) => <PhotoTile key={p.id} photo={p} height={HEIGHTS[c][i % 3]} onPress={open} onAdd={onAdd} />)}
         </View>
       ))}
     </View>
@@ -108,6 +136,8 @@ export const styles = StyleSheet.create({
   pillOn: { backgroundColor: COLORS.blue, borderColor: COLORS.paper },
   pillText: { fontSize: s(19) },
   fillImage: { width: '100%', height: '100%' },
+  missing: { backgroundColor: COLORS.tile, alignItems: 'center', justifyContent: 'center', padding: s(8) },
+  missingText: { fontFamily: FONTS.sans, fontSize: s(12), color: COLORS.muted, textAlign: 'center' },
   tile: { width: s(TILE), backgroundColor: COLORS.tile, borderRadius: s(1), overflow: 'hidden' },
   masonry: { flexDirection: 'row', gap: s(GRID_GAP), paddingHorizontal: s(GRID_GUTTER), paddingBottom: s(130), alignItems: 'flex-start' },
   column: { gap: s(GRID_GAP) },

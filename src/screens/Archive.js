@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Animated, Dimensions, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
-import { Image } from 'expo-image';
-import { BackIcon, Masonry, PillButton } from '../components';
-import { byId, imageFor, suggestionsFor } from '../library';
+import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
+import { byId, suggestionsFor } from '../library';
 import { NATIVE, SWEEP_IN } from '../motion';
 import { COLORS, FONTS, s, T, useFit } from '../theme';
 
@@ -15,9 +14,9 @@ function Card({ collection, onPress }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" style={styles.card}>
       <View style={styles.cover}>
-        {covers[0] && <Image source={imageFor(covers[0])} style={styles.coverMain} contentFit="cover" />}
+        {covers[0] && <ArchiveImage photo={covers[0]} style={styles.coverMain} />}
         <View style={styles.coverSide}>
-          {covers.slice(1).map((p) => <Image key={p.id} source={imageFor(p)} style={styles.coverSmall} contentFit="cover" />)}
+          {covers.slice(1).map((p) => <ArchiveImage key={p.id} photo={p} style={styles.coverSmall} />)}
         </View>
       </View>
       <T style={styles.cardName}>{collection.name}</T>
