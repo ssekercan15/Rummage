@@ -182,7 +182,9 @@ export function makeSearch(lib) {
     add(raw, 1);
     // Short words ("car", "cat") only match whole words: as prefixes or near-spellings they hit too much.
     if (raw.length >= 4) vocab.forEach((t) => { if (t.length > raw.length && t.startsWith(raw)) add(t, 0.75); });
-    if (raw.length >= 5) {
+    // Near-spellings only stand in for words the library doesn't have: a real word like
+    // "skating" shouldn't also pull in its one-letter neighbour "seating".
+    if (raw.length >= 5 && !df.has(s) && !df.has(raw)) {
       const max = raw.length >= 8 ? 2 : 1;
       vocab.forEach((t) => { if (!out.has(t) && t[0] === s[0] && within(s, t, max)) add(t, 0.6); });
     }
