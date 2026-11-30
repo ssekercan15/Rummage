@@ -94,8 +94,8 @@ export function BottomNav({ active, onExplore, onArchive }) {
       <Pressable style={[styles.navItem, { paddingLeft: s(25) }]} onPress={onExplore} accessibilityRole="button">
         <T style={[styles.navText, active === 'explore' && styles.navOn]}>Explore</T>
       </Pressable>
-      <Pressable style={[styles.navItem, { paddingLeft: s(42) }]} onPress={onArchive} accessibilityRole="button">
-        <T style={[styles.navText, active === 'archive' && styles.navOn]}>Archive</T>
+      <Pressable style={[styles.navItem, { paddingLeft: s(30) }]} onPress={onArchive} accessibilityRole="button">
+        <T style={[styles.navText, active === 'archive' && styles.navOn]} numberOfLines={1}>My Archive</T>
       </Pressable>
     </View>
   );
