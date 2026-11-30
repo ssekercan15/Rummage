@@ -118,6 +118,8 @@ const FIELDS = [
   // [weight, how to read it from a photo]
   [3, (p) => p.title],
   [3, (p) => (p.ctx && p.ctx.subjects || []).join(' ')],
+  // What is visible in the picture, tagged by looking at it (source/tag_images.py)
+  [2.5, (p) => (p.seen || []).join(' ')],
   [2, (p) => [p.who, p.cat, p.ctx && p.ctx.place, p.ctx && p.ctx.medium].join(' ')],
   [1, (p) => p.source],
   [0.6, (p) => p.ctx && p.ctx.about],
