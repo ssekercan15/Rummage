@@ -2258,7 +2258,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "500–699"
+"dateText": "500–699",
+"seen": [
+"textile",
+"fabric",
+"silk",
+"fragment",
+"woven",
+"blue",
+"gold",
+"pattern",
+"ornament",
+"floral pattern",
+"torn",
+"medieval",
+"figures",
+"border",
+"cream",
+"panel",
+"tapestry",
+"old cloth"
+]
 },
 {
 "id": "ch-2e6fd8e9",
@@ -2427,7 +2447,24 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "500–699"
+"dateText": "500–699",
+"seen": [
+"embroidery",
+"embroidered panel",
+"gold thread",
+"saint",
+"halo",
+"horse",
+"rider",
+"religious",
+"textile",
+"gold",
+"blue",
+"fabric",
+"animal",
+"panel",
+"icon"
+]
 },
 {
 "id": "ad-61fec5f6",
@@ -2463,7 +2500,23 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"seen": [
+"printed page",
+"book page",
+"typeface",
+"type specimen",
+"typography",
+"text",
+"letters",
+"numbers",
+"black and white",
+"printing",
+"paper",
+"book",
+"old print",
+"specimen page"
+]
 },
 {
 "id": "pd-e9e65996",
@@ -3116,7 +3169,25 @@
 },
 "credit": "Grace Rainey Rogers Fund"
 },
-"dateText": "900–999"
+"dateText": "900–999",
+"seen": [
+"cross",
+"pectoral cross",
+"gold",
+"enamel",
+"jewelry",
+"crucifix",
+"figure",
+"medallions",
+"metalwork",
+"religious",
+"reliquary",
+"glass",
+"silver",
+"ornament",
+"ornate",
+"dark background"
+]
 },
 {
 "id": "ch-93d7d670",
@@ -3284,7 +3355,25 @@
 },
 "credit": "Edward L. Whittemore Fund"
 },
-"dateText": "1200–1249"
+"dateText": "1200–1249",
+"seen": [
+"incense burner",
+"censer",
+"bronze",
+"metal",
+"vessel",
+"tripod",
+"feet",
+"openwork",
+"cylinder",
+"decorative",
+"pattern",
+"ornament",
+"lid",
+"metalwork",
+"bowl",
+"handle"
+]
 },
 {
 "id": "ch-43e551a6",
@@ -12062,7 +12151,25 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "1330–1340"
+"dateText": "1330–1340",
+"seen": [
+"wood carving",
+"carved panel",
+"wood",
+"panel",
+"choir stall",
+"pair",
+"relief",
+"figures",
+"carved figures",
+"robes",
+"tracery",
+"gothic",
+"medieval",
+"dark wood",
+"arch",
+"canopy"
+]
 },
 {
 "id": "ch-6e57e2f5",
@@ -12216,7 +12323,24 @@
 },
 "credit": "General Income Fund"
 },
-"dateText": "1170–1180"
+"dateText": "1170–1180",
+"seen": [
+"statue",
+"sculpture",
+"stone",
+"apostle",
+"bearded man",
+"robe",
+"standing figure",
+"book",
+"drapery",
+"column figure",
+"gray",
+"religious",
+"carved",
+"medieval",
+"man"
+]
 },
 {
 "id": "ad-3dd3335e",
@@ -12382,7 +12506,23 @@
 },
 "credit": "Andrew R. and Martha Holden Jennings Fund"
 },
-"dateText": "1225–1249"
+"dateText": "1225–1249",
+"seen": [
+"sculpture",
+"statue",
+"stone",
+"figure",
+"bearded man",
+"robe",
+"hands",
+"fragment",
+"carved stone",
+"headdress",
+"gray",
+"religious",
+"effigy",
+"man"
+]
 },
 {
 "id": "ch-e84c345c",
@@ -12711,7 +12851,27 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "1100–1120"
+"dateText": "1100–1120",
+"seen": [
+"capital",
+"stone carving",
+"carved stone",
+"relief",
+"sculpture",
+"architecture",
+"two figures",
+"woman",
+"man",
+"veil",
+"beard",
+"volute",
+"scroll",
+"fragment",
+"stone",
+"gray",
+"column top",
+"religious"
+]
 },
 {
 "id": "ad-9e8ae063",
@@ -13223,7 +13383,25 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "1125–1149"
+"dateText": "1125–1149",
+"seen": [
+"capital",
+"stone carving",
+"sculpture",
+"lion",
+"lions",
+"man",
+"seated man",
+"beard",
+"relief",
+"architecture",
+"stone",
+"carved figure",
+"column",
+"pedestal",
+"gray",
+"animal"
+]
 },
 {
 "id": "ad-a2a37a13",
@@ -13380,7 +13558,25 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "1370–1380"
+"dateText": "1370–1380",
+"seen": [
+"statue",
+"sculpture",
+"painted wood",
+"woman",
+"child",
+"robe",
+"mother and child",
+"standing figure",
+"veil",
+"white",
+"red",
+"blue",
+"religious",
+"carved",
+"wooden figure",
+"base"
+]
 },
 {
 "id": "ad-684e5103",
@@ -13538,7 +13734,24 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "ca. 1385–1385"
+"dateText": "ca. 1385–1385",
+"seen": [
+"statue",
+"sculpture",
+"stone",
+"woman",
+"child",
+"mother and child",
+"robe",
+"veil",
+"standing figure",
+"pale",
+"gray",
+"religious",
+"drapery",
+"long hair",
+"base"
+]
 },
 {
 "id": "ch-67316faf",
@@ -13694,7 +13907,23 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "ca. 1395–1395"
+"dateText": "ca. 1395–1395",
+"seen": [
+"statue",
+"sculpture",
+"stone",
+"woman",
+"crown",
+"robe",
+"veil",
+"standing figure",
+"hands",
+"drapery",
+"gray",
+"religious",
+"crowned figure",
+"medieval"
+]
 },
 {
 "id": "ch-8e6a0114",
@@ -13852,7 +14081,23 @@
 },
 "credit": "Bequest of John L. Severance"
 },
-"dateText": "1340–1360"
+"dateText": "1340–1360",
+"seen": [
+"statue",
+"sculpture",
+"ivory",
+"white",
+"woman",
+"child",
+"crown",
+"robe",
+"mother and child",
+"standing figure",
+"drapery",
+"religious",
+"base",
+"carved"
+]
 },
 {
 "id": "ch-d9f01560",
@@ -14009,7 +14254,24 @@
 },
 "credit": "Leonard C. Hanna Jr. Fund"
 },
-"dateText": "1325–1349"
+"dateText": "1325–1349",
+"seen": [
+"statue",
+"sculpture",
+"ivory",
+"white",
+"woman",
+"child",
+"mother and child",
+"robe",
+"drapery",
+"base",
+"standing figure",
+"religious",
+"carved",
+"long hair",
+"pale"
+]
 },
 {
 "id": "ad-d54f468d",
@@ -14162,7 +14424,24 @@
 },
 "credit": "The Mary Spedding Milliken Memorial Collection, Gift of William Mathewson Milliken"
 },
-"dateText": "ca. 1330–1330"
+"dateText": "ca. 1330–1330",
+"seen": [
+"statue",
+"sculpture",
+"painted",
+"woman",
+"child",
+"robe",
+"mother and child",
+"red",
+"blue",
+"teal",
+"veil",
+"religious",
+"wooden figure",
+"standing figure",
+"colored"
+]
 },
 {
 "id": "ch-c8c00df5",
@@ -14325,7 +14604,21 @@
 },
 "credit": "Charles W. Harkness Endowment Fund"
 },
-"dateText": "1300–1399"
+"dateText": "1300–1399",
+"seen": [
+"sculpture",
+"child",
+"boy",
+"stone",
+"figure",
+"robe",
+"seated figure",
+"gray",
+"sleeves",
+"statue",
+"small figure",
+"carved"
+]
 },
 {
 "id": "ch-9691a287",
@@ -14489,7 +14782,23 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1340–1360"
+"dateText": "1340–1360",
+"seen": [
+"angel",
+"sculpture",
+"ivory",
+"scroll",
+"kneeling",
+"figure",
+"wings",
+"robe",
+"white",
+"drapery",
+"curly hair",
+"religious",
+"carved",
+"holding scroll"
+]
 },
 {
 "id": "ch-94597e0c",
@@ -14996,7 +15305,22 @@
 },
 "credit": "Gift of Mr. and Mrs. Severance A. Millikin"
 },
-"dateText": "1240–1260"
+"dateText": "1240–1260",
+"seen": [
+"sculpture",
+"wood",
+"wooden figure",
+"man",
+"hood",
+"robe",
+"hands",
+"standing figure",
+"statue",
+"gray",
+"religious",
+"carved",
+"thin"
+]
 },
 {
 "id": "ch-ea0addda",
@@ -15153,7 +15477,24 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "ca. 1405–1405"
+"dateText": "ca. 1405–1405",
+"seen": [
+"sculpture",
+"statue",
+"painted wood",
+"red",
+"robe",
+"man",
+"hands clasped",
+"praying",
+"drapery",
+"standing figure",
+"wavy hair",
+"religious",
+"pale",
+"gold",
+"base"
+]
 },
 {
 "id": "ch-7de47dbc",
@@ -15476,7 +15817,24 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1325–1349"
+"dateText": "1325–1349",
+"seen": [
+"head",
+"sculpture",
+"stone",
+"bearded man",
+"beard",
+"hair",
+"face",
+"carved head",
+"stone carving",
+"man",
+"fragment",
+"gray",
+"curly hair",
+"mustache",
+"bust"
+]
 },
 {
 "id": "ch-8ad90498",
@@ -19240,7 +19598,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "380–420"
+"dateText": "380–420",
+"seen": [
+"textile",
+"fabric",
+"embroidery",
+"woman",
+"halo",
+"bowl",
+"nude",
+"figure",
+"gold",
+"blue background",
+"border",
+"fragment",
+"cloth",
+"pink",
+"floral border",
+"torn"
+]
 },
 {
 "id": "ad-f38ed5d3",
@@ -20807,7 +21183,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1160–1170"
+"dateText": "1160–1170",
+"seen": [
+"pendant",
+"jewelry",
+"enamel",
+"gold",
+"virgin and child",
+"woman",
+"child",
+"halo",
+"blue",
+"red",
+"gemstone",
+"medallion",
+"religious",
+"metalwork",
+"ornament",
+"figure",
+"oval"
+]
 },
 {
 "id": "ch-02ddd704",
@@ -22325,7 +22720,25 @@
 },
 "credit": "Norman O. Stone and Ella A. Stone Memorial Fund"
 },
-"dateText": "1150–1174"
+"dateText": "1150–1174",
+"seen": [
+"crucifix",
+"corpus",
+"christ",
+"figure",
+"bronze",
+"metal",
+"religious",
+"arms outstretched",
+"loincloth",
+"cross",
+"statue",
+"brass",
+"gold",
+"hands",
+"feet",
+"sculpture"
+]
 },
 {
 "id": "ch-f30f76bd",
@@ -22657,7 +23070,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1225–1249"
+"dateText": "1225–1249",
+"seen": [
+"statue",
+"sculpture",
+"gilt",
+"metal",
+"silver",
+"woman",
+"child",
+"crown",
+"throne",
+"seated",
+"religious",
+"mother and child",
+"robe",
+"gold",
+"figure",
+"bronze"
+]
 },
 {
 "id": "ad-cb3f5767",
@@ -22978,7 +23409,28 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1240–1260"
+"dateText": "1240–1260",
+"seen": [
+"plaque",
+"enamel",
+"crucifixion",
+"cross",
+"christ",
+"saints",
+"figures",
+"blue",
+"gold",
+"metal",
+"religious",
+"book cover",
+"angels",
+"halo",
+"bronze",
+"decorative",
+"pattern",
+"rectangle",
+"colorful"
+]
 },
 {
 "id": "ch-59112e7e",
@@ -23309,7 +23761,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1150–1199"
+"dateText": "1150–1199",
+"seen": [
+"incense burner",
+"censer",
+"gilt",
+"bronze",
+"metal",
+"tower",
+"gold",
+"vessel",
+"ornate",
+"lid",
+"tripod",
+"feet",
+"openwork",
+"architecture",
+"decorative",
+"small",
+"sculpture"
+]
 },
 {
 "id": "ch-f49c2e81",
@@ -23762,7 +24233,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1280–1299"
+"dateText": "1280–1299",
+"seen": [
+"cross",
+"altar cross",
+"gold",
+"gilt",
+"metal",
+"jewels",
+"gems",
+"religious",
+"crucifix",
+"figure",
+"ornament",
+"medallions",
+"brass",
+"ornate",
+"decorative",
+"pendant"
+]
 },
 {
 "id": "ch-aa59d876",
@@ -24270,7 +24759,28 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "ca. 1200"
+"dateText": "ca. 1200",
+"seen": [
+"casket",
+"box",
+"ivory",
+"chest",
+"figures",
+"saints",
+"arches",
+"columns",
+"gold",
+"decorative",
+"religious",
+"carved",
+"reliquary",
+"gems",
+"pale",
+"gray background",
+"panel",
+"inlay",
+"relief"
+]
 },
 {
 "id": "ch-a244aa69",
@@ -24615,7 +25125,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1250–1270"
+"dateText": "1250–1270",
+"seen": [
+"plaque",
+"ivory",
+"carving",
+"crucifixion",
+"cross",
+"christ",
+"gothic arch",
+"saints",
+"figures",
+"angels",
+"religious",
+"relief",
+"white",
+"carved",
+"architecture",
+"pointed arch",
+"panel"
+]
 },
 {
 "id": "ad-23aa1eab",
@@ -24779,7 +25308,25 @@
 },
 "credit": "Gift of J. H. Wade and Mr. and Mrs. John L. Severance"
 },
-"dateText": "1320–1330"
+"dateText": "1320–1330",
+"seen": [
+"plaque",
+"ivory",
+"carving",
+"virgin and child",
+"woman",
+"child",
+"angels",
+"crown",
+"gothic arch",
+"religious",
+"relief",
+"white",
+"carved",
+"figures",
+"panel",
+"architecture"
+]
 },
 {
 "id": "ch-85322fa4",
@@ -25119,7 +25666,26 @@
 },
 "credit": "Gift of Mrs. Edward B. Greene"
 },
-"dateText": "1220–1240"
+"dateText": "1220–1240",
+"seen": [
+"statue",
+"sculpture",
+"ivory",
+"woman",
+"child",
+"throne",
+"seated",
+"crown",
+"mother and child",
+"robe",
+"veil",
+"white",
+"religious",
+"carved",
+"drapery",
+"base",
+"figures"
+]
 },
 {
 "id": "ch-7e2e50c3",
@@ -26200,7 +26766,26 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "400–499"
+"dateText": "400–499",
+"seen": [
+"relief",
+"carving",
+"stone",
+"angels",
+"cross",
+"sculpture",
+"tympanum",
+"cherubs",
+"winged figures",
+"scroll",
+"architecture",
+"gray",
+"arch",
+"religious",
+"wings",
+"hands",
+"ornament"
+]
 },
 {
 "id": "ch-a8fcf810",
@@ -34772,7 +35357,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1180–1220"
+"dateText": "1180–1220",
+"seen": [
+"box",
+"reliquary",
+"chasse",
+"enamel",
+"gold",
+"metal",
+"saints",
+"figures",
+"gothic",
+"arched roof",
+"religious",
+"decorative",
+"blue",
+"red",
+"ornament",
+"panels",
+"gilded"
+]
 },
 {
 "id": "ch-fec0c3b6",
@@ -41242,7 +41846,25 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"seen": [
+"printed page",
+"typeface",
+"type specimen",
+"typography",
+"text",
+"letters",
+"numbers",
+"black and white",
+"printing",
+"book page",
+"bold type",
+"serif",
+"old print",
+"specimen",
+"display type",
+"paper"
+]
 },
 {
 "id": "pd-07affc7e",
@@ -51690,7 +52312,26 @@
 },
 "credit": "Gift of Bruce Ferrini in memory of Robert P. Bergman"
 },
-"dateText": "500–699"
+"dateText": "500–699",
+"seen": [
+"flask",
+"pilgrim flask",
+"ampulla",
+"terracotta",
+"clay",
+"pottery",
+"vessel",
+"handles",
+"medallion",
+"figures",
+"relief",
+"standing figures",
+"circle",
+"round",
+"beige",
+"bottle",
+"ceramic"
+]
 },
 {
 "id": "ch-c3193a6b",
@@ -53079,7 +53720,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "300–399"
+"dateText": "300–399",
+"seen": [
+"textile",
+"fabric",
+"fragment",
+"woven cloth",
+"two figures",
+"woman",
+"man",
+"nude",
+"red",
+"green",
+"white",
+"tattered",
+"torn",
+"pattern",
+"figure",
+"archway",
+"linen",
+"cloth"
+]
 },
 {
 "id": "ch-5a9bbd0c",
@@ -53422,7 +54083,24 @@
 },
 "credit": "Dudley P. Allen Fund"
 },
-"dateText": "1000–1099"
+"dateText": "1000–1099",
+"seen": [
+"cameo",
+"gemstone",
+"carved stone",
+"bloodstone",
+"dark stone",
+"red spots",
+"portrait",
+"man",
+"figure",
+"head",
+"bust",
+"oval",
+"black",
+"jewel",
+"relief"
+]
 },
 {
 "id": "ch-eb7b56f2",
@@ -53929,7 +54607,26 @@
 },
 "credit": "Gift of Mrs. Chester D. Tripp in honor of William Mathewson Milliken on his 85th year"
 },
-"dateText": "300–499"
+"dateText": "300–499",
+"seen": [
+"lamp",
+"oil lamp",
+"bronze",
+"metal",
+"handle",
+"griffin",
+"dragon",
+"chain",
+"hanging lamp",
+"spout",
+"silver",
+"gray",
+"ornament",
+"bird",
+"curled",
+"decorative",
+"vessel"
+]
 },
 {
 "id": "ch-ddb40f13",
@@ -54085,7 +54782,26 @@
 },
 "credit": "Norman O. Stone and Ella A. Stone Memorial Fund"
 },
-"dateText": "ca. 1100"
+"dateText": "ca. 1100",
+"seen": [
+"medallion",
+"badge",
+"lead",
+"metal",
+"pewter",
+"coin",
+"round",
+"disc",
+"cross",
+"relief",
+"figures",
+"seated figure",
+"inscription",
+"religious",
+"gray",
+"two sides",
+"reverse"
+]
 },
 {
 "id": "ad-7380b4ef",
@@ -54412,7 +55128,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "400–599"
+"dateText": "400–599",
+"seen": [
+"crystal",
+"rock crystal",
+"gold",
+"gilded",
+"cross",
+"tube",
+"pendant",
+"jewelry",
+"enamel",
+"red",
+"chain",
+"ornament",
+"metalwork",
+"container",
+"reliquary",
+"cylinder"
+]
 },
 {
 "id": "ad-83e55218",
@@ -54564,7 +55298,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "400–599"
+"dateText": "400–599",
+"seen": [
+"necklace",
+"jewelry",
+"chain",
+"gold",
+"pendant",
+"cross",
+"bead",
+"beads",
+"ball",
+"red stone",
+"wire",
+"small",
+"bronze",
+"accessory",
+"metal",
+"ornament"
+]
 },
 {
 "id": "ad-d5710268",
@@ -54897,7 +55649,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1200–1299"
+"dateText": "1200–1299",
+"seen": [
+"pendant",
+"triptych",
+"gold",
+"enamel",
+"jewelry",
+"chains",
+"ring",
+"saints",
+"figures",
+"robes",
+"doors",
+"blue",
+"red",
+"religious",
+"inscription",
+"hinged",
+"standing figures",
+"ornament"
+]
 },
 {
 "id": "ch-d940be63",
@@ -55054,7 +55826,24 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "500–599"
+"dateText": "500–599",
+"seen": [
+"cameo",
+"pendant",
+"gold",
+"jewelry",
+"garnet",
+"gemstone",
+"red stone",
+"profile",
+"portrait",
+"head",
+"filigree",
+"oval",
+"ornament",
+"metalwork",
+"ring"
+]
 },
 {
 "id": "ad-1c8bcc45",
@@ -55220,7 +56009,25 @@
 },
 "credit": "Gift of the John Huntington Art and Polytechnic Trust"
 },
-"dateText": "400–699"
+"dateText": "400–699",
+"seen": [
+"textile",
+"fabric",
+"woven",
+"fragment",
+"horsemen",
+"horse",
+"riders",
+"lions",
+"animals",
+"border",
+"pattern",
+"brown",
+"dark",
+"tapestry",
+"figures",
+"scrolls"
+]
 },
 {
 "id": "ch-e6cda71b",
@@ -82589,7 +83396,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "ca. 1248"
+"dateText": "ca. 1248",
+"seen": [
+"textile",
+"linen",
+"white",
+"embroidery",
+"altar cloth",
+"pattern",
+"ornament",
+"fabric",
+"cloth",
+"rectangle",
+"geometric pattern",
+"floral pattern",
+"woven",
+"cream",
+"raised pattern",
+"relief"
+]
 },
 {
 "id": "ad-535c28c0",
@@ -82743,7 +83568,24 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "500–599"
+"dateText": "500–599",
+"seen": [
+"textile",
+"fragment",
+"tapestry",
+"figures",
+"people",
+"children",
+"animal",
+"zigzag pattern",
+"border",
+"red",
+"tan",
+"woven",
+"colorful",
+"wool",
+"cloth"
+]
 },
 {
 "id": "ch-58575937",
@@ -83088,7 +83930,25 @@
 },
 "credit": "Gift of The Textile Arts Club"
 },
-"dateText": "650–720"
+"dateText": "650–720",
+"seen": [
+"textile",
+"fabric",
+"fragment",
+"horse",
+"rider",
+"horseman",
+"helmet",
+"shield",
+"red",
+"lion",
+"animal",
+"figures",
+"border",
+"woven",
+"cloth",
+"ornate"
+]
 },
 {
 "id": "ch-4bba9fdb",
@@ -92668,7 +93528,23 @@
 },
 "credit": "John L. Severance Fund"
 },
-"dateText": "1380–1399"
+"dateText": "1380–1399",
+"seen": [
+"figure",
+"ivory",
+"carving",
+"statue",
+"monk",
+"kneeling",
+"robe",
+"hands clasped",
+"praying",
+"white",
+"religious",
+"sculpture",
+"man",
+"drapery"
+]
 },
 {
 "id": "ch-921c9319",
@@ -92938,7 +93814,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1150–1174"
+"dateText": "1150–1174",
+"seen": [
+"plaque",
+"enamel",
+"champlevé",
+"figure",
+"woman",
+"halo",
+"blue",
+"gold",
+"animal",
+"creature",
+"letters",
+"inscription",
+"kneeling",
+"square tile",
+"medieval",
+"religious",
+"colorful",
+"metal"
+]
 },
 {
 "id": "ix-67942",
@@ -92985,7 +93881,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund and the Fanny Tewksbury King Collection by exchange"
 },
-"dateText": "ca. 1175–1175"
+"dateText": "ca. 1175–1175",
+"seen": [
+"box",
+"casket",
+"enamel",
+"gold",
+"blue",
+"metalwork",
+"religious",
+"figures",
+"relief",
+"lid",
+"rectangular",
+"decorative border",
+"diamond pattern",
+"brown",
+"saints",
+"art object",
+"arches",
+"wooden box"
+]
 },
 {
 "id": "ch-c36cc8bc",
@@ -93485,7 +94401,28 @@
 },
 "credit": "Gift of J. H. Wade"
 },
-"dateText": "950–1099"
+"dateText": "950–1099",
+"seen": [
+"ivory",
+"carving",
+"relief",
+"plaque",
+"virgin and child",
+"mother and child",
+"woman",
+"baby",
+"throne",
+"angels",
+"halo",
+"inscription",
+"lettering",
+"arches",
+"panel",
+"rectangular",
+"religious",
+"sculpture",
+"pale"
+]
 },
 {
 "id": "ch-3582797f",
@@ -93763,7 +94700,25 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "500–599"
+"dateText": "500–599",
+"seen": [
+"box",
+"cylinder",
+"ivory",
+"carving",
+"relief",
+"people",
+"robes",
+"standing",
+"men",
+"women",
+"religious scene",
+"drum",
+"pale",
+"container",
+"carved figures",
+"close-up"
+]
 },
 {
 "id": "ix-73010",
@@ -93918,7 +94873,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1200–1399"
+"dateText": "1200–1399",
+"seen": [
+"medallion",
+"round",
+"relief",
+"figure",
+"wings",
+"halo",
+"face",
+"lettering",
+"inscription",
+"cross",
+"pale green",
+"black background",
+"sculpture",
+"religious",
+"seal",
+"object",
+"bust"
+]
 },
 {
 "id": "ix-73027",
@@ -93960,7 +94934,26 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1300–1399"
+"dateText": "1300–1399",
+"seen": [
+"fragment",
+"plaque",
+"relief",
+"face",
+"woman",
+"two women",
+"halo",
+"inscription",
+"lettering",
+"profile",
+"head",
+"religious",
+"green",
+"stone",
+"carved",
+"ancient",
+"staff"
+]
 },
 {
 "id": "ch-34b83e50",
@@ -94111,7 +95104,26 @@
 },
 "credit": "Gift of Mrs. Chester D. Tripp in honor of Chester D. Tripp"
 },
-"dateText": "1240–1260"
+"dateText": "1240–1260",
+"seen": [
+"lion",
+"aquamanile",
+"bronze",
+"sculpture",
+"animal",
+"statue",
+"metal",
+"mane",
+"tail",
+"standing",
+"spout",
+"pitcher",
+"dark",
+"figure",
+"grey background",
+"cat",
+"beast"
+]
 },
 {
 "id": "ch-d3c7c9d6",
@@ -94209,7 +95221,26 @@
 },
 "credit": "Leonard C. Hanna Jr. Fund"
 },
-"dateText": "1080–1120"
+"dateText": "1080–1120",
+"seen": [
+"ivory",
+"plaque",
+"carving",
+"relief",
+"rider",
+"donkey",
+"horse",
+"man",
+"woman",
+"staff",
+"arches",
+"towers",
+"architecture",
+"rectangular",
+"religious",
+"walking",
+"buildings"
+]
 },
 {
 "id": "ix-73100",
@@ -96231,7 +97262,26 @@
 },
 "credit": "Gift of W. G. Mather, F. F. Prentiss, John L. Severance, J. H. Wade"
 },
-"dateText": "900–1099"
+"dateText": "900–1099",
+"seen": [
+"box",
+"casket",
+"ivory",
+"carved",
+"rectangular",
+"panels",
+"figures",
+"relief",
+"lid",
+"decorative border",
+"rosettes",
+"arches",
+"people",
+"medallions",
+"pale",
+"carving",
+"scenes"
+]
 },
 {
 "id": "ix-77409",
@@ -97440,7 +98490,27 @@
 },
 "credit": "Purchase from the J. H. Wade Fund"
 },
-"dateText": "1100–1149"
+"dateText": "1100–1149",
+"seen": [
+"casket",
+"box",
+"rectangular",
+"enamel",
+"gold",
+"blue",
+"lion",
+"animal",
+"saints",
+"figures",
+"arches",
+"lid",
+"decorative border",
+"metalwork",
+"jewels",
+"medallion",
+"standing figures",
+"religious"
+]
 },
 {
 "id": "ix-84449",
@@ -98590,7 +99660,26 @@
 },
 "credit": "Thirty-fifth anniversary gift of Mr. and Mrs. Paul Mallon"
 },
-"dateText": "600–799"
+"dateText": "600–799",
+"seen": [
+"mold",
+"round",
+"carved",
+"buildings",
+"houses",
+"church",
+"roof",
+"pattern",
+"border",
+"brown",
+"wood",
+"carving",
+"circle",
+"object",
+"medallion",
+"hole",
+"village"
+]
 },
 {
 "id": "ix-90374",
@@ -98633,7 +99722,26 @@
 },
 "credit": "Leonard C. Hanna Jr. Fund"
 },
-"dateText": "ca. 1330–1330"
+"dateText": "ca. 1330–1330",
+"seen": [
+"statue",
+"sculpture",
+"woman",
+"child",
+"virgin mary",
+"crown",
+"painted",
+"robe",
+"standing",
+"figure",
+"wood carving",
+"red",
+"cloak",
+"baby",
+"religious",
+"carved",
+"gothic"
+]
 },
 {
 "id": "ix-90673",
