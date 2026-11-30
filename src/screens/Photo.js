@@ -11,7 +11,9 @@ const LINES = 4; // text blocks show this many lines until "More"
 const WIDTH = Dimensions.get('window').width;
 const START = 10; // px of sideways movement before a swipe takes over
 const HERO_W = 351;
-const HERO_H = 400;
+const HERO_H = 400; // until the image loads and its own shape is known
+const HERO_MIN_H = 200;
+const HERO_MAX_H = 560; // taller images show whole, narrower, inside this
 const HERO_GAP = 12;
 const MAX_DOTS = 7;
 
@@ -123,6 +125,14 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
   const setCount = (change) => setShownCount((c) => ({ id: photo.id, n: typeof change === 'function' ? change(c.id === photo.id ? c.n : BATCH) : change }));
   useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [photo.id]);
 
+  // The image shows whole: once it loads, its box takes the image's own shape (within limits).
+  const [shapes, setShapes] = useState({}); // photo id -> height / width
+  const heroH = shapes[photo.id] ? Math.min(Math.max(s(HERO_W) * shapes[photo.id], s(HERO_MIN_H)), s(HERO_MAX_H)) : s(HERO_H);
+  const learnShape = (id) => (e) => {
+    const { width, height } = e?.source || {};
+    if (width && height) setShapes((m) => (m[id] ? m : { ...m, [id]: height / width }));
+  };
+
   const set = useMemo(() => setFor(photo), [photo]);
   const setIndex = set ? set.indexOf(photo) : 0;
   const step = s(HERO_W + HERO_GAP);
@@ -136,7 +146,7 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
   const gesture = useRef(null);
   // Latest values, for the gesture handlers (which are made once).
   const live = useRef({});
-  useLayoutEffect(() => { live.current = { photo, set, setIndex, sequence, at, onMove }; });
+  useLayoutEffect(() => { live.current = { photo, set, setIndex, sequence, at, onMove, heroH }; });
 
   // A new photo: line its set's image row up, and slide the page in if it came from a swipe.
   useLayoutEffect(() => {
@@ -162,7 +172,7 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
   // w: a swipe from swipeOf, { x0, y0, dx, dy } measured from where the finger went down.
   const inHero = (w) => {
     const top = rootY.current + s(113) - scrollY.current;
-    return w.y0 >= top && w.y0 <= top + s(HERO_H);
+    return w.y0 >= top && w.y0 <= top + live.current.heroH;
   };
   const modeFor = (w) => {
     const dir = w.dx < 0 ? 1 : -1;
@@ -267,13 +277,13 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
       onLayout={() => rootRef.current?.measureInWindow?.((x, y) => { rootY.current = y; })}>
       <Animated.View style={[StyleSheet.absoluteFill, { transform: [{ translateX: pageX }] }]}>
       <ScrollView ref={scroll} style={styles.scroll} showsVerticalScrollIndicator={false} onScroll={loadMoreNearEnd} scrollEventThrottle={16}>
-        <View style={styles.heroBox}>
+        <View style={[styles.heroBox, { height: heroH }]}>
           <Animated.View style={[styles.track, { transform: [{ translateX: trackX }] }]}>
             {(set || [photo]).map((p, i) => (
-              <View key={p.id} style={styles.heroSlot}>
+              <View key={p.id} style={[styles.heroSlot, { height: heroH }, !shapes[p.id] && styles.heroWaiting]}>
                 {/* Only this image and its neighbours load; the rest of a long set waits. */}
                 {Math.abs(i - setIndex) <= 1 && (
-                  <ArchiveImage photo={p} prefer="large" placeholder={imageFor(p)} placeholderContentFit="cover" style={styles.hero} transition={200} accessibilityLabel={p.title} />
+                  <ArchiveImage photo={p} prefer="large" placeholder={imageFor(p)} placeholderContentFit="contain" contentFit="contain" onLoad={learnShape(p.id)} style={[styles.hero, { height: heroH }]} transition={200} accessibilityLabel={p.title} />
                 )}
               </View>
             ))}
@@ -317,10 +327,11 @@ const styles = StyleSheet.create({
   scroll: { position: 'absolute', left: 0, right: 0, top: s(113), bottom: 0 },
   bar: { position: 'absolute', left: s(21), right: s(21), top: s(59), height: s(38), flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   back: { width: s(38), height: s(38), marginLeft: -s(7), alignItems: 'center', justifyContent: 'center' },
-  heroBox: { width: s(HERO_W), height: s(HERO_H), marginHorizontal: s(21), overflow: 'hidden', borderRadius: s(1) },
+  heroBox: { width: s(HERO_W), marginHorizontal: s(21), overflow: 'hidden', borderRadius: s(1) },
   track: { flexDirection: 'row', gap: s(HERO_GAP) },
-  heroSlot: { width: s(HERO_W), height: s(HERO_H), backgroundColor: COLORS.tile },
-  hero: { width: s(HERO_W), height: s(HERO_H) },
+  heroSlot: { width: s(HERO_W) },
+  heroWaiting: { backgroundColor: COLORS.tile }, // grey only while the image is still loading
+  hero: { width: s(HERO_W) },
   dots: { flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: s(7), marginTop: s(12) },
   dot: { width: s(7), height: s(7), borderRadius: s(3.5), backgroundColor: '#555' },
   dotOn: { backgroundColor: COLORS.paper },

@@ -2,22 +2,38 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { Image } from 'expo-image';
 import Svg, { Circle, Defs, LinearGradient, Path, Stop } from 'react-native-svg';
 import { MARK_OVER, MARK_UNDER } from './data/icons';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { imageFor, largeImageFor } from './library';
 import { COLORS, FONTS, GRID_GAP, GRID_GUTTER, s, T, TILE, useFit } from './theme';
 
+// Every photo's links were checked on 2026-11-30 and all work, but archive servers fail now
+// and then. So when both sizes fail, wait and try them again (after RETRY_AFTER ms each round)
+// before saying the image is unavailable.
+const RETRY_AFTER = [3000, 10000];
+
 // A photo from an archive's image server. Servers sometimes fail one image size but serve
-// the other (or fail now and then), so on an error this tries the photo's other size before
-// giving up; if every size fails it says so instead of leaving a blank grey square.
+// the other (or fail for a moment), so on an error this tries the photo's other size, then
+// tries both again a little later; only if every round fails does it say so, instead of
+// leaving a blank grey square.
 // prefer: 'small' for grids and thumbnails, 'large' for the photo screen.
 export function ArchiveImage({ photo, prefer = 'small', style, ...rest }) {
   const small = imageFor(photo);
   const large = largeImageFor(photo);
   const sources = (prefer === 'large' ? [large, small] : [small, large])
     .filter((src, i, all) => src && all.findIndex((o) => (o?.uri ?? o) === (src?.uri ?? src)) === i);
-  const [failed, setFailed] = useState({ id: photo.id, count: 0 });
-  const tries = failed.id === photo.id ? failed.count : 0; // a new photo starts over
-  if (tries >= sources.length) {
+  const [failed, setFailed] = useState({ id: photo.id, count: 0, round: 0 });
+  const mine = failed.id === photo.id; // a new photo starts over
+  const tries = mine ? failed.count : 0;
+  const round = mine ? failed.round : 0;
+  const outOfSizes = tries >= sources.length;
+  const waiting = outOfSizes && round < RETRY_AFTER.length;
+  useEffect(() => {
+    if (!waiting) return undefined;
+    const timer = setTimeout(() => setFailed({ id: photo.id, count: 0, round: round + 1 }), RETRY_AFTER[round]);
+    return () => clearTimeout(timer);
+  }, [waiting, round, photo.id]);
+  if (waiting) return <View style={[style, styles.waiting]} />;
+  if (outOfSizes) {
     return (
       <View style={[style, styles.missing]} accessibilityLabel={`${photo.title} (image unavailable)`}>
         <T style={styles.missingText}>Image unavailable</T>
@@ -25,8 +41,8 @@ export function ArchiveImage({ photo, prefer = 'small', style, ...rest }) {
     );
   }
   return (
-    <Image key={tries} source={sources[tries]} style={style} contentFit="cover" recyclingKey={`${photo.id}-${tries}`}
-      onError={() => setFailed({ id: photo.id, count: tries + 1 })} {...rest} />
+    <Image key={`${round}-${tries}`} source={sources[tries]} style={style} contentFit="cover" recyclingKey={`${photo.id}-${round}-${tries}`}
+      onError={() => setFailed({ id: photo.id, count: tries + 1, round })} {...rest} />
   );
 }
 
@@ -136,6 +152,7 @@ export const styles = StyleSheet.create({
   pillOn: { backgroundColor: COLORS.blue, borderColor: COLORS.paper },
   pillText: { fontSize: s(19) },
   fillImage: { width: '100%', height: '100%' },
+  waiting: { backgroundColor: COLORS.tile },
   missing: { backgroundColor: COLORS.tile, alignItems: 'center', justifyContent: 'center', padding: s(8) },
   missingText: { fontFamily: FONTS.sans, fontSize: s(12), color: COLORS.muted, textAlign: 'center' },
   tile: { width: s(TILE), backgroundColor: COLORS.tile, borderRadius: s(1), overflow: 'hidden' },
