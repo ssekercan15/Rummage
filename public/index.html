@@ -14,6 +14,10 @@
     <meta name="apple-mobile-web-app-title" content="Rummage" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    <!-- Don't tell image servers which site is showing their photos: some archives (the Art
+         Institute of Chicago) refuse any image request that names another website, which left
+         their photos blank. The phone apps never send this, so this only matters on the web. -->
+    <meta name="referrer" content="no-referrer" />
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */

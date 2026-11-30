@@ -56,7 +56,8 @@
 "lawn",
 "two-story",
 "bay window"
-]
+],
+"r": 0.8
 },
 {
 "id": "pd-62e0b4fa",
@@ -114,7 +115,8 @@
 "photograph",
 "stacked bones",
 "hallway"
-]
+],
+"r": 1.25
 },
 {
 "id": "pd-4e0724c5",
@@ -171,7 +173,8 @@
 "pinnacle",
 "urn",
 "monument"
-]
+],
+"r": 0.785
 },
 {
 "id": "pd-68bdc591",
@@ -239,7 +242,8 @@
 "crowd",
 "bushes",
 "tethered balloon"
-]
+],
+"r": 0.72
 },
 {
 "id": "pd-f503ab7b",
@@ -300,7 +304,8 @@
 "warrior",
 "mythical creature",
 "horse"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-ed627e72",
@@ -357,7 +362,8 @@
 "drawing",
 "watercolor",
 "decorative"
-]
+],
+"r": 0.95
 },
 {
 "id": "pd-a8b44674",
@@ -423,7 +429,8 @@
 "illustration",
 "manuscript",
 "decoration"
-]
+],
+"r": 1.2121
 },
 {
 "id": "pd-52dfec39",
@@ -485,7 +492,8 @@
 "musical instrument",
 "interior",
 "18th century clothing"
-]
+],
+"r": 1.3514
 },
 {
 "id": "ch-793a3516",
@@ -539,7 +547,8 @@
 "etching",
 "trophy",
 "spikes"
-]
+],
+"r": 0.635
 },
 {
 "id": "pd-e904890c",
@@ -604,7 +613,8 @@
 "birds",
 "trees",
 "blue"
-]
+],
+"r": 1.487
 },
 {
 "id": "ix-104956",
@@ -665,7 +675,8 @@
 "sculpture",
 "stone relief",
 "plaque"
-]
+],
+"r": 0.67
 },
 {
 "id": "ad-e7353138",
@@ -716,7 +727,8 @@
 "paragraph",
 "book",
 "page"
-]
+],
+"r": 1.6
 },
 {
 "id": "l113",
@@ -749,7 +761,8 @@
 "url": "https://en.wikipedia.org/wiki/Fisher_Building_(Chicago)"
 }
 },
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:ppmscd:06300:06363u/full/1062,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:ppmscd:06300:06363u/full/1062,/0/default.jpg",
+"r": 2.2599
 },
 {
 "id": "ix-105832",
@@ -808,7 +821,8 @@
 "hands",
 "long dress",
 "hood"
-]
+],
+"r": 1.7316
 },
 {
 "id": "ch-ae8c69cf",
@@ -864,7 +878,8 @@
 "garland",
 "architectural design",
 "decoration"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-3ffe80c2",
@@ -926,7 +941,8 @@
 "gown",
 "cloak",
 "jug"
-]
+],
+"r": 0.715
 },
 {
 "id": "ix-106082",
@@ -981,7 +997,8 @@
 "shiny",
 "clasp",
 "relief"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-e545ac84",
@@ -1034,7 +1051,8 @@
 "specimen",
 "drawings",
 "boxes"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-af4edd80",
@@ -1097,7 +1115,8 @@
 "sea",
 "numbered diagram",
 "biology"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-10723",
@@ -1164,7 +1183,8 @@
 "silver",
 "ornament",
 "medieval"
-]
+],
+"r": 0.835
 },
 {
 "id": "ch-2ef697c7",
@@ -1220,7 +1240,8 @@
 "wreath",
 "lettering",
 "frame"
-]
+],
+"r": 1.2698
 },
 {
 "id": "pd-f454ebc9",
@@ -1287,7 +1308,8 @@
 "small boat",
 "landscape",
 "clouds"
-]
+],
+"r": 0.745
 },
 {
 "id": "ix-107461",
@@ -1354,7 +1376,8 @@
 "halo",
 "panel",
 "reliquary"
-]
+],
+"r": 0.6125
 },
 {
 "id": "ch-73db775e",
@@ -1405,7 +1428,8 @@
 "paper",
 "printed text",
 "wall calendar"
-]
+],
+"r": 2.7027
 },
 {
 "id": "pd-1ce2605d",
@@ -1473,7 +1497,8 @@
 "fruit",
 "tendrils",
 "climbing plant"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ix-107463",
@@ -1542,7 +1567,8 @@
 "engraved",
 "carvings",
 "chest"
-]
+],
+"r": 0.8375
 },
 {
 "id": "ch-59b1d613",
@@ -1604,7 +1630,8 @@
 "plant",
 "flower",
 "ship"
-]
+],
+"r": 1.2739
 },
 {
 "id": "pd-534d2a96",
@@ -1665,7 +1692,8 @@
 "bird on branch",
 "green leaf",
 "print"
-]
+],
+"r": 1.3201
 },
 {
 "id": "ix-10754",
@@ -1735,7 +1763,8 @@
 "medieval",
 "church art",
 "pinnacle"
-]
+],
+"r": 1.5686
 },
 {
 "id": "ch-07bac90d",
@@ -1790,7 +1819,8 @@
 "loop",
 "brown ink",
 "paper"
-]
+],
+"r": 1.3937
 },
 {
 "id": "pd-5e2a7b16",
@@ -1848,7 +1878,8 @@
 "bridge",
 "leaves",
 "medieval"
-]
+],
+"r": 0.8
 },
 {
 "id": "ix-109254",
@@ -1914,7 +1945,8 @@
 "medieval",
 "gilt",
 "footwear"
-]
+],
+"r": 0.6325
 },
 {
 "id": "ch-c8c649fd",
@@ -1969,7 +2001,8 @@
 "border",
 "decorative",
 "flourishes"
-]
+],
+"r": 1.2945
 },
 {
 "id": "pd-cdcda6ad",
@@ -2033,7 +2066,8 @@
 "silk",
 "chinese characters",
 "performer"
-]
+],
+"r": 1.2384
 },
 {
 "id": "ix-109610",
@@ -2095,7 +2129,8 @@
 "medieval",
 "religious figure",
 "pedestal"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ch-daeb7136",
@@ -2150,7 +2185,8 @@
 "pattern",
 "wings",
 "stencil"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-c0f4e538",
@@ -2214,7 +2250,8 @@
 "center",
 "geometric",
 "inscription"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ix-109645",
@@ -2278,7 +2315,8 @@
 "panel",
 "tapestry",
 "old cloth"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ch-2e6fd8e9",
@@ -2335,7 +2373,8 @@
 "table",
 "claw foot",
 "sketch"
-]
+],
+"r": 0.7425
 },
 {
 "id": "pd-2dc8e2ad",
@@ -2401,7 +2440,8 @@
 "paper",
 "hands",
 "gesture"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ix-109648",
@@ -2464,7 +2504,8 @@
 "animal",
 "panel",
 "icon"
-]
+],
+"r": 1.3201
 },
 {
 "id": "ad-61fec5f6",
@@ -2516,7 +2557,8 @@
 "book",
 "old print",
 "specimen page"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-e9e65996",
@@ -2581,7 +2623,8 @@
 "illustration",
 "fountain",
 "windows"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ix-109693",
@@ -2646,7 +2689,8 @@
 "tapestry",
 "brown",
 "pattern"
-]
+],
+"r": 1.0753
 },
 {
 "id": "ch-60a73799",
@@ -2704,7 +2748,8 @@
 "wall",
 "standing",
 "wooden floor"
-]
+],
+"r": 1.2121
 },
 {
 "id": "pd-743f488b",
@@ -2768,7 +2813,8 @@
 "ground",
 "sky",
 "stairs"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-109697",
@@ -2826,7 +2872,8 @@
 "frayed",
 "cloth",
 "black and white"
-]
+],
+"r": 0.8775
 },
 {
 "id": "ch-1950549a",
@@ -2881,7 +2928,8 @@
 "red",
 "green coat",
 "gold braid"
-]
+],
+"r": 1.4545
 },
 {
 "id": "pd-0a432aa6",
@@ -2942,7 +2990,8 @@
 "travel",
 "mountains",
 "bundles"
-]
+],
+"r": 1.005
 },
 {
 "id": "ix-109699",
@@ -3002,7 +3051,8 @@
 "embroidery",
 "ornament",
 "textile fragment"
-]
+],
+"r": 0.92
 },
 {
 "id": "ch-7cbde672",
@@ -3060,7 +3110,8 @@
 "inscription",
 "medieval",
 "scroll"
-]
+],
+"r": 2.381
 },
 {
 "id": "pd-2b0845f7",
@@ -3127,7 +3178,8 @@
 "ornament",
 "religious art",
 "etching"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-112481",
@@ -3187,7 +3239,8 @@
 "ornament",
 "ornate",
 "dark background"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ch-93d7d670",
@@ -3241,7 +3294,8 @@
 "gold",
 "frame",
 "figure"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-6bb58cd5",
@@ -3309,7 +3363,8 @@
 "city",
 "stone base",
 "birds"
-]
+],
+"r": 0.6875
 },
 {
 "id": "ix-112683",
@@ -3373,7 +3428,8 @@
 "metalwork",
 "bowl",
 "handle"
-]
+],
+"r": 0.7775
 },
 {
 "id": "ch-43e551a6",
@@ -3426,7 +3482,8 @@
 "bookbinding",
 "pattern",
 "cloth"
-]
+],
+"r": 1.3158
 },
 {
 "id": "pd-0c84b11e",
@@ -3487,7 +3544,8 @@
 "sea",
 "diagram",
 "beige"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-113838",
@@ -3551,7 +3609,8 @@
 "virgin",
 "red",
 "blue"
-]
+],
+"r": 0.75
 },
 {
 "id": "ad-68440cec",
@@ -3604,7 +3663,8 @@
 "sample",
 "font",
 "printed"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-1e3b0b7d",
@@ -3667,7 +3727,8 @@
 "text",
 "script",
 "animal"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-113839",
@@ -3721,7 +3782,8 @@
 "angel",
 "religious",
 "landscape"
-]
+],
+"r": 0.885
 },
 {
 "id": "ad-01958e34",
@@ -3774,7 +3836,8 @@
 "ornate letters",
 "poster",
 "printed"
-]
+],
+"r": 1.3559
 },
 {
 "id": "pd-9e95d13e",
@@ -3834,7 +3897,8 @@
 "figure",
 "wooden plank",
 "animal"
-]
+],
+"r": 1.1268
 },
 {
 "id": "ix-113848",
@@ -3895,7 +3959,8 @@
 "figures",
 "loincloth",
 "gilded"
-]
+],
+"r": 1.3468
 },
 {
 "id": "ch-2fbb34d8",
@@ -3949,7 +4014,8 @@
 "frame",
 "acanthus",
 "vine"
-]
+],
+"r": 1.4706
 },
 {
 "id": "pd-1196a4be",
@@ -4011,7 +4077,8 @@
 "engraving",
 "print",
 "black and white"
-]
+],
+"r": 0.9575
 },
 {
 "id": "ix-113863",
@@ -4070,7 +4137,8 @@
 "panel",
 "portrait",
 "gold"
-]
+],
+"r": 1.6598
 },
 {
 "id": "ch-b57b8a44",
@@ -4122,7 +4190,8 @@
 "book page",
 "frame",
 "leaves"
-]
+],
+"r": 1.3889
 },
 {
 "id": "pd-d37020b7",
@@ -4184,7 +4253,8 @@
 "beech leaf",
 "color plate",
 "nature"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-113864",
@@ -4243,7 +4313,8 @@
 "throne",
 "arched top",
 "gilt"
-]
+],
+"r": 1.6949
 },
 {
 "id": "ch-2732f992",
@@ -4297,7 +4368,8 @@
 "botanical",
 "stems",
 "print"
-]
+],
+"r": 1.1765
 },
 {
 "id": "pd-6b56ba8b",
@@ -4360,7 +4432,8 @@
 "dark background",
 "jewelry",
 "seated"
-]
+],
+"r": 0.925
 },
 {
 "id": "ix-113865",
@@ -4423,7 +4496,8 @@
 "panel",
 "monk",
 "wood"
-]
+],
+"r": 1.9608
 },
 {
 "id": "ad-79fe92be",
@@ -4475,7 +4549,8 @@
 "book title",
 "sans serif",
 "spaced letters"
-]
+],
+"r": 1.4545
 },
 {
 "id": "pd-403c5d67",
@@ -4532,7 +4607,8 @@
 "creature",
 "illustration",
 "stippling"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-113866",
@@ -4593,7 +4669,8 @@
 "standing",
 "man",
 "halo"
-]
+],
+"r": 1.8182
 },
 {
 "id": "ch-19fbaa9a",
@@ -4646,7 +4723,8 @@
 "battle axe",
 "standing",
 "illustration"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-339a429c",
@@ -4703,7 +4781,8 @@
 "cross section",
 "printed map",
 "labels"
-]
+],
+"r": 0.64
 },
 {
 "id": "ix-113867",
@@ -4767,7 +4846,8 @@
 "friars",
 "crowd",
 "red hat"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ch-b954f7a0",
@@ -4820,7 +4900,8 @@
 "striped ball",
 "gilt",
 "drawing"
-]
+],
+"r": 0.89
 },
 {
 "id": "pd-c4a05a5c",
@@ -4882,7 +4963,8 @@
 "manuscript",
 "illustration",
 "watercolor"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ix-113868",
@@ -4946,7 +5028,8 @@
 "red robe",
 "blue robe",
 "gilt"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ad-b2264475",
@@ -5000,7 +5083,8 @@
 "words",
 "paper",
 "border"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-8117c119",
@@ -5062,7 +5146,8 @@
 "red",
 "book",
 "pink"
-]
+],
+"r": 0.885
 },
 {
 "id": "ix-113869",
@@ -5126,7 +5211,8 @@
 "dark background",
 "jesus",
 "mary"
-]
+],
+"r": 0.6525
 },
 {
 "id": "ch-c0620867",
@@ -5180,7 +5266,8 @@
 "frame",
 "medallion",
 "monogram"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-532b55c9",
@@ -5237,7 +5324,8 @@
 "fountains",
 "lettering",
 "plan"
-]
+],
+"r": 0.705
 },
 {
 "id": "ix-113870",
@@ -5298,7 +5386,8 @@
 "figures",
 "gold",
 "panel"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ch-8db29949",
@@ -5350,7 +5439,8 @@
 "lettering",
 "border",
 "print"
-]
+],
+"r": 1.2903
 },
 {
 "id": "pd-d135c15c",
@@ -5408,7 +5498,8 @@
 "sea",
 "glass slide",
 "distorted colors"
-]
+],
+"r": 0.99
 },
 {
 "id": "ix-113871",
@@ -5470,7 +5561,8 @@
 "jesus",
 "gilt",
 "panel"
-]
+],
+"r": 1.6598
 },
 {
 "id": "ch-a89de1f2",
@@ -5522,7 +5614,8 @@
 "lithograph",
 "hand colored",
 "victorian dress"
-]
+],
+"r": 0.76
 },
 {
 "id": "pd-852e6d55",
@@ -5585,7 +5678,8 @@
 "outdoors",
 "building",
 "plants"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-113872",
@@ -5649,7 +5743,8 @@
 "standing",
 "book",
 "painting"
-]
+],
+"r": 1.6461
 },
 {
 "id": "ch-b29d5a2a",
@@ -5703,7 +5798,8 @@
 "pedestal",
 "text",
 "illustration"
-]
+],
+"r": 1.3029
 },
 {
 "id": "pd-6e7cde61",
@@ -5760,7 +5856,8 @@
 "book",
 "fountain",
 "figure"
-]
+],
+"r": 0.815
 },
 {
 "id": "ix-113890",
@@ -5814,7 +5911,8 @@
 "altarpiece",
 "saints",
 "small scenes"
-]
+],
+"r": 0.7075
 },
 {
 "id": "ad-1451e0b9",
@@ -5866,7 +5964,8 @@
 "theatre",
 "bold type",
 "tan"
-]
+],
+"r": 1.9324
 },
 {
 "id": "pd-fc5a1fd8",
@@ -5927,7 +6026,8 @@
 "paper",
 "figures",
 "sticks"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-113904",
@@ -5984,7 +6084,8 @@
 "halo",
 "arch",
 "red robe"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-6c9f9d0d",
@@ -6037,7 +6138,8 @@
 "pencil",
 "illustration",
 "furniture design"
-]
+],
+"r": 0.8225
 },
 {
 "id": "pd-42840168",
@@ -6100,7 +6202,8 @@
 "painting",
 "chinese opera",
 "ornate"
-]
+],
+"r": 1.227
 },
 {
 "id": "ix-114317",
@@ -6158,7 +6261,8 @@
 "medieval",
 "red",
 "blue"
-]
+],
+"r": 0.575
 },
 {
 "id": "ad-da9af5f1",
@@ -6210,7 +6314,8 @@
 "dingbats",
 "rule",
 "specimen"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-0f2ae928",
@@ -6271,7 +6376,8 @@
 "hat",
 "old man",
 "woodcut"
-]
+],
+"r": 1.1461
 },
 {
 "id": "ix-114334",
@@ -6330,7 +6436,8 @@
 "architecture",
 "kneeling",
 "pale"
-]
+],
+"r": 1.2461
 },
 {
 "id": "ch-30a1f0fe",
@@ -6386,7 +6493,8 @@
 "cup",
 "dark background",
 "pattern"
-]
+],
+"r": 0.715
 },
 {
 "id": "pd-91e4ce5b",
@@ -6454,7 +6562,8 @@
 "shell",
 "painting",
 "platter"
-]
+],
+"r": 1.1834
 },
 {
 "id": "ix-114340",
@@ -6512,7 +6621,8 @@
 "gray background",
 "tan",
 "red"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ch-e84d87bc",
@@ -6567,7 +6677,8 @@
 "ink",
 "wash",
 "paper"
-]
+],
+"r": 0.7125
 },
 {
 "id": "pd-3856dbf2",
@@ -6629,7 +6740,8 @@
 "labels",
 "illustration",
 "printed page"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-114856",
@@ -6685,7 +6797,8 @@
 "hand",
 "pale",
 "marble"
-]
+],
+"r": 1.173
 },
 {
 "id": "ch-639079aa",
@@ -6740,7 +6853,8 @@
 "architecture",
 "decoration",
 "paper"
-]
+],
+"r": 0.5075
 },
 {
 "id": "pd-79cfa3a8",
@@ -6800,7 +6914,8 @@
 "people",
 "wood engraving",
 "black and white"
-]
+],
+"r": 0.69
 },
 {
 "id": "ix-115585",
@@ -6864,7 +6979,8 @@
 "altarpiece",
 "book",
 "red"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ch-af54ceb6",
@@ -6917,7 +7033,8 @@
 "printed text",
 "side view",
 "bust"
-]
+],
+"r": 1.4134
 },
 {
 "id": "pd-a98828e5",
@@ -6980,7 +7097,8 @@
 "draped cloth",
 "wash",
 "sitting"
-]
+],
+"r": 0.725
 },
 {
 "id": "ix-116127",
@@ -7040,7 +7158,8 @@
 "pointed arch",
 "brown robe",
 "religious"
-]
+],
+"r": 1.99
 },
 {
 "id": "ch-ed606a58",
@@ -7094,7 +7213,8 @@
 "stone building",
 "window",
 "colored print"
-]
+],
+"r": 1.3072
 },
 {
 "id": "y198",
@@ -7153,7 +7273,8 @@
 "color photo",
 "jacket",
 "hat"
-]
+],
+"r": 0.6725
 },
 {
 "id": "ix-117412",
@@ -7208,7 +7329,8 @@
 "altarpiece",
 "men",
 "frame"
-]
+],
+"r": 1.9608
 },
 {
 "id": "ch-b662bc95",
@@ -7262,7 +7384,8 @@
 "metal",
 "jewellery design",
 "bands"
-]
+],
+"r": 0.8125
 },
 {
 "id": "pd-3732d4a5",
@@ -7326,7 +7449,8 @@
 "hand-colored",
 "plate",
 "outdoors"
-]
+],
+"r": 0.6725
 },
 {
 "id": "ix-118105",
@@ -7383,7 +7507,8 @@
 "pedestal",
 "relief",
 "stand"
-]
+],
+"r": 1.0101
 },
 {
 "id": "ad-0c3c0aac",
@@ -7419,7 +7544,8 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"r": 1.5963
 },
 {
 "id": "pd-13746682",
@@ -7483,7 +7609,8 @@
 "text",
 "medieval",
 "yellow flowers"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ix-119212",
@@ -7540,7 +7667,8 @@
 "ornament",
 "sculpture",
 "medallion"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ad-91fb771c",
@@ -7595,7 +7723,8 @@
 "letters",
 "print",
 "decorative"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-2de77253",
@@ -7659,7 +7788,8 @@
 "rope",
 "sitting",
 "colored"
-]
+],
+"r": 0.68
 },
 {
 "id": "ix-120170",
@@ -7717,7 +7847,8 @@
 "gray",
 "foliage",
 "pillar"
-]
+],
+"r": 0.7925
 },
 {
 "id": "ch-ee7f15bf",
@@ -7772,7 +7903,8 @@
 "hat",
 "bonnet",
 "hills"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-f52cde94",
@@ -7834,7 +7966,8 @@
 "landscape",
 "dark",
 "seascape"
-]
+],
+"r": 0.665
 },
 {
 "id": "ix-120270",
@@ -7896,7 +8029,8 @@
 "figure",
 "standing",
 "marble"
-]
+],
+"r": 1.5936
 },
 {
 "id": "ad-e14c8f09",
@@ -7949,7 +8083,8 @@
 "decorative",
 "printing",
 "wood type"
-]
+],
+"r": 1.8519
 },
 {
 "id": "y206",
@@ -8006,7 +8141,8 @@
 "mountain",
 "lake",
 "water"
-]
+],
+"r": 0.6725
 },
 {
 "id": "ix-120271",
@@ -8067,7 +8203,8 @@
 "carved",
 "figure",
 "veil"
-]
+],
+"r": 1.3937
 },
 {
 "id": "ch-c0a61b36",
@@ -8120,7 +8257,8 @@
 "script",
 "german text",
 "hand-colored"
-]
+],
+"r": 0.805
 },
 {
 "id": "pd-3dc27b77",
@@ -8182,7 +8320,8 @@
 "gold border",
 "diagram",
 "card"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-120275",
@@ -8243,7 +8382,8 @@
 "carved",
 "figure",
 "white"
-]
+],
+"r": 1.8692
 },
 {
 "id": "ch-a1fa7179",
@@ -8296,7 +8436,8 @@
 "endpaper",
 "abstract",
 "ornament"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-e3a569c7",
@@ -8361,7 +8502,8 @@
 "scrolls",
 "1619",
 "frame"
-]
+],
+"r": 1.2658
 },
 {
 "id": "ix-120305",
@@ -8424,7 +8566,8 @@
 "arch",
 "religious",
 "altarpiece"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-7ff6d18c",
@@ -8477,7 +8620,8 @@
 "shadow",
 "engraving",
 "side view"
-]
+],
+"r": 0.825
 },
 {
 "id": "y217",
@@ -8529,7 +8673,8 @@
 "boards",
 "hallway",
 "construction"
-]
+],
+"r": 0.7925
 },
 {
 "id": "ix-120309",
@@ -8597,7 +8742,8 @@
 "figures",
 "blessing",
 "red"
-]
+],
+"r": 0.83
 },
 {
 "id": "ch-f3f0edf8",
@@ -8651,7 +8797,8 @@
 "hair",
 "hands",
 "skirt"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-b09c5710",
@@ -8715,7 +8862,8 @@
 "orange",
 "gold",
 "flying"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-120311",
@@ -8784,7 +8932,8 @@
 "religious",
 "women",
 "men"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ch-481a1e90",
@@ -8840,7 +8989,8 @@
 "paper",
 "grid lines",
 "sculpted"
-]
+],
+"r": 1.2658
 },
 {
 "id": "pd-0048da59",
@@ -8905,7 +9055,8 @@
 "blue",
 "orange",
 "trees"
-]
+],
+"r": 1.0336
 },
 {
 "id": "ix-120312",
@@ -8969,7 +9120,8 @@
 "arch",
 "saints",
 "frame"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ch-63f18461",
@@ -9024,7 +9176,8 @@
 "sketch",
 "paper",
 "architecture"
-]
+],
+"r": 1.4235
 },
 {
 "id": "pd-340fdd93",
@@ -9089,7 +9242,8 @@
 "ornament",
 "mask",
 "grotesque"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-120318",
@@ -9158,7 +9312,8 @@
 "altarpiece",
 "kneeling",
 "woman"
-]
+],
+"r": 1.2903
 },
 {
 "id": "ad-13586372",
@@ -9211,7 +9366,8 @@
 "page",
 "letters",
 "decorative border"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-a03073f6",
@@ -9269,7 +9425,8 @@
 "book plate",
 "diagram",
 "pregnancy"
-]
+],
+"r": 0.915
 },
 {
 "id": "ix-120319",
@@ -9338,7 +9495,8 @@
 "tempera",
 "arched top",
 "icon"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ch-7c13c7a7",
@@ -9395,7 +9553,8 @@
 "cream",
 "decorative frame",
 "hanging"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-5e783eff",
@@ -9461,7 +9620,8 @@
 "cream frame",
 "space",
 "sphere"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-120320",
@@ -9524,7 +9684,8 @@
 "tempera",
 "gold frame",
 "painting"
-]
+],
+"r": 1.6667
 },
 {
 "id": "ch-17632370",
@@ -9582,7 +9743,8 @@
 "frame",
 "panel",
 "decorative wall"
-]
+],
+"r": 0.7675
 },
 {
 "id": "pd-19514aaf",
@@ -9649,7 +9811,8 @@
 "animal",
 "water",
 "illustration"
-]
+],
+"r": 1.3115
 },
 {
 "id": "ix-120323",
@@ -9713,7 +9876,8 @@
 "painting",
 "veil",
 "frame"
-]
+],
+"r": 2.0
 },
 {
 "id": "ad-1bf15613",
@@ -9749,7 +9913,8 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"r": 1.598
 },
 {
 "id": "pd-446f722b",
@@ -9816,7 +9981,8 @@
 "legendary creature",
 "engraving",
 "figure"
-]
+],
+"r": 1.1594
 },
 {
 "id": "ix-120328",
@@ -9880,7 +10046,8 @@
 "painting",
 "dark robe",
 "hand"
-]
+],
+"r": 1.4981
 },
 {
 "id": "ad-1db4c1a4",
@@ -9937,7 +10104,8 @@
 "column of text",
 "letterpress",
 "decorative border"
-]
+],
+"r": 1.3333
 },
 {
 "id": "pd-27bf91be",
@@ -10003,7 +10171,8 @@
 "french text",
 "ornate",
 "etching"
-]
+],
+"r": 1.6529
 },
 {
 "id": "ix-120329",
@@ -10072,7 +10241,8 @@
 "gold",
 "altarpiece",
 "figure"
-]
+],
+"r": 0.62
 },
 {
 "id": "ch-6f3b7e0b",
@@ -10130,7 +10300,8 @@
 "decorative",
 "paper",
 "black and white"
-]
+],
+"r": 1.6327
 },
 {
 "id": "pd-290dc64b",
@@ -10197,7 +10368,8 @@
 "engraving",
 "print",
 "educational"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-120332",
@@ -10266,7 +10438,8 @@
 "tempera",
 "figures",
 "mourning"
-]
+],
+"r": 1.444
 },
 {
 "id": "ch-7d50c08f",
@@ -10324,7 +10497,8 @@
 "relief",
 "figure",
 "urn"
-]
+],
+"r": 1.5094
 },
 {
 "id": "pd-cf913671",
@@ -10397,7 +10571,8 @@
 "bloom",
 "page number",
 "nature"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ix-120367",
@@ -10460,7 +10635,8 @@
 "icon",
 "painting",
 "figure"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ad-27e6785c",
@@ -10517,7 +10693,8 @@
 "type",
 "printing",
 "book page"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-58d3df25",
@@ -10579,7 +10756,8 @@
 "old text",
 "stained page",
 "black ink"
-]
+],
+"r": 0.665
 },
 {
 "id": "ix-120387",
@@ -10647,7 +10825,8 @@
 "religious painting",
 "gold",
 "tempera"
-]
+],
+"r": 0.5375
 },
 {
 "id": "ad-294215ac",
@@ -10704,7 +10883,8 @@
 "specimen",
 "ornate letters",
 "printed page"
-]
+],
+"r": 1.3605
 },
 {
 "id": "pd-971d1ead",
@@ -10776,7 +10956,8 @@
 "shrub",
 "green",
 "drawing"
-]
+],
+"r": 1.1527
 },
 {
 "id": "ix-120388",
@@ -10837,7 +11018,8 @@
 "face",
 "gilded",
 "close-up"
-]
+],
+"r": 1.1765
 },
 {
 "id": "ch-86eee880",
@@ -10896,7 +11078,8 @@
 "pen",
 "sketch",
 "grey"
-]
+],
+"r": 1.1173
 },
 {
 "id": "pd-177ceae4",
@@ -10969,7 +11152,8 @@
 "insect",
 "page number",
 "flower"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ix-120389",
@@ -11038,7 +11222,8 @@
 "painting",
 "woman",
 "kneeling figure"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ad-1dc40c2b",
@@ -11096,7 +11281,8 @@
 "text",
 "lettering",
 "print"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-7a0ef6d2",
@@ -11163,7 +11349,8 @@
 "blue",
 "leaves",
 "mound"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ix-120403",
@@ -11229,7 +11416,8 @@
 "painting",
 "figure",
 "gilded"
-]
+],
+"r": 2.7778
 },
 {
 "id": "ad-a7825c01",
@@ -11285,7 +11473,8 @@
 "layout",
 "print",
 "ornate"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-911b8b14",
@@ -11346,7 +11535,8 @@
 "floor",
 "ceiling",
 "tub"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-120404",
@@ -11408,7 +11598,8 @@
 "altarpiece",
 "inscription",
 "figure"
-]
+],
+"r": 2.7397
 },
 {
 "id": "ch-50e47bfe",
@@ -11467,7 +11658,8 @@
 "sheet",
 "art study",
 "gray"
-]
+],
+"r": 1.2698
 },
 {
 "id": "l111",
@@ -11535,7 +11727,8 @@
 "mustache",
 "orange",
 "portrait painting"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-120417",
@@ -11602,7 +11795,8 @@
 "arch",
 "altarpiece",
 "gold"
-]
+],
+"r": 1.5686
 },
 {
 "id": "ch-62bfc91b",
@@ -11661,7 +11855,8 @@
 "religious",
 "figures",
 "design"
-]
+],
+"r": 1.3559
 },
 {
 "id": "pd-47aad522",
@@ -11735,7 +11930,8 @@
 "black and white",
 "caption text",
 "print"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-120418",
@@ -11804,7 +12000,8 @@
 "gold",
 "frame",
 "painting"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ch-3ae72f5a",
@@ -11862,7 +12059,8 @@
 "paper",
 "print",
 "drapery"
-]
+],
+"r": 0.61
 },
 {
 "id": "pd-31e9a124",
@@ -11929,7 +12127,8 @@
 "book page",
 "hand",
 "ground"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-120421",
@@ -11987,7 +12186,8 @@
 "figures",
 "multiple scenes",
 "gold"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ad-d1a3aa3d",
@@ -12044,7 +12244,8 @@
 "page",
 "printing",
 "program"
-]
+],
+"r": 2.3529
 },
 {
 "id": "pd-595059a8",
@@ -12104,7 +12305,8 @@
 "illustration",
 "naked",
 "scene"
-]
+],
+"r": 0.8125
 },
 {
 "id": "ix-120549",
@@ -12169,7 +12371,8 @@
 "dark wood",
 "arch",
 "canopy"
-]
+],
+"r": 1.7391
 },
 {
 "id": "ch-6e57e2f5",
@@ -12226,7 +12429,8 @@
 "wash",
 "decorative",
 "sketch"
-]
+],
+"r": 1.5444
 },
 {
 "id": "pd-66b24d4f",
@@ -12282,7 +12486,8 @@
 "pink",
 "yellow",
 "blue"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-120557",
@@ -12340,7 +12545,8 @@
 "carved",
 "medieval",
 "man"
-]
+],
+"r": 1.5504
 },
 {
 "id": "ad-3dd3335e",
@@ -12398,7 +12604,8 @@
 "ornament",
 "book",
 "print"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-408cd280",
@@ -12466,7 +12673,8 @@
 "decorative border",
 "emblem",
 "lettering"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-120567",
@@ -12522,7 +12730,8 @@
 "religious",
 "effigy",
 "man"
-]
+],
+"r": 1.9608
 },
 {
 "id": "ch-e84c345c",
@@ -12581,7 +12790,8 @@
 "paper",
 "black and white",
 "swags"
-]
+],
+"r": 0.715
 },
 {
 "id": "y186",
@@ -12640,7 +12850,8 @@
 "seat",
 "chair number 2",
 "ride"
-]
+],
+"r": 0.675
 },
 {
 "id": "ix-120568",
@@ -12698,7 +12909,8 @@
 "close-up",
 "furniture",
 "roundel"
-]
+],
+"r": 1.6393
 },
 {
 "id": "ch-1e999ac5",
@@ -12749,7 +12961,8 @@
 "black and white",
 "signature",
 "text"
-]
+],
+"r": 1.2698
 },
 {
 "id": "pd-6d826988",
@@ -12808,7 +13021,8 @@
 "design",
 "border",
 "symmetry"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-120571",
@@ -12871,7 +13085,8 @@
 "gray",
 "column top",
 "religious"
-]
+],
+"r": 0.8325
 },
 {
 "id": "ad-9e8ae063",
@@ -12923,7 +13138,8 @@
 "print",
 "catalogue",
 "book"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-2166c8a2",
@@ -12980,7 +13196,8 @@
 "archaeology",
 "illustration",
 "elevation"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ix-120573",
@@ -13042,7 +13259,8 @@
 "carved",
 "figure",
 "beard"
-]
+],
+"r": 1.173
 },
 {
 "id": "ch-ef2b3784",
@@ -13095,7 +13313,8 @@
 "decorative",
 "flame",
 "frame"
-]
+],
+"r": 0.7025
 },
 {
 "id": "pd-b4a4ea56",
@@ -13156,7 +13375,8 @@
 "face",
 "hand",
 "grey"
-]
+],
+"r": 1.3841
 },
 {
 "id": "ix-120628",
@@ -13217,7 +13437,8 @@
 "stone carving",
 "beast",
 "dark background"
-]
+],
+"r": 0.7475
 },
 {
 "id": "ch-52030eff",
@@ -13272,7 +13493,8 @@
 "fish",
 "brown",
 "reclining figures"
-]
+],
+"r": 1.173
 },
 {
 "id": "pd-12450c52",
@@ -13340,7 +13562,8 @@
 "colour print",
 "grey",
 "tools"
-]
+],
+"r": 0.84
 },
 {
 "id": "ix-120636",
@@ -13401,7 +13624,8 @@
 "pedestal",
 "gray",
 "animal"
-]
+],
+"r": 0.715
 },
 {
 "id": "ad-a2a37a13",
@@ -13453,7 +13677,8 @@
 "theatre",
 "print",
 "grid"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-3ec5834a",
@@ -13516,7 +13741,8 @@
 "drapery",
 "sitting",
 "nude"
-]
+],
+"r": 1.105
 },
 {
 "id": "ix-120658",
@@ -13576,7 +13802,8 @@
 "carved",
 "wooden figure",
 "base"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ad-684e5103",
@@ -13629,7 +13856,8 @@
 "poster",
 "colour print",
 "red"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-c06c3e6c",
@@ -13691,7 +13919,8 @@
 "herbal",
 "botanical illustration",
 "black outlines"
-]
+],
+"r": 1.3514
 },
 {
 "id": "ix-120659",
@@ -13751,7 +13980,8 @@
 "drapery",
 "long hair",
 "base"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ch-67316faf",
@@ -13803,7 +14033,8 @@
 "technical drawing",
 "wood",
 "pale paper"
-]
+],
+"r": 0.83
 },
 {
 "id": "pd-2300d5d9",
@@ -13864,7 +14095,8 @@
 "yellow",
 "sitting",
 "kneeling"
-]
+],
+"r": 0.675
 },
 {
 "id": "ix-120660",
@@ -13923,7 +14155,8 @@
 "religious",
 "crowned figure",
 "medieval"
-]
+],
+"r": 1.487
 },
 {
 "id": "ch-8e6a0114",
@@ -13975,7 +14208,8 @@
 "lettering",
 "heraldry",
 "illustration"
-]
+],
+"r": 1.4545
 },
 {
 "id": "pd-c1abe68d",
@@ -14037,7 +14271,8 @@
 "illustration",
 "lettering",
 "sunburst"
-]
+],
+"r": 0.845
 },
 {
 "id": "ix-120661",
@@ -14097,7 +14332,8 @@
 "religious",
 "base",
 "carved"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ch-d9f01560",
@@ -14149,7 +14385,8 @@
 "line drawing",
 "paper",
 "black and white"
-]
+],
+"r": 0.9375
 },
 {
 "id": "pd-08f13154",
@@ -14211,7 +14448,8 @@
 "robe",
 "colour print",
 "text"
-]
+],
+"r": 0.9
 },
 {
 "id": "ix-120663",
@@ -14271,7 +14509,8 @@
 "carved",
 "long hair",
 "pale"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ad-d54f468d",
@@ -14324,7 +14563,8 @@
 "decorative",
 "letters",
 "specimen"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-9c05aff5",
@@ -14381,7 +14621,8 @@
 "text",
 "bearded man",
 "hamper"
-]
+],
+"r": 0.71
 },
 {
 "id": "ix-120664",
@@ -14441,7 +14682,8 @@
 "wooden figure",
 "standing figure",
 "colored"
-]
+],
+"r": 1.5267
 },
 {
 "id": "ch-c8c00df5",
@@ -14494,7 +14736,8 @@
 "mask",
 "face",
 "pen drawing"
-]
+],
+"r": 1.3158
 },
 {
 "id": "pd-31dec399",
@@ -14562,7 +14805,8 @@
 "bud",
 "paper",
 "page"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ix-120668",
@@ -14618,7 +14862,8 @@
 "statue",
 "small figure",
 "carved"
-]
+],
+"r": 1.6667
 },
 {
 "id": "ch-9691a287",
@@ -14677,7 +14922,8 @@
 "cut paper",
 "brown paper",
 "drawing"
-]
+],
+"r": 2.3952
 },
 {
 "id": "pd-e9c24a86",
@@ -14740,7 +14986,8 @@
 "colour print",
 "beige",
 "frontispiece"
-]
+],
+"r": 0.83
 },
 {
 "id": "ix-120670",
@@ -14798,7 +15045,8 @@
 "religious",
 "carved",
 "holding scroll"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ch-94597e0c",
@@ -14851,7 +15099,8 @@
 "design",
 "ink wash",
 "decorative"
-]
+],
+"r": 1.4388
 },
 {
 "id": "pd-afc169d0",
@@ -14913,7 +15162,8 @@
 "print",
 "tail",
 "green"
-]
+],
+"r": 1.5094
 },
 {
 "id": "ix-120701",
@@ -14967,7 +15217,8 @@
 "altarpiece",
 "gold leaf",
 "crowd"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ad-583447d4",
@@ -15023,7 +15274,8 @@
 "frame",
 "typography",
 "manuel typographique"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-cac0c0ce",
@@ -15086,7 +15338,8 @@
 "colour",
 "grey",
 "stripes"
-]
+],
+"r": 0.8075
 },
 {
 "id": "ix-120703",
@@ -15150,7 +15403,8 @@
 "altarpiece",
 "cross",
 "hills"
-]
+],
+"r": 1.5504
 },
 {
 "id": "ch-b95b5df7",
@@ -15202,7 +15456,8 @@
 "pencil drawing",
 "sepia",
 "border"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-a5473809",
@@ -15265,7 +15520,8 @@
 "village",
 "black and white",
 "drawing"
-]
+],
+"r": 0.6175
 },
 {
 "id": "ix-120712",
@@ -15320,7 +15576,8 @@
 "religious",
 "carved",
 "thin"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ch-ea0addda",
@@ -15374,7 +15631,8 @@
 "rosette",
 "scroll",
 "sepia"
-]
+],
+"r": 0.7475
 },
 {
 "id": "pd-e9d23098",
@@ -15437,7 +15695,8 @@
 "sitting",
 "backdrop",
 "vintage photo"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ix-120714",
@@ -15494,7 +15753,8 @@
 "pale",
 "gold",
 "base"
-]
+],
+"r": 2.139
 },
 {
 "id": "ch-7de47dbc",
@@ -15548,7 +15808,8 @@
 "scroll",
 "design",
 "drawing"
-]
+],
+"r": 1.8018
 },
 {
 "id": "pd-90d206b9",
@@ -15603,7 +15864,8 @@
 "illumination",
 "script",
 "green"
-]
+],
+"r": 0.7775
 },
 {
 "id": "ix-120715",
@@ -15660,7 +15922,8 @@
 "green",
 "pair",
 "shawl"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ch-01264ca0",
@@ -15714,7 +15977,8 @@
 "pencil",
 "sketch",
 "throne"
-]
+],
+"r": 0.9925
 },
 {
 "id": "pd-e40f1df8",
@@ -15777,7 +16041,8 @@
 "colour",
 "design",
 "dark"
-]
+],
+"r": 0.65
 },
 {
 "id": "ix-120719",
@@ -15834,7 +16099,8 @@
 "curly hair",
 "mustache",
 "bust"
-]
+],
+"r": 1.1628
 },
 {
 "id": "ch-8ad90498",
@@ -15885,7 +16151,8 @@
 "cartoon",
 "printed card",
 "sitting"
-]
+],
+"r": 2.6316
 },
 {
 "id": "pd-2ced97c7",
@@ -15944,7 +16211,8 @@
 "landscape",
 "stilt house",
 "black and white"
-]
+],
+"r": 0.74
 },
 {
 "id": "ix-120721",
@@ -16001,7 +16269,8 @@
 "half figure",
 "hands",
 "pale"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ad-eda2a32f",
@@ -16057,7 +16326,8 @@
 "lyrics",
 "sheet music",
 "protestants"
-]
+],
+"r": 1.8433
 },
 {
 "id": "l68",
@@ -16090,7 +16360,8 @@
 "url": "https://en.wikipedia.org/wiki/Repulse_Bay"
 }
 },
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:pcrd:1b00000:1b07000:1b07700:1b07782u/full/1803,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:pcrd:1b00000:1b07000:1b07700:1b07782u/full/1803,/0/default.jpg",
+"r": 0.6656
 },
 {
 "id": "ix-120771",
@@ -16150,7 +16421,8 @@
 "carving",
 "sculpture",
 "hands"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-41d17904",
@@ -16204,7 +16476,8 @@
 "design",
 "lettering",
 "monogram"
-]
+],
+"r": 0.8075
 },
 {
 "id": "pd-b736e5ff",
@@ -16266,7 +16539,8 @@
 "pestle",
 "black and white",
 "lettering"
-]
+],
+"r": 1.3841
 },
 {
 "id": "ix-120774",
@@ -16329,7 +16603,8 @@
 "carving",
 "animal",
 "small figure"
-]
+],
+"r": 0.7625
 },
 {
 "id": "ch-796241e2",
@@ -16385,7 +16660,8 @@
 "design",
 "relief",
 "figures on sides"
-]
+],
+"r": 0.99
 },
 {
 "id": "pd-df5acced",
@@ -16445,7 +16721,8 @@
 "photograph",
 "vintage",
 "dress"
-]
+],
+"r": 0.7825
 },
 {
 "id": "ix-120775",
@@ -16507,7 +16784,8 @@
 "small object",
 "white",
 "grey background"
-]
+],
+"r": 0.765
 },
 {
 "id": "ad-46197cc5",
@@ -16561,7 +16839,8 @@
 "figure",
 "black and white",
 "pier"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-d05a4370",
@@ -16624,7 +16903,8 @@
 "medieval",
 "clouds",
 "red"
-]
+],
+"r": 0.83
 },
 {
 "id": "ix-127103",
@@ -16685,7 +16965,8 @@
 "small object",
 "jewelry",
 "grey background"
-]
+],
+"r": 1.476
 },
 {
 "id": "ch-bdbf1830",
@@ -16738,7 +17019,8 @@
 "texture",
 "cut corners",
 "white dots"
-]
+],
+"r": 0.625
 },
 {
 "id": "pd-d6912e7b",
@@ -16801,7 +17083,8 @@
 "text",
 "bodies",
 "panels"
-]
+],
+"r": 1.3201
 },
 {
 "id": "ix-127114",
@@ -16862,7 +17145,8 @@
 "shard",
 "white background",
 "ancient"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-5f976c20",
@@ -16917,7 +17201,8 @@
 "stage",
 "architecture",
 "colored"
-]
+],
+"r": 0.655
 },
 {
 "id": "y216",
@@ -16970,7 +17255,8 @@
 "flagpole",
 "sky",
 "landscape"
-]
+],
+"r": 0.8025
 },
 {
 "id": "ix-127116",
@@ -17029,7 +17315,8 @@
 "transparent",
 "small object",
 "gem"
-]
+],
+"r": 1.3986
 },
 {
 "id": "ad-dae8a517",
@@ -17078,7 +17365,8 @@
 "page",
 "dark",
 "stage"
-]
+],
+"r": 2.2989
 },
 {
 "id": "pd-9ec172ba",
@@ -17134,7 +17422,8 @@
 "black and white",
 "monument",
 "illustration"
-]
+],
+"r": 1.6598
 },
 {
 "id": "ix-127508",
@@ -17188,7 +17477,8 @@
 "sculpture",
 "beige",
 "grey background"
-]
+],
+"r": 1.1396
 },
 {
 "id": "ch-213c0afe",
@@ -17242,7 +17532,8 @@
 "tree",
 "silhouette",
 "decoration"
-]
+],
+"r": 0.735
 },
 {
 "id": "pd-7ab16e3f",
@@ -17304,7 +17595,8 @@
 "pink",
 "blue",
 "marshmallow plant"
-]
+],
+"r": 1.1268
 },
 {
 "id": "ix-128192",
@@ -17361,7 +17653,8 @@
 "wrist",
 "gold leaf",
 "grey background"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-8cd076bc",
@@ -17411,7 +17704,8 @@
 "notes",
 "illustration",
 "lines"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-7cd0afd5",
@@ -17473,7 +17767,8 @@
 "vintage",
 "indoor",
 "hair"
-]
+],
+"r": 1.476
 },
 {
 "id": "ix-128193",
@@ -17530,7 +17825,8 @@
 "wrist",
 "grey background",
 "ancient"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-a19d9c04",
@@ -17590,7 +17886,8 @@
 "book",
 "black and white",
 "design"
-]
+],
+"r": 1.1834
 },
 {
 "id": "pd-54176991",
@@ -17649,7 +17946,8 @@
 "bug",
 "circle",
 "dark"
-]
+],
+"r": 1.0309
 },
 {
 "id": "ix-128194",
@@ -17705,7 +18003,8 @@
 "grey background",
 "object",
 "small object"
-]
+],
+"r": 1.1494
 },
 {
 "id": "ch-c578a8c3",
@@ -17758,7 +18057,8 @@
 "design",
 "frame",
 "figures"
-]
+],
+"r": 1.3937
 },
 {
 "id": "pd-cf2ef83e",
@@ -17817,7 +18117,8 @@
 "wall",
 "stone",
 "rocchetta mattei"
-]
+],
+"r": 0.815
 },
 {
 "id": "ix-128197",
@@ -17878,7 +18179,8 @@
 "pendant",
 "grey background",
 "ancient"
-]
+],
+"r": 1.1799
 },
 {
 "id": "ad-f227d396",
@@ -17929,7 +18231,8 @@
 "poster type",
 "letters",
 "book page"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-ba6b75ac",
@@ -17992,7 +18295,8 @@
 "garment",
 "woven",
 "ancient"
-]
+],
+"r": 0.705
 },
 {
 "id": "ix-128238",
@@ -18049,7 +18353,8 @@
 "relief",
 "christian",
 "grey background"
-]
+],
+"r": 1.2121
 },
 {
 "id": "ch-e8396208",
@@ -18102,7 +18407,8 @@
 "study",
 "throne",
 "classical"
-]
+],
+"r": 1.0283
 },
 {
 "id": "pd-381f45da",
@@ -18164,7 +18470,8 @@
 "pink",
 "colored",
 "figures"
-]
+],
+"r": 1.444
 },
 {
 "id": "ix-131325",
@@ -18222,7 +18529,8 @@
 "panel",
 "religious",
 "beige"
-]
+],
+"r": 1.0724
 },
 {
 "id": "ch-ef9ad175",
@@ -18274,7 +18582,8 @@
 "textile",
 "stars",
 "design"
-]
+],
+"r": 0.735
 },
 {
 "id": "pd-12a888ea",
@@ -18336,7 +18645,8 @@
 "petals",
 "orange",
 "flowers"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ix-133012",
@@ -18393,7 +18703,8 @@
 "ornament",
 "border",
 "grey background"
-]
+],
+"r": 1.0638
 },
 {
 "id": "ch-9a4d751a",
@@ -18445,7 +18756,8 @@
 "black and white",
 "illustration",
 "text"
-]
+],
+"r": 1.2461
 },
 {
 "id": "pd-433b0de9",
@@ -18505,7 +18817,8 @@
 "circle",
 "dark",
 "texture"
-]
+],
+"r": 1.0283
 },
 {
 "id": "ix-134872",
@@ -18568,7 +18881,8 @@
 "blue",
 "jewels",
 "ornament"
-]
+],
+"r": 0.78
 },
 {
 "id": "ch-2933bec8",
@@ -18620,7 +18934,8 @@
 "black and white",
 "oval",
 "design"
-]
+],
+"r": 1.3029
 },
 {
 "id": "pd-83fe0e12",
@@ -18687,7 +19002,8 @@
 "cart",
 "black and white",
 "hat"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-136080",
@@ -18747,7 +19063,8 @@
 "woman",
 "medieval",
 "altarpiece"
-]
+],
+"r": 2.4845
 },
 {
 "id": "ch-4dde4826",
@@ -18798,7 +19115,8 @@
 "leaves",
 "ribbon",
 "print"
-]
+],
+"r": 0.5375
 },
 {
 "id": "pd-e1745bcb",
@@ -18859,7 +19177,8 @@
 "black and white",
 "fantasy",
 "illustration"
-]
+],
+"r": 0.7425
 },
 {
 "id": "ix-136307",
@@ -18921,7 +19240,8 @@
 "panel",
 "figures",
 "medieval"
-]
+],
+"r": 0.5625
 },
 {
 "id": "ch-6b20e54e",
@@ -18974,7 +19294,8 @@
 "black and white",
 "pot",
 "urn"
-]
+],
+"r": 1.8605
 },
 {
 "id": "pd-4479a313",
@@ -19035,7 +19356,8 @@
 "trees",
 "vintage",
 "costume"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-136734",
@@ -19099,7 +19421,8 @@
 "robe",
 "tablecloth",
 "medieval"
-]
+],
+"r": 0.655
 },
 {
 "id": "ch-5a9db13e",
@@ -19151,7 +19474,8 @@
 "grey",
 "relief",
 "statue"
-]
+],
+"r": 1.2862
 },
 {
 "id": "pd-b01fac04",
@@ -19211,7 +19535,8 @@
 "stem",
 "green",
 "pink flower"
-]
+],
+"r": 1.1527
 },
 {
 "id": "ix-138194",
@@ -19273,7 +19598,8 @@
 "figure",
 "gold",
 "embroidery"
-]
+],
+"r": 0.85
 },
 {
 "id": "ch-98bacc36",
@@ -19328,7 +19654,8 @@
 "red",
 "pink",
 "square"
-]
+],
+"r": 0.975
 },
 {
 "id": "pd-d250e3fe",
@@ -19384,7 +19711,8 @@
 "animals",
 "illustration",
 "graphic"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ix-138620",
@@ -19441,7 +19769,8 @@
 "hair",
 "close-up",
 "relief"
-]
+],
+"r": 1.1204
 },
 {
 "id": "ch-59ef1b31",
@@ -19495,7 +19824,8 @@
 "handwriting",
 "decorative letters",
 "print"
-]
+],
+"r": 0.6575
 },
 {
 "id": "pd-1b373e98",
@@ -19552,7 +19882,8 @@
 "city",
 "red",
 "green"
-]
+],
+"r": 0.485
 },
 {
 "id": "ix-138919",
@@ -19616,7 +19947,8 @@
 "pink",
 "floral border",
 "torn"
-]
+],
+"r": 1.0178
 },
 {
 "id": "ad-f38ed5d3",
@@ -19669,7 +20001,8 @@
 "print",
 "pink",
 "words"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-064e5d90",
@@ -19731,7 +20064,8 @@
 "border",
 "pink",
 "nature"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-138943",
@@ -19795,7 +20129,8 @@
 "robe",
 "cloth",
 "animals"
-]
+],
+"r": 0.665
 },
 {
 "id": "ch-edbcfa18",
@@ -19849,7 +20184,8 @@
 "illustration",
 "label",
 "green"
-]
+],
+"r": 1.4706
 },
 {
 "id": "pd-f2ca51e1",
@@ -19912,7 +20248,8 @@
 "painting",
 "green",
 "figure"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-139226",
@@ -19976,7 +20313,8 @@
 "medieval",
 "saint",
 "metalwork"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-90ef9f54",
@@ -20030,7 +20368,8 @@
 "man",
 "bow",
 "text"
-]
+],
+"r": 0.6975
 },
 {
 "id": "pd-5ad72413",
@@ -20092,7 +20431,8 @@
 "black and white",
 "design",
 "pattern"
-]
+],
+"r": 0.8575
 },
 {
 "id": "ix-139227",
@@ -20150,7 +20490,8 @@
 "medieval",
 "saint",
 "figures"
-]
+],
+"r": 0.99
 },
 {
 "id": "ch-92c8c653",
@@ -20203,7 +20544,8 @@
 "pot",
 "finial",
 "sculpture"
-]
+],
+"r": 0.7125
 },
 {
 "id": "pd-0bf421b3",
@@ -20266,7 +20608,8 @@
 "buildings",
 "falling snow",
 "sky"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-139229",
@@ -20330,7 +20673,8 @@
 "figures",
 "seated figures",
 "painting"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-71a79800",
@@ -20382,7 +20726,8 @@
 "printing",
 "page",
 "patterns"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-f0a2fb76",
@@ -20445,7 +20790,8 @@
 "nude",
 "german text",
 "painting"
-]
+],
+"r": 1.4085
 },
 {
 "id": "ix-139243",
@@ -20505,7 +20851,8 @@
 "throne",
 "oval",
 "saint"
-]
+],
+"r": 1.5748
 },
 {
 "id": "ad-ef880ca2",
@@ -20558,7 +20905,8 @@
 "railroad gothic",
 "lemons",
 "horse car"
-]
+],
+"r": 1.81
 },
 {
 "id": "pd-7db05e35",
@@ -20621,7 +20969,8 @@
 "man",
 "body",
 "painting"
-]
+],
+"r": 1.0363
 },
 {
 "id": "ix-139307",
@@ -20678,7 +21027,8 @@
 "man",
 "border",
 "woven"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ch-053a5ac0",
@@ -20732,7 +21082,8 @@
 "costume",
 "standing figure",
 "pants"
-]
+],
+"r": 1.3158
 },
 {
 "id": "pd-7e4bf712",
@@ -20795,7 +21146,8 @@
 "detail",
 "black and white",
 "grooves"
-]
+],
+"r": 1.0499
 },
 {
 "id": "ix-139658",
@@ -20856,7 +21208,8 @@
 "towers",
 "decorative",
 "religious"
-]
+],
+"r": 0.885
 },
 {
 "id": "ch-4d9d9c5d",
@@ -20909,7 +21262,8 @@
 "corner",
 "motif",
 "engraving"
-]
+],
+"r": 1.3699
 },
 {
 "id": "l171",
@@ -20964,7 +21318,8 @@
 "calavera",
 "figure",
 "man"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ix-140055",
@@ -21021,7 +21376,8 @@
 "altar",
 "saint",
 "wings"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-8d01cbc5",
@@ -21074,7 +21430,8 @@
 "embossed",
 "paper",
 "lace border"
-]
+],
+"r": 1.5038
 },
 {
 "id": "pd-637bbd9c",
@@ -21136,7 +21493,8 @@
 "color",
 "fruit",
 "orchard"
-]
+],
+"r": 0.65
 },
 {
 "id": "ix-140097",
@@ -21202,7 +21560,8 @@
 "ornament",
 "figure",
 "oval"
-]
+],
+"r": 1.039
 },
 {
 "id": "ch-02ddd704",
@@ -21257,7 +21616,8 @@
 "grid",
 "black and white",
 "design"
-]
+],
+"r": 0.615
 },
 {
 "id": "pd-6d49bb2a",
@@ -21318,7 +21678,8 @@
 "text",
 "folk art",
 "animals"
-]
+],
+"r": 0.7175
 },
 {
 "id": "ix-140102",
@@ -21382,7 +21743,8 @@
 "throne",
 "emperor",
 "panel"
-]
+],
+"r": 0.6325
 },
 {
 "id": "ch-8f930526",
@@ -21434,7 +21796,8 @@
 "ornament",
 "frame",
 "print"
-]
+],
+"r": 1.4085
 },
 {
 "id": "pd-bb1f543f",
@@ -21502,7 +21865,8 @@
 "religious",
 "medieval",
 "figures"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ix-140119",
@@ -21565,7 +21929,8 @@
 "religious",
 "medieval",
 "figures"
-]
+],
+"r": 0.9275
 },
 {
 "id": "ch-2671769a",
@@ -21618,7 +21983,8 @@
 "classical",
 "carving",
 "furniture"
-]
+],
+"r": 1.4337
 },
 {
 "id": "pd-c050f33e",
@@ -21676,7 +22042,8 @@
 "industrial",
 "frame",
 "sky"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-140129",
@@ -21733,7 +22100,8 @@
 "pair",
 "figures",
 "green"
-]
+],
+"r": 0.4875
 },
 {
 "id": "ch-6caff62c",
@@ -21786,7 +22154,8 @@
 "architecture",
 "white",
 "brown"
-]
+],
+"r": 1.4337
 },
 {
 "id": "l12",
@@ -21812,7 +22181,8 @@
 "source": "Library of Congress",
 "link": "https://www.loc.gov/item/2001705611/",
 "cat": "Photography",
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:cph:3b40000:3b46000:3b46500:3b46570u/full/1536,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:cph:3b40000:3b46000:3b46500:3b46570u/full/1536,/0/default.jpg",
+"r": 0.7311
 },
 {
 "id": "ix-140254",
@@ -21873,7 +22243,8 @@
 "bench",
 "green",
 "saint"
-]
+],
+"r": 1.1331
 },
 {
 "id": "ch-dd862b4b",
@@ -21928,7 +22299,8 @@
 "textile design",
 "sketch",
 "stems"
-]
+],
+"r": 0.8225
 },
 {
 "id": "pd-fe9e6086",
@@ -21989,7 +22361,8 @@
 "medieval",
 "figures",
 "women"
-]
+],
+"r": 0.63
 },
 {
 "id": "ix-140337",
@@ -22053,7 +22426,8 @@
 "gilt",
 "shrine",
 "sacred"
-]
+],
+"r": 1.3115
 },
 {
 "id": "ch-0bb5b8a4",
@@ -22107,7 +22481,8 @@
 "tear drop",
 "sketch",
 "decorative"
-]
+],
+"r": 1.227
 },
 {
 "id": "pd-9371be5a",
@@ -22164,7 +22539,8 @@
 "blue",
 "town",
 "city"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-140343",
@@ -22228,7 +22604,8 @@
 "metal",
 "box",
 "relief"
-]
+],
+"r": 1.1527
 },
 {
 "id": "ad-5e3e370e",
@@ -22281,7 +22658,8 @@
 "brown",
 "ornate",
 "poster"
-]
+],
+"r": 1.3468
 },
 {
 "id": "y218",
@@ -22332,7 +22710,8 @@
 "shelving",
 "rows",
 "empty room"
-]
+],
+"r": 0.8025
 },
 {
 "id": "ix-140344",
@@ -22393,7 +22772,8 @@
 "box",
 "container",
 "religious"
-]
+],
+"r": 0.945
 },
 {
 "id": "ch-ece016e2",
@@ -22451,7 +22831,8 @@
 "ornate",
 "bound book",
 "decorative arts"
-]
+],
+"r": 1.4085
 },
 {
 "id": "pd-af5782b0",
@@ -22507,7 +22888,8 @@
 "book illustration",
 "sky",
 "sphere"
-]
+],
+"r": 1.0256
 },
 {
 "id": "ix-140347",
@@ -22565,7 +22947,8 @@
 "brass",
 "small figure",
 "dark background"
-]
+],
+"r": 1.0724
 },
 {
 "id": "ch-3efd49e1",
@@ -22620,7 +23003,8 @@
 "sprigs",
 "frame",
 "paper"
-]
+],
+"r": 0.6875
 },
 {
 "id": "pd-ea0d1eec",
@@ -22680,7 +23064,8 @@
 "red",
 "green",
 "blue"
-]
+],
+"r": 0.8675
 },
 {
 "id": "ix-140348",
@@ -22738,7 +23123,8 @@
 "hands",
 "feet",
 "sculpture"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ch-f30f76bd",
@@ -22791,7 +23177,8 @@
 "print",
 "curly hair",
 "mustache"
-]
+],
+"r": 1.2195
 },
 {
 "id": "pd-46823ca5",
@@ -22854,7 +23241,8 @@
 "ground",
 "arms",
 "crown"
-]
+],
+"r": 0.8225
 },
 {
 "id": "ix-140379",
@@ -22913,7 +23301,8 @@
 "sculpture",
 "religious",
 "plaque"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ch-3e16b787",
@@ -22968,7 +23357,8 @@
 "rocks",
 "ornament",
 "decorative letter"
-]
+],
+"r": 0.72
 },
 {
 "id": "pd-1378d2a8",
@@ -23027,7 +23417,8 @@
 "relief carving",
 "rome",
 "piranesi style"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-140383",
@@ -23088,7 +23479,8 @@
 "gold",
 "figure",
 "bronze"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ad-cb3f5767",
@@ -23141,7 +23533,8 @@
 "sheet",
 "alphabet",
 "typeface"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-c4885dde",
@@ -23201,7 +23594,8 @@
 "tiles",
 "design sheet",
 "furnace"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ix-140389",
@@ -23255,7 +23649,8 @@
 "figures",
 "halo",
 "medal"
-]
+],
+"r": 0.64
 },
 {
 "id": "ch-8141debe",
@@ -23308,7 +23703,8 @@
 "red border",
 "ornament",
 "paper"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-519ffed0",
@@ -23366,7 +23762,8 @@
 "medieval",
 "three panels",
 "people"
-]
+],
+"r": 0.4675
 },
 {
 "id": "ix-140395",
@@ -23430,7 +23827,8 @@
 "pattern",
 "rectangle",
 "colorful"
-]
+],
+"r": 1.5748
 },
 {
 "id": "ch-59112e7e",
@@ -23482,7 +23880,8 @@
 "cream",
 "print",
 "ivory"
-]
+],
+"r": 1.4545
 },
 {
 "id": "pd-7bb1c4d9",
@@ -23544,7 +23943,8 @@
 "gold border",
 "leafy",
 "painting"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-140396",
@@ -23601,7 +24001,8 @@
 "religious",
 "medallions",
 "pattern"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ch-edb11373",
@@ -23654,7 +24055,8 @@
 "sepia",
 "vessel",
 "decorative"
-]
+],
+"r": 1.5209
 },
 {
 "id": "pd-ed841a91",
@@ -23719,7 +24121,8 @@
 "tread",
 "shoe print",
 "close-up"
-]
+],
+"r": 0.98
 },
 {
 "id": "ix-140403",
@@ -23780,7 +24183,8 @@
 "decorative",
 "small",
 "sculpture"
-]
+],
+"r": 1.0959
 },
 {
 "id": "ch-f49c2e81",
@@ -23832,7 +24236,8 @@
 "blue coat",
 "gold border",
 "castle"
-]
+],
+"r": 1.4085
 },
 {
 "id": "l133",
@@ -23858,7 +24263,8 @@
 "source": "Library of Congress",
 "link": "https://www.loc.gov/item/95860803/",
 "cat": "Architecture",
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:cph:3g00000:3g01000:3g01800:3g01866u/full/1466,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:cph:3g00000:3g01000:3g01800:3g01866u/full/1466,/0/default.jpg",
+"r": 0.8029
 },
 {
 "id": "ix-140417",
@@ -23917,7 +24323,8 @@
 "gray",
 "dark background",
 "vessel"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ad-db6432ce",
@@ -23953,7 +24360,8 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"r": 1.5963
 },
 {
 "id": "pd-4d6e001b",
@@ -24020,7 +24428,8 @@
 "detail",
 "antenna",
 "sunlight"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-140422",
@@ -24077,7 +24486,8 @@
 "metal",
 "statue",
 "dark background"
-]
+],
+"r": 0.995
 },
 {
 "id": "ad-69e00e1c",
@@ -24133,7 +24543,8 @@
 "diagram",
 "old book",
 "plate"
-]
+],
+"r": 0.74
 },
 {
 "id": "pd-5f31939a",
@@ -24196,7 +24607,8 @@
 "engraving",
 "historical scene",
 "figures"
-]
+],
+"r": 0.8675
 },
 {
 "id": "ix-140446",
@@ -24251,7 +24663,8 @@
 "ornate",
 "decorative",
 "pendant"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ch-aa59d876",
@@ -24304,7 +24717,8 @@
 "pale",
 "paper",
 "annotations"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-74ec5a3e",
@@ -24366,7 +24780,8 @@
 "gold border",
 "painting",
 "leafy"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-140464",
@@ -24430,7 +24845,8 @@
 "two panels",
 "gilt",
 "blue"
-]
+],
+"r": 0.8825
 },
 {
 "id": "ch-1366c119",
@@ -24485,7 +24901,8 @@
 "leaves",
 "decorative",
 "bowl"
-]
+],
+"r": 1.2618
 },
 {
 "id": "pd-9467fa91",
@@ -24539,7 +24956,8 @@
 "spotted",
 "caption",
 "floating"
-]
+],
+"r": 0.87
 },
 {
 "id": "ix-140469",
@@ -24603,7 +25021,8 @@
 "christ",
 "praying",
 "people"
-]
+],
+"r": 1.0025
 },
 {
 "id": "ch-945992f2",
@@ -24656,7 +25075,8 @@
 "watercolor",
 "fan",
 "fashion"
-]
+],
+"r": 1.4815
 },
 {
 "id": "pd-491f2849",
@@ -24722,7 +25142,8 @@
 "sepia",
 "space photo",
 "antenna"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-140596",
@@ -24780,7 +25201,8 @@
 "panel",
 "inlay",
 "relief"
-]
+],
+"r": 0.7475
 },
 {
 "id": "ch-a244aa69",
@@ -24832,7 +25254,8 @@
 "people",
 "seaside",
 "hand colored"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-ef504df0",
@@ -24895,7 +25318,8 @@
 "educational",
 "border",
 "textile"
-]
+],
+"r": 1.005
 },
 {
 "id": "ix-140608",
@@ -24959,7 +25383,8 @@
 "panel",
 "praying",
 "grey background"
-]
+],
+"r": 0.6275
 },
 {
 "id": "ch-ee114e08",
@@ -25012,7 +25437,8 @@
 "sleeves",
 "illustration",
 "color print"
-]
+],
+"r": 1.3514
 },
 {
 "id": "pd-faf6473c",
@@ -25078,7 +25504,8 @@
 "vase",
 "bird",
 "animal"
-]
+],
+"r": 0.7625
 },
 {
 "id": "ix-140618",
@@ -25144,7 +25571,8 @@
 "architecture",
 "pointed arch",
 "panel"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ad-23aa1eab",
@@ -25196,7 +25624,8 @@
 "paper",
 "notation",
 "book"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-36b15443",
@@ -25261,7 +25690,8 @@
 "photograph",
 "hill",
 "horizon"
-]
+],
+"r": 0.98
 },
 {
 "id": "ix-140633",
@@ -25326,7 +25756,8 @@
 "figures",
 "panel",
 "architecture"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ch-85322fa4",
@@ -25379,7 +25810,8 @@
 "ornament",
 "gray",
 "crossed poles"
-]
+],
+"r": 1.476
 },
 {
 "id": "pd-27e3f74a",
@@ -25442,7 +25874,8 @@
 "man",
 "bowl",
 "miniature"
-]
+],
+"r": 0.945
 },
 {
 "id": "ix-140676",
@@ -25500,7 +25933,8 @@
 "mourners",
 "stand",
 "saints"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ch-0df2bbaf",
@@ -25554,7 +25988,8 @@
 "seal",
 "scroll",
 "pale"
-]
+],
+"r": 0.855
 },
 {
 "id": "pd-6a442538",
@@ -25624,7 +26059,8 @@
 "faces on chest",
 "landscape",
 "flowers"
-]
+],
+"r": 0.85
 },
 {
 "id": "ix-140680",
@@ -25685,7 +26121,8 @@
 "drapery",
 "base",
 "figures"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ch-7e2e50c3",
@@ -25738,7 +26175,8 @@
 "interior",
 "cartouche",
 "carved"
-]
+],
+"r": 1.3029
 },
 {
 "id": "pd-c1954608",
@@ -25803,7 +26241,8 @@
 "ice lake",
 "damned souls",
 "dense composition"
-]
+],
+"r": 0.76
 },
 {
 "id": "ix-140685",
@@ -25863,7 +26302,8 @@
 "light",
 "tunic",
 "pale"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ch-69a3b361",
@@ -25918,7 +26358,8 @@
 "pattern",
 "drawing",
 "ornamental letter"
-]
+],
+"r": 1.1905
 },
 {
 "id": "pd-fc58f61a",
@@ -25989,7 +26430,8 @@
 "figure",
 "frame",
 "rose"
-]
+],
+"r": 1.3841
 },
 {
 "id": "ix-140695",
@@ -26057,7 +26499,8 @@
 "robe",
 "altarpiece",
 "cream"
-]
+],
+"r": 1.476
 },
 {
 "id": "ch-cc78c229",
@@ -26116,7 +26559,8 @@
 "decoration",
 "gold",
 "room"
-]
+],
+"r": 0.875
 },
 {
 "id": "pd-f960509d",
@@ -26181,7 +26625,8 @@
 "saddle",
 "dress",
 "wood"
-]
+],
+"r": 0.7625
 },
 {
 "id": "ix-140708",
@@ -26242,7 +26687,8 @@
 "beard",
 "panel",
 "cream"
-]
+],
+"r": 0.9925
 },
 {
 "id": "ch-f745433d",
@@ -26302,7 +26748,8 @@
 "mammals",
 "sheet",
 "pattern"
-]
+],
+"r": 0.72
 },
 {
 "id": "pd-301d6c50",
@@ -26366,7 +26813,8 @@
 "leaves",
 "decorative",
 "jewelry design"
-]
+],
+"r": 1.3514
 },
 {
 "id": "ix-142097",
@@ -26426,7 +26874,8 @@
 "carved",
 "statuette",
 "beard"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ad-428fdf0b",
@@ -26480,7 +26929,8 @@
 "words",
 "serif type",
 "print"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-01023a28",
@@ -26545,7 +26995,8 @@
 "abstract",
 "figures",
 "people"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ix-147136",
@@ -26604,7 +27055,8 @@
 "frame",
 "gray",
 "rope pattern"
-]
+],
+"r": 0.885
 },
 {
 "id": "ch-209bd937",
@@ -26661,7 +27113,8 @@
 "shore",
 "people",
 "soldiers"
-]
+],
+"r": 0.62
 },
 {
 "id": "pd-d4ed898f",
@@ -26724,7 +27177,8 @@
 "oval",
 "arch",
 "pillar"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-147137",
@@ -26785,7 +27239,8 @@
 "wings",
 "hands",
 "ornament"
-]
+],
+"r": 0.585
 },
 {
 "id": "ch-a8fcf810",
@@ -26840,7 +27295,8 @@
 "folk art",
 "paper",
 "sun"
-]
+],
+"r": 1.227
 },
 {
 "id": "pd-e21d0a5c",
@@ -26910,7 +27366,8 @@
 "face",
 "buttons",
 "plaid"
-]
+],
+"r": 1.4925
 },
 {
 "id": "ix-148072",
@@ -26964,7 +27421,8 @@
 "brown",
 "ornament",
 "reclining figure"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-9e28ef03",
@@ -27018,7 +27476,8 @@
 "oval",
 "decoration",
 "study"
-]
+],
+"r": 1.4652
 },
 {
 "id": "y193",
@@ -27071,7 +27530,8 @@
 "street",
 "grass",
 "wall"
-]
+],
+"r": 0.8075
 },
 {
 "id": "ix-148318",
@@ -27129,7 +27589,8 @@
 "sculpture",
 "rim",
 "light"
-]
+],
+"r": 0.7
 },
 {
 "id": "ch-9fb32ae9",
@@ -27187,7 +27648,8 @@
 "colored print",
 "grass",
 "house"
-]
+],
+"r": 1.2461
 },
 {
 "id": "l151",
@@ -27252,7 +27714,8 @@
 "square",
 "modernist",
 "canvas"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-148319",
@@ -27310,7 +27773,8 @@
 "rim",
 "lid",
 "relief"
-]
+],
+"r": 1.1799
 },
 {
 "id": "ch-05f06fde",
@@ -27367,7 +27831,8 @@
 "wall",
 "rafters",
 "colored"
-]
+],
+"r": 0.6475
 },
 {
 "id": "pd-8ab58889",
@@ -27427,7 +27892,8 @@
 "fence",
 "architecture",
 "gatehouse"
-]
+],
+"r": 0.69
 },
 {
 "id": "ix-148320",
@@ -27486,7 +27952,8 @@
 "carved",
 "smooth",
 "tail"
-]
+],
+"r": 0.6
 },
 {
 "id": "ad-6a3fb9be",
@@ -27539,7 +28006,8 @@
 "paper",
 "display type",
 "sample"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-c062de69",
@@ -27603,7 +28071,8 @@
 "yellow border",
 "pink border",
 "illustration"
-]
+],
+"r": 1.1173
 },
 {
 "id": "ix-148682",
@@ -27669,7 +28138,8 @@
 "ornament",
 "museum label",
 "object"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-586e9e72",
@@ -27726,7 +28196,8 @@
 "pedestal",
 "black and white",
 "architecture"
-]
+],
+"r": 1.3986
 },
 {
 "id": "pd-7d435e2e",
@@ -27794,7 +28265,8 @@
 "black and white",
 "print",
 "guards"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-148892",
@@ -27856,7 +28328,8 @@
 "brown",
 "panel",
 "niche"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-755482da",
@@ -27912,7 +28385,8 @@
 "paper",
 "tulip",
 "ornament"
-]
+],
+"r": 0.84
 },
 {
 "id": "pd-4f06e78b",
@@ -27973,7 +28447,8 @@
 "specimen",
 "pale",
 "dark border"
-]
+],
+"r": 1.0283
 },
 {
 "id": "ix-149170",
@@ -28032,7 +28507,8 @@
 "gray background",
 "religious",
 "body"
-]
+],
+"r": 1.2384
 },
 {
 "id": "ch-414157c0",
@@ -28090,7 +28566,8 @@
 "fence",
 "caption",
 "print"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-109c6866",
@@ -28159,7 +28636,8 @@
 "yellow",
 "black and white",
 "tower"
-]
+],
+"r": 0.8125
 },
 {
 "id": "ix-149396",
@@ -28219,7 +28697,8 @@
 "gold",
 "religious",
 "gray background"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-f49a3e8d",
@@ -28272,7 +28751,8 @@
 "french text",
 "stains",
 "tan"
-]
+],
+"r": 1.487
 },
 {
 "id": "pd-59d16599",
@@ -28328,7 +28808,8 @@
 "bird",
 "cover page",
 "design"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ix-149399",
@@ -28387,7 +28868,8 @@
 "shiny",
 "gray background",
 "ornament"
-]
+],
+"r": 1.1268
 },
 {
 "id": "ch-f16fbd43",
@@ -28444,7 +28926,8 @@
 "gray wash",
 "ornament",
 "balustrade"
-]
+],
+"r": 1.6598
 },
 {
 "id": "pd-2502c9fe",
@@ -28502,7 +28985,8 @@
 "red",
 "yellow",
 "brown"
-]
+],
+"r": 1.4184
 },
 {
 "id": "ix-149400",
@@ -28561,7 +29045,8 @@
 "religious",
 "gray background",
 "ornament"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ch-bfa901d2",
@@ -28616,7 +29101,8 @@
 "cream",
 "lattice",
 "cloth"
-]
+],
+"r": 1.2903
 },
 {
 "id": "pd-065f5ac3",
@@ -28675,7 +29161,8 @@
 "text",
 "caption",
 "baking"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-149407",
@@ -28731,7 +29218,8 @@
 "tiles",
 "squares",
 "dark"
-]
+],
+"r": 1.7699
 },
 {
 "id": "ch-195644b4",
@@ -28788,7 +29276,8 @@
 "painting",
 "colored print",
 "cabinet"
-]
+],
+"r": 0.7075
 },
 {
 "id": "pd-97ab3435",
@@ -28854,7 +29343,8 @@
 "color photograph",
 "greece",
 "awning"
-]
+],
+"r": 0.74
 },
 {
 "id": "ix-149822",
@@ -28916,7 +29406,8 @@
 "metalwork",
 "grey background",
 "dragon"
-]
+],
+"r": 0.9725
 },
 {
 "id": "ch-4c8e90be",
@@ -28971,7 +29462,8 @@
 "textile",
 "weaving",
 "plate"
-]
+],
+"r": 1.5326
 },
 {
 "id": "pd-811107ac",
@@ -29034,7 +29526,8 @@
 "border",
 "fabric",
 "lines"
-]
+],
+"r": 0.81
 },
 {
 "id": "ix-149907",
@@ -29098,7 +29591,8 @@
 "relief",
 "halo",
 "chest"
-]
+],
+"r": 0.88
 },
 {
 "id": "ch-b4414448",
@@ -29153,7 +29647,8 @@
 "hat",
 "dress",
 "street"
-]
+],
+"r": 0.655
 },
 {
 "id": "pd-c0c1f51e",
@@ -29211,7 +29706,8 @@
 "print",
 "illustration",
 "wreath"
-]
+],
+"r": 1.0204
 },
 {
 "id": "ix-151335",
@@ -29275,7 +29771,8 @@
 "bone",
 "religious scene",
 "pale"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-1bf244e6",
@@ -29330,7 +29827,8 @@
 "design",
 "vines",
 "sprigs"
-]
+],
+"r": 0.6325
 },
 {
 "id": "pd-a44b83f2",
@@ -29395,7 +29893,8 @@
 "figure",
 "standing",
 "wrap"
-]
+],
+"r": 1.6393
 },
 {
 "id": "ix-153684",
@@ -29456,7 +29955,8 @@
 "relief",
 "figure",
 "personification"
-]
+],
+"r": 1.005
 },
 {
 "id": "ch-8ddac944",
@@ -29509,7 +30009,8 @@
 "drawing",
 "ornament",
 "center"
-]
+],
+"r": 0.8975
 },
 {
 "id": "pd-f658baa9",
@@ -29568,7 +30069,8 @@
 "dress",
 "figurine",
 "animal"
-]
+],
+"r": 1.3746
 },
 {
 "id": "ix-153697",
@@ -29624,7 +30126,8 @@
 "bowl",
 "footed",
 "vessel"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-f21b4649",
@@ -29677,7 +30180,8 @@
 "standing",
 "cap",
 "nude"
-]
+],
+"r": 1.3333
 },
 {
 "id": "pd-6df51f83",
@@ -29736,7 +30240,8 @@
 "vines",
 "bench",
 "hedge"
-]
+],
+"r": 1.0444
 },
 {
 "id": "ix-153699",
@@ -29789,7 +30294,8 @@
 "engraved band",
 "container",
 "tall"
-]
+],
+"r": 1.005
 },
 {
 "id": "ch-474aaa0d",
@@ -29843,7 +30349,8 @@
 "standing",
 "drawing",
 "paper"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-b08495a2",
@@ -29904,7 +30411,8 @@
 "botanical",
 "border",
 "frame"
-]
+],
+"r": 0.9875
 },
 {
 "id": "ix-159437",
@@ -29968,7 +30476,8 @@
 "halo",
 "altar",
 "panel"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ch-561d8c5d",
@@ -30024,7 +30533,8 @@
 "sketch",
 "decoration",
 "carving"
-]
+],
+"r": 1.3514
 },
 {
 "id": "pd-4433c436",
@@ -30092,7 +30602,8 @@
 "color print",
 "construction",
 "man"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-160948",
@@ -30149,7 +30660,8 @@
 "grill",
 "inscription",
 "glass"
-]
+],
+"r": 2.0
 },
 {
 "id": "ch-c92d467f",
@@ -30201,7 +30713,8 @@
 "kanji",
 "strokes",
 "print"
-]
+],
+"r": 1.9608
 },
 {
 "id": "pd-c791e9bc",
@@ -30261,7 +30774,8 @@
 "sitting",
 "print",
 "shadow"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-163105",
@@ -30319,7 +30833,8 @@
 "metal",
 "tail",
 "decorative"
-]
+],
+"r": 1.1561
 },
 {
 "id": "ad-158c566f",
@@ -30371,7 +30886,8 @@
 "illustration",
 "print",
 "title"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-2df7ee58",
@@ -30434,7 +30950,8 @@
 "drawing",
 "text",
 "people"
-]
+],
+"r": 0.725
 },
 {
 "id": "ix-165275",
@@ -30499,7 +31016,8 @@
 "saint",
 "figures",
 "wooden frame"
-]
+],
+"r": 0.825
 },
 {
 "id": "ad-56ea0ddb",
@@ -30550,7 +31068,8 @@
 "page",
 "words",
 "printed text"
-]
+],
+"r": 1.7699
 },
 {
 "id": "pd-ac819a37",
@@ -30612,7 +31131,8 @@
 "landscape",
 "two panels",
 "nature"
-]
+],
+"r": 0.6825
 },
 {
 "id": "ix-165521",
@@ -30674,7 +31194,8 @@
 "brown",
 "wooden",
 "mother"
-]
+],
+"r": 1.6129
 },
 {
 "id": "ad-9108428e",
@@ -30728,7 +31249,8 @@
 "page",
 "print",
 "flourish"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-549c8edb",
@@ -30791,7 +31313,8 @@
 "handwriting",
 "hand-colored",
 "drawing"
-]
+],
+"r": 0.645
 },
 {
 "id": "ix-165523",
@@ -30850,7 +31373,8 @@
 "drapery",
 "pale",
 "carved"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-779979a7",
@@ -30902,7 +31426,8 @@
 "paper",
 "diagram",
 "labels"
-]
+],
+"r": 1.476
 },
 {
 "id": "pd-ed7e3884",
@@ -30965,7 +31490,8 @@
 "yellow",
 "gold",
 "beams"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-171762",
@@ -31028,7 +31554,8 @@
 "figures",
 "throne",
 "wings"
-]
+],
+"r": 1.087
 },
 {
 "id": "ch-469c9939",
@@ -31085,7 +31612,8 @@
 "rectangle",
 "paper",
 "design"
-]
+],
+"r": 0.675
 },
 {
 "id": "l123",
@@ -31148,7 +31676,8 @@
 "dark hair",
 "oil painting",
 "night"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ix-172550",
@@ -31205,7 +31734,8 @@
 "carving",
 "octagonal",
 "relief"
-]
+],
+"r": 1.0471
 },
 {
 "id": "ad-a97f236f",
@@ -31259,7 +31789,8 @@
 "print",
 "ornament",
 "letter"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-8a2fe31c",
@@ -31321,7 +31852,8 @@
 "wheel",
 "lamp",
 "dirt road"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-172746",
@@ -31385,7 +31917,8 @@
 "ornament",
 "inscription",
 "decorative"
-]
+],
+"r": 0.93
 },
 {
 "id": "ch-5214c674",
@@ -31437,7 +31970,8 @@
 "decorative",
 "shield",
 "wreath"
-]
+],
+"r": 1.4184
 },
 {
 "id": "pd-f8605b3d",
@@ -31497,7 +32031,8 @@
 "sepia",
 "print",
 "rugged"
-]
+],
+"r": 0.615
 },
 {
 "id": "ix-172748",
@@ -31561,7 +32096,8 @@
 "base",
 "metal",
 "bowl"
-]
+],
+"r": 1.0929
 },
 {
 "id": "ch-8240b0f7",
@@ -31615,7 +32151,8 @@
 "graphite",
 "study",
 "figures"
-]
+],
+"r": 0.93
 },
 {
 "id": "pd-c3e039c7",
@@ -31679,7 +32216,8 @@
 "standing",
 "boy",
 "calligraphy"
-]
+],
+"r": 1.3986
 },
 {
 "id": "ix-173000",
@@ -31739,7 +32277,8 @@
 "cloisonne",
 "panel",
 "winged figures"
-]
+],
+"r": 1.8868
 },
 {
 "id": "ad-2ea18b93",
@@ -31791,7 +32330,8 @@
 "text",
 "page",
 "fonts"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-9876925e",
@@ -31858,7 +32398,8 @@
 "print",
 "pool",
 "column"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-173055",
@@ -31917,7 +32458,8 @@
 "disc",
 "religious",
 "jewel"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-b4ebac37",
@@ -31970,7 +32512,8 @@
 "magazine",
 "paper",
 "animal"
-]
+],
+"r": 1.1976
 },
 {
 "id": "pd-c12c2b99",
@@ -32031,7 +32574,8 @@
 "marine animal",
 "underwater",
 "lithograph"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-173074",
@@ -32088,7 +32632,8 @@
 "book",
 "robe",
 "panel"
-]
+],
+"r": 1.4925
 },
 {
 "id": "ch-fa7cdfc6",
@@ -32145,7 +32690,8 @@
 "man",
 "woman",
 "bird"
-]
+],
+"r": 1.2618
 },
 {
 "id": "pd-b87e5e9c",
@@ -32208,7 +32754,8 @@
 "standing",
 "feathers",
 "sheet"
-]
+],
+"r": 0.755
 },
 {
 "id": "ix-173081",
@@ -32266,7 +32813,8 @@
 "robe",
 "hand raised",
 "panel"
-]
+],
+"r": 1.3793
 },
 {
 "id": "ad-55e9afb3",
@@ -32319,7 +32867,8 @@
 "display type",
 "print",
 "sample sheet"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-89c7d45e",
@@ -32377,7 +32926,8 @@
 "decorative",
 "jewelry design",
 "embroidery design"
-]
+],
+"r": 0.85
 },
 {
 "id": "ix-173087",
@@ -32433,7 +32983,8 @@
 "robe",
 "panel",
 "man"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ch-da953bc0",
@@ -32486,7 +33037,8 @@
 "painting",
 "watercolor",
 "colorful"
-]
+],
+"r": 0.76
 },
 {
 "id": "pd-e6de776d",
@@ -32544,7 +33096,8 @@
 "arch",
 "pool",
 "room"
-]
+],
+"r": 0.745
 },
 {
 "id": "ix-173091",
@@ -32599,7 +33152,8 @@
 "figure",
 "plaque",
 "bronze"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-4ec52349",
@@ -32651,7 +33205,8 @@
 "ornament",
 "stars",
 "concentric"
-]
+],
+"r": 1.1142
 },
 {
 "id": "pd-a2666533",
@@ -32717,7 +33272,8 @@
 "painting",
 "waves",
 "sea creatures"
-]
+],
+"r": 0.8525
 },
 {
 "id": "ix-173161",
@@ -32780,7 +33336,8 @@
 "religious",
 "table",
 "scene"
-]
+],
+"r": 0.915
 },
 {
 "id": "ch-7910e854",
@@ -32831,7 +33388,8 @@
 "cover",
 "decorative paper",
 "wrapper"
-]
+],
+"r": 1.2539
 },
 {
 "id": "pd-777efdc6",
@@ -32888,7 +33446,8 @@
 "lithograph",
 "black and white",
 "engraving"
-]
+],
+"r": 0.7725
 },
 {
 "id": "ix-173181",
@@ -32952,7 +33511,8 @@
 "religious",
 "cream",
 "saint"
-]
+],
+"r": 0.8325
 },
 {
 "id": "ch-7e615c7b",
@@ -33003,7 +33563,8 @@
 "gray",
 "sketch",
 "object"
-]
+],
+"r": 1.6598
 },
 {
 "id": "l144",
@@ -33070,7 +33631,8 @@
 "two people",
 "lettering",
 "dress"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ix-173191",
@@ -33129,7 +33691,8 @@
 "figure",
 "plaque",
 "dark"
-]
+],
+"r": 1.7241
 },
 {
 "id": "ch-e8a18099",
@@ -33182,7 +33745,8 @@
 "spiral",
 "ironwork",
 "railing"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-62dcbb96",
@@ -33245,7 +33809,8 @@
 "sky",
 "red banner",
 "lettering"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-173192",
@@ -33306,7 +33871,8 @@
 "metalwork",
 "panel",
 "bronze"
-]
+],
+"r": 1.1494
 },
 {
 "id": "ch-31851d52",
@@ -33358,7 +33924,8 @@
 "water",
 "sepia",
 "paper"
-]
+],
+"r": 0.8125
 },
 {
 "id": "pd-767645be",
@@ -33416,7 +33983,8 @@
 "print",
 "hand colored",
 "room"
-]
+],
+"r": 0.645
 },
 {
 "id": "ix-173193",
@@ -33473,7 +34041,8 @@
 "robe",
 "metalwork",
 "panel"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ch-3ee4c183",
@@ -33526,7 +34095,8 @@
 "pattern",
 "drawing",
 "paper"
-]
+],
+"r": 1.3514
 },
 {
 "id": "pd-90a6f58c",
@@ -33582,7 +34152,8 @@
 "print",
 "plan",
 "elevation"
-]
+],
+"r": 0.8075
 },
 {
 "id": "ix-173257",
@@ -33637,7 +34208,8 @@
 "enamel",
 "ivory",
 "relic"
-]
+],
+"r": 1.25
 },
 {
 "id": "ad-f86e7808",
@@ -33687,7 +34259,8 @@
 "paper",
 "beige",
 "article"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-65827bcd",
@@ -33744,7 +34317,8 @@
 "relief",
 "engraving",
 "black and white"
-]
+],
+"r": 0.82
 },
 {
 "id": "ix-173353",
@@ -33801,7 +34375,8 @@
 "panel",
 "metalwork",
 "saint"
-]
+],
+"r": 1.8692
 },
 {
 "id": "ch-4d49bced",
@@ -33854,7 +34429,8 @@
 "foliage",
 "sketch",
 "vine"
-]
+],
+"r": 1.5385
 },
 {
 "id": "pd-ea92a259",
@@ -33913,7 +34489,8 @@
 "water",
 "rock",
 "sky"
-]
+],
+"r": 0.6075
 },
 {
 "id": "ix-173433",
@@ -33969,7 +34546,8 @@
 "robe",
 "saint",
 "jewel"
-]
+],
+"r": 0.995
 },
 {
 "id": "ch-4e94e7c3",
@@ -34020,7 +34598,8 @@
 "book page",
 "black and white",
 "frame"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-c9862197",
@@ -34085,7 +34664,8 @@
 "yellow",
 "field",
 "wagon"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-173523",
@@ -34143,7 +34723,8 @@
 "robe",
 "metalwork",
 "panel"
-]
+],
+"r": 1.4981
 },
 {
 "id": "ch-a55668ee",
@@ -34196,7 +34777,8 @@
 "tall",
 "pale",
 "colorful"
-]
+],
+"r": 1.99
 },
 {
 "id": "pd-8a04a082",
@@ -34259,7 +34841,8 @@
 "arch",
 "fire",
 "figures"
-]
+],
+"r": 0.7125
 },
 {
 "id": "ix-173524",
@@ -34316,7 +34899,8 @@
 "metalwork",
 "men",
 "standing"
-]
+],
+"r": 0.6825
 },
 {
 "id": "ad-0928e93a",
@@ -34367,7 +34951,8 @@
 "printing type",
 "letters",
 "calligraphy"
-]
+],
+"r": 1.3559
 },
 {
 "id": "pd-137949be",
@@ -34422,7 +35007,8 @@
 "palmistry",
 "fingers",
 "decorative border"
-]
+],
+"r": 0.6775
 },
 {
 "id": "ix-173529",
@@ -34479,7 +35065,8 @@
 "metalwork",
 "woman",
 "letters"
-]
+],
+"r": 0.97
 },
 {
 "id": "ch-948b266f",
@@ -34532,7 +35119,8 @@
 "frame",
 "chair",
 "bust"
-]
+],
+"r": 1.278
 },
 {
 "id": "pd-5c157295",
@@ -34590,7 +35178,8 @@
 "1613",
 "engraving",
 "pattern"
-]
+],
+"r": 1.3468
 },
 {
 "id": "ix-173550",
@@ -34645,7 +35234,8 @@
 "ivory",
 "relic",
 "dark background"
-]
+],
+"r": 1.3158
 },
 {
 "id": "ch-e48e76c4",
@@ -34700,7 +35290,8 @@
 "lettering",
 "book page",
 "architectural ornament"
-]
+],
+"r": 1.4085
 },
 {
 "id": "pd-06905d11",
@@ -34765,7 +35356,8 @@
 "floral pattern",
 "border",
 "symmetrical"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ix-173555",
@@ -34824,7 +35416,8 @@
 "gilt",
 "tower",
 "crystal"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ch-aee2f670",
@@ -34877,7 +35470,8 @@
 "flowers",
 "engraving",
 "black and white"
-]
+],
+"r": 1.4652
 },
 {
 "id": "pd-49a6c1c8",
@@ -34943,7 +35537,8 @@
 "body",
 "standing",
 "latin text"
-]
+],
+"r": 1.4184
 },
 {
 "id": "ix-173626",
@@ -35009,7 +35604,8 @@
 "medieval",
 "saints",
 "three panels"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ad-6ef6b27d",
@@ -35064,7 +35660,8 @@
 "page",
 "shadow type",
 "outline type"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-fa3bf009",
@@ -35129,7 +35726,8 @@
 "astronomy",
 "dots",
 "stitching"
-]
+],
+"r": 0.8275
 },
 {
 "id": "ix-173655",
@@ -35193,7 +35791,8 @@
 "crest",
 "jewels",
 "panels"
-]
+],
+"r": 0.8425
 },
 {
 "id": "ch-a1510a58",
@@ -35247,7 +35846,8 @@
 "landscape",
 "branches",
 "white on black"
-]
+],
+"r": 0.6525
 },
 {
 "id": "pd-a7814d36",
@@ -35313,7 +35913,8 @@
 "pottery",
 "stone wall",
 "trellis"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-173659",
@@ -35376,7 +35977,8 @@
 "ornament",
 "panels",
 "gilded"
-]
+],
+"r": 0.775
 },
 {
 "id": "ch-fec0c3b6",
@@ -35433,7 +36035,8 @@
 "beast",
 "tendrils",
 "brown ink"
-]
+],
+"r": 0.795
 },
 {
 "id": "pd-7ba3a24f",
@@ -35497,7 +36100,8 @@
 "inset",
 "dots",
 "cells"
-]
+],
+"r": 1.444
 },
 {
 "id": "ix-173669",
@@ -35563,7 +36167,8 @@
 "jewels",
 "two panels",
 "gilt"
-]
+],
+"r": 0.73
 },
 {
 "id": "ch-8be990b3",
@@ -35618,7 +36223,8 @@
 "garland",
 "grey",
 "paper"
-]
+],
+"r": 1.5504
 },
 {
 "id": "pd-b1fb3982",
@@ -35683,7 +36289,8 @@
 "vintage photo",
 "painted backdrop",
 "vase"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ix-173687",
@@ -35742,7 +36349,8 @@
 "maria",
 "red dots",
 "robes"
-]
+],
+"r": 1.005
 },
 {
 "id": "ch-5ef26a98",
@@ -35795,7 +36403,8 @@
 "lady",
 "ornamental border",
 "stain"
-]
+],
+"r": 1.3115
 },
 {
 "id": "pd-12ecb4d9",
@@ -35859,7 +36468,8 @@
 "frame",
 "pink",
 "yellow"
-]
+],
+"r": 1.1299
 },
 {
 "id": "ix-173694",
@@ -35919,7 +36529,8 @@
 "relief",
 "frame",
 "two panels"
-]
+],
+"r": 0.3275
 },
 {
 "id": "ch-72ed5787",
@@ -35974,7 +36585,8 @@
 "illustration",
 "cream background",
 "vintage"
-]
+],
+"r": 1.4925
 },
 {
 "id": "pd-b95f15df",
@@ -36038,7 +36650,8 @@
 "emblem",
 "ornament",
 "clouds"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ix-173695",
@@ -36103,7 +36716,8 @@
 "object",
 "columns",
 "tiles"
-]
+],
+"r": 1.6461
 },
 {
 "id": "ch-836b1fc3",
@@ -36160,7 +36774,8 @@
 "cliffs",
 "brown tone",
 "nevada falls"
-]
+],
+"r": 1.5152
 },
 {
 "id": "pd-146f93a5",
@@ -36219,7 +36834,8 @@
 "shoreline",
 "town",
 "handwritten caption"
-]
+],
+"r": 1.0101
 },
 {
 "id": "ix-173696",
@@ -36280,7 +36896,8 @@
 "seated",
 "brass",
 "gilt"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-53fd409b",
@@ -36335,7 +36952,8 @@
 "advertisement",
 "geometric",
 "bordered"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-088cc041",
@@ -36398,7 +37016,8 @@
 "instrument",
 "music",
 "palace"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-174988",
@@ -36465,7 +37084,8 @@
 "garment",
 "arches",
 "angel"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ch-d6afa704",
@@ -36520,7 +37140,8 @@
 "pink",
 "peep show",
 "illustrated"
-]
+],
+"r": 0.6325
 },
 {
 "id": "pd-95123929",
@@ -36583,7 +37204,8 @@
 "manuscript",
 "watercolor",
 "foliage"
-]
+],
+"r": 1.2158
 },
 {
 "id": "ix-174990",
@@ -36648,7 +37270,8 @@
 "long",
 "fabric",
 "fringe"
-]
+],
+"r": 2.454
 },
 {
 "id": "ch-e313e95b",
@@ -36701,7 +37324,8 @@
 "jug",
 "shadow",
 "stone base"
-]
+],
+"r": 1.4493
 },
 {
 "id": "pd-7a5b2871",
@@ -36765,7 +37389,8 @@
 "room",
 "cherub",
 "painter"
-]
+],
+"r": 1.0444
 },
 {
 "id": "ix-174991",
@@ -36825,7 +37450,8 @@
 "saints",
 "fringe",
 "narrow"
-]
+],
+"r": 0.445
 },
 {
 "id": "ch-a9b476ee",
@@ -36879,7 +37505,8 @@
 "wall",
 "garland",
 "print plate"
-]
+],
+"r": 2.0619
 },
 {
 "id": "pd-90b3b351",
@@ -36936,7 +37563,8 @@
 "drawing",
 "rough lines",
 "tree"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-175191",
@@ -37001,7 +37629,8 @@
 "altar cloth",
 "stitching",
 "fabric"
-]
+],
+"r": 0.305
 },
 {
 "id": "ch-baa0e329",
@@ -37057,7 +37686,8 @@
 "purple",
 "panel",
 "mural"
-]
+],
+"r": 0.5675
 },
 {
 "id": "pd-c4c18547",
@@ -37121,7 +37751,8 @@
 "clouds",
 "crowd",
 "lettering"
-]
+],
+"r": 0.67
 },
 {
 "id": "ix-175340",
@@ -37187,7 +37818,8 @@
 "white",
 "tower",
 "sculpture"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-6922e50c",
@@ -37243,7 +37875,8 @@
 "shadow",
 "pitcher",
 "black"
-]
+],
+"r": 1.2821
 },
 {
 "id": "pd-beef1673",
@@ -37306,7 +37939,8 @@
 "yellow border",
 "serrated leaves",
 "ground"
-]
+],
+"r": 1.1696
 },
 {
 "id": "ix-177200",
@@ -37367,7 +38001,8 @@
 "tempera",
 "baby",
 "medieval"
-]
+],
+"r": 1.3158
 },
 {
 "id": "ch-3aa16229",
@@ -37421,7 +38056,8 @@
 "fireplace",
 "carving",
 "decorative"
-]
+],
+"r": 1.3029
 },
 {
 "id": "pd-30d365e2",
@@ -37489,7 +38125,8 @@
 "black and white",
 "print",
 "inscription"
-]
+],
+"r": 1.444
 },
 {
 "id": "ix-179863",
@@ -37553,7 +38190,8 @@
 "orange",
 "figure",
 "sculpture"
-]
+],
+"r": 2.0408
 },
 {
 "id": "ch-59adb316",
@@ -37608,7 +38246,8 @@
 "antlers",
 "herd",
 "wildlife"
-]
+],
+"r": 0.4575
 },
 {
 "id": "pd-e9509eba",
@@ -37673,7 +38312,8 @@
 "german text",
 "hand-colored",
 "night sky"
-]
+],
+"r": 0.7
 },
 {
 "id": "ix-179864",
@@ -37738,7 +38378,8 @@
 "reliquary",
 "crystal",
 "gilt"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ch-035141ce",
@@ -37789,7 +38430,8 @@
 "two-page spread",
 "humor",
 "figure"
-]
+],
+"r": 2.7211
 },
 {
 "id": "pd-d3620704",
@@ -37852,7 +38494,8 @@
 "engraving",
 "illustration",
 "border"
-]
+],
+"r": 0.885
 },
 {
 "id": "ix-179932",
@@ -37916,7 +38559,8 @@
 "woman",
 "staff",
 "sculpture"
-]
+],
+"r": 0.7025
 },
 {
 "id": "ad-331ce44c",
@@ -37967,7 +38611,8 @@
 "program",
 "announcement",
 "red type"
-]
+],
+"r": 2.3121
 },
 {
 "id": "pd-ad5e05c7",
@@ -38028,7 +38673,8 @@
 "dark sky",
 "card",
 "orbit"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-179951",
@@ -38092,7 +38738,8 @@
 "religious art",
 "figures",
 "staff head"
-]
+],
+"r": 1.0204
 },
 {
 "id": "ad-e5f9a41e",
@@ -38143,7 +38790,8 @@
 "frame",
 "serif",
 "printing"
-]
+],
+"r": 1.7544
 },
 {
 "id": "pd-852f0c49",
@@ -38203,7 +38851,8 @@
 "painting",
 "perched bird",
 "round foliage"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-179952",
@@ -38266,7 +38915,8 @@
 "religious art",
 "staff head",
 "figures"
-]
+],
+"r": 1.5385
 },
 {
 "id": "ad-2a824018",
@@ -38316,7 +38966,8 @@
 "suits",
 "group photo",
 "portrait photos"
-]
+],
+"r": 1.4388
 },
 {
 "id": "pd-934f0db4",
@@ -38376,7 +39027,8 @@
 "shelf",
 "vanity",
 "etching"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-179954",
@@ -38434,7 +39086,8 @@
 "religious art",
 "animal",
 "ornament"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-525dc81e",
@@ -38486,7 +39139,8 @@
 "dress",
 "hand painted",
 "pastel"
-]
+],
+"r": 0.995
 },
 {
 "id": "l10",
@@ -38512,7 +39166,8 @@
 "source": "Library of Congress",
 "link": "https://www.loc.gov/item/2025708545/",
 "cat": "Photography",
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:pcrd:1b00000:1b05000:1b05600:1b05612u/full/1200,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:pcrd:1b00000:1b05000:1b05600:1b05612u/full/1200,/0/default.jpg",
+"r": 1.5292
 },
 {
 "id": "ix-179955",
@@ -38575,7 +39230,8 @@
 "wings",
 "figures",
 "cross"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-2c7b4340",
@@ -38626,7 +39282,8 @@
 "serif",
 "old book",
 "typefaces"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-cd90f8cc",
@@ -38687,7 +39344,8 @@
 "bare chest",
 "tree",
 "column"
-]
+],
+"r": 1.2987
 },
 {
 "id": "ix-179956",
@@ -38750,7 +39408,8 @@
 "cross",
 "figures",
 "saint"
-]
+],
+"r": 0.905
 },
 {
 "id": "ad-39e21173",
@@ -38801,7 +39460,8 @@
 "woman",
 "man",
 "magazine page"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-85e4dbf8",
@@ -38863,7 +39523,8 @@
 "ribbon",
 "portrait",
 "book"
-]
+],
+"r": 0.8775
 },
 {
 "id": "ix-179957",
@@ -38926,7 +39587,8 @@
 "robe",
 "cross",
 "sculpture"
-]
+],
+"r": 0.78
 },
 {
 "id": "ch-361b1f11",
@@ -38978,7 +39640,8 @@
 "tall object",
 "decorative",
 "vessel"
-]
+],
+"r": 1.5326
 },
 {
 "id": "pd-aa00b387",
@@ -39035,7 +39698,8 @@
 "text",
 "diagram",
 "page"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-179958",
@@ -39098,7 +39762,8 @@
 "angels",
 "hinged",
 "panels"
-]
+],
+"r": 0.71
 },
 {
 "id": "ch-20749e8f",
@@ -39149,7 +39814,8 @@
 "green",
 "ornament",
 "design"
-]
+],
+"r": 0.8875
 },
 {
 "id": "pd-42ceda7e",
@@ -39199,7 +39865,8 @@
 "feline",
 "ink",
 "signature"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-180027",
@@ -39263,7 +39930,8 @@
 "cross",
 "robe",
 "figures"
-]
+],
+"r": 0.9025
 },
 {
 "id": "ch-d575278a",
@@ -39318,7 +39986,8 @@
 "pattern",
 "design",
 "ornament"
-]
+],
+"r": 0.365
 },
 {
 "id": "pd-b38f85b4",
@@ -39387,7 +40056,8 @@
 "alchemical",
 "black and white",
 "print"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ix-180029",
@@ -39449,7 +40119,8 @@
 "angels",
 "cross",
 "sculpture"
-]
+],
+"r": 0.7075
 },
 {
 "id": "ch-db5c3df3",
@@ -39500,7 +40171,8 @@
 "legs",
 "oval",
 "design"
-]
+],
+"r": 0.72
 },
 {
 "id": "pd-122870e5",
@@ -39563,7 +40235,8 @@
 "sphere",
 "hand colored",
 "text"
-]
+],
+"r": 0.85
 },
 {
 "id": "ix-180030",
@@ -39626,7 +40299,8 @@
 "hinged",
 "painted",
 "sculpture"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-b07e409d",
@@ -39676,7 +40350,8 @@
 "legs",
 "lid",
 "ornament"
-]
+],
+"r": 0.6325
 },
 {
 "id": "pd-6f73e3f6",
@@ -39738,7 +40413,8 @@
 "table",
 "chair",
 "engraving"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-180031",
@@ -39800,7 +40476,8 @@
 "figures",
 "religious art",
 "sculpture"
-]
+],
+"r": 0.72
 },
 {
 "id": "ch-f7ddd99e",
@@ -39853,7 +40530,8 @@
 "pattern",
 "decorative",
 "vines"
-]
+],
+"r": 1.0
 },
 {
 "id": "pd-4f1e37d1",
@@ -39912,7 +40590,8 @@
 "illustration",
 "meadow",
 "animal"
-]
+],
+"r": 0.74
 },
 {
 "id": "ix-180037",
@@ -39975,7 +40654,8 @@
 "sculpture",
 "robe",
 "hinged"
-]
+],
+"r": 0.8675
 },
 {
 "id": "ch-e9cf23e9",
@@ -40028,7 +40708,8 @@
 "shawl",
 "striped",
 "cardboard"
-]
+],
+"r": 1.084
 },
 {
 "id": "pd-a117a3cf",
@@ -40092,7 +40773,8 @@
 "illustration",
 "hunting",
 "arrow"
-]
+],
+"r": 0.96
 },
 {
 "id": "ix-180038",
@@ -40155,7 +40837,8 @@
 "sculpture",
 "robe",
 "scenes"
-]
+],
+"r": 1.0204
 },
 {
 "id": "ad-1419b902",
@@ -40191,7 +40874,8 @@
 "typography",
 "type specimen"
 ]
-}
+},
+"r": 1.5963
 },
 {
 "id": "pd-9205ca57",
@@ -40256,7 +40940,8 @@
 "red coat",
 "green coat",
 "trees"
-]
+],
+"r": 1.0336
 },
 {
 "id": "ix-180103",
@@ -40319,7 +41004,8 @@
 "hinged",
 "sculpture",
 "children"
-]
+],
+"r": 0.9825
 },
 {
 "id": "ch-a303ab38",
@@ -40371,7 +41057,8 @@
 "museum object",
 "paper cards",
 "national park"
-]
+],
+"r": 0.7525
 },
 {
 "id": "pd-c9706ed6",
@@ -40430,7 +41117,8 @@
 "scenery",
 "hills",
 "print"
-]
+],
+"r": 0.615
 },
 {
 "id": "ix-180104",
@@ -40493,7 +41181,8 @@
 "angel",
 "sculpture",
 "robe"
-]
+],
+"r": 0.92
 },
 {
 "id": "ch-15bebe8f",
@@ -40546,7 +41235,8 @@
 "pattern",
 "screen",
 "woodblock print"
-]
+],
+"r": 0.725
 },
 {
 "id": "pd-17062b70",
@@ -40610,7 +41300,8 @@
 "sky",
 "landscape",
 "tiles"
-]
+],
+"r": 0.6875
 },
 {
 "id": "ix-180205",
@@ -40673,7 +41364,8 @@
 "angels",
 "crowd",
 "robe"
-]
+],
+"r": 0.84
 },
 {
 "id": "ad-793e169e",
@@ -40728,7 +41420,8 @@
 "patterned clothing",
 "black and white",
 "cream paper"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-510acb76",
@@ -40799,7 +41492,8 @@
 "painting",
 "inscriptions",
 "illustrated page"
-]
+],
+"r": 0.9325
 },
 {
 "id": "ix-180207",
@@ -40866,7 +41560,8 @@
 "carved panel",
 "religious",
 "tracery"
-]
+],
+"r": 0.7925
 },
 {
 "id": "ch-83a5f3c4",
@@ -40921,7 +41616,8 @@
 "cloak",
 "figures",
 "black and white"
-]
+],
+"r": 0.685
 },
 {
 "id": "pd-d179ecb4",
@@ -40984,7 +41680,8 @@
 "book illustration",
 "color",
 "standing"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ix-180209",
@@ -41051,7 +41748,8 @@
 "beige",
 "sculpture",
 "panel"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-8e7a29f0",
@@ -41107,7 +41805,8 @@
 "sketch",
 "scroll",
 "brooch design"
-]
+],
+"r": 0.7
 },
 {
 "id": "pd-f352a823",
@@ -41171,7 +41870,8 @@
 "rosette",
 "decorative",
 "monochrome"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ix-180224",
@@ -41240,7 +41940,8 @@
 "beige",
 "religious",
 "standing"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-84653c12",
@@ -41297,7 +41998,8 @@
 "hat",
 "cap",
 "saddle"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-ab11e11b",
@@ -41358,7 +42060,8 @@
 "grey",
 "monochrome",
 "mezzotint"
-]
+],
+"r": 0.83
 },
 {
 "id": "ix-180225",
@@ -41426,7 +42129,8 @@
 "religious",
 "standing",
 "cream"
-]
+],
+"r": 0.9675
 },
 {
 "id": "ad-fa80fd94",
@@ -41481,7 +42185,8 @@
 "words",
 "print",
 "ink"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-7c9e425a",
@@ -41546,7 +42251,8 @@
 "parchment",
 "book illustration",
 "gold"
-]
+],
+"r": 0.6325
 },
 {
 "id": "ix-180271",
@@ -41614,7 +42320,8 @@
 "carved panel",
 "religious",
 "standing"
-]
+],
+"r": 1.0471
 },
 {
 "id": "ad-bc997da2",
@@ -41669,7 +42376,8 @@
 "display type",
 "numbers",
 "word"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-f1c68175",
@@ -41741,7 +42449,8 @@
 "decorative border",
 "lettering",
 "clouds"
-]
+],
+"r": 0.855
 },
 {
 "id": "ix-180272",
@@ -41810,7 +42519,8 @@
 "religious",
 "standing",
 "ivory relief"
-]
+],
+"r": 1.0025
 },
 {
 "id": "ad-6f486e94",
@@ -41864,7 +42574,8 @@
 "specimen",
 "display type",
 "paper"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-07affc7e",
@@ -41923,7 +42634,8 @@
 "roots",
 "ink",
 "animal heads"
-]
+],
+"r": 1.005
 },
 {
 "id": "ix-180273",
@@ -41990,7 +42702,8 @@
 "saints",
 "hinged",
 "religious"
-]
+],
+"r": 1.5748
 },
 {
 "id": "ch-1e26abc7",
@@ -42047,7 +42760,8 @@
 "ornate frame",
 "rectangle",
 "wash"
-]
+],
+"r": 0.99
 },
 {
 "id": "pd-a6f0c18e",
@@ -42114,7 +42828,8 @@
 "text",
 "lettering",
 "engraved"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-180280",
@@ -42178,7 +42893,8 @@
 "religious",
 "carved panel",
 "two figures"
-]
+],
+"r": 1.6327
 },
 {
 "id": "ad-4632c0d1",
@@ -42231,7 +42947,8 @@
 "columns",
 "announcement",
 "paper"
-]
+],
+"r": 2.2857
 },
 {
 "id": "pd-e458e204",
@@ -42297,7 +43014,8 @@
 "border",
 "wing",
 "feather"
-]
+],
+"r": 1.3115
 },
 {
 "id": "ix-180282",
@@ -42365,7 +43083,8 @@
 "sculpture",
 "religious",
 "carved"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ch-50c6d240",
@@ -42421,7 +43140,8 @@
 "branches",
 "botanical",
 "stripes"
-]
+],
+"r": 0.7025
 },
 {
 "id": "pd-110507ac",
@@ -42487,7 +43207,8 @@
 "script",
 "bright colors",
 "circular inset"
-]
+],
+"r": 1.2085
 },
 {
 "id": "ix-180283",
@@ -42550,7 +43271,8 @@
 "plaque",
 "drapery",
 "flat relief"
-]
+],
+"r": 2.2857
 },
 {
 "id": "ch-bfeca7bd",
@@ -42604,7 +43326,8 @@
 "relief",
 "pattern",
 "textile"
-]
+],
+"r": 1.0204
 },
 {
 "id": "pd-ffd247ff",
@@ -42670,7 +43393,8 @@
 "buds",
 "pale green",
 "manuscript"
-]
+],
+"r": 1.2461
 },
 {
 "id": "ix-180286",
@@ -42732,7 +43456,8 @@
 "beige",
 "religious",
 "rectangular"
-]
+],
+"r": 1.476
 },
 {
 "id": "ad-294d80ef",
@@ -42786,7 +43511,8 @@
 "roman letters",
 "headings",
 "numbers"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-d226e64c",
@@ -42857,7 +43583,8 @@
 "scientific illustration",
 "monochrome",
 "letters"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ix-180287",
@@ -42926,7 +43653,8 @@
 "religious",
 "tracery",
 "plaque"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-4ddbbf0e",
@@ -42985,7 +43713,8 @@
 "motif",
 "scattered pattern",
 "decorative"
-]
+],
+"r": 0.84
 },
 {
 "id": "pd-dc947a6f",
@@ -43048,7 +43777,8 @@
 "bridge",
 "pale",
 "colored blocks"
-]
+],
+"r": 0.7075
 },
 {
 "id": "ix-180288",
@@ -43111,7 +43841,8 @@
 "religious",
 "plaque",
 "standing"
-]
+],
+"r": 1.8018
 },
 {
 "id": "ch-fc238efe",
@@ -43169,7 +43900,8 @@
 "torn paper",
 "classical urn",
 "carved detail"
-]
+],
+"r": 1.3423
 },
 {
 "id": "pd-39bc0d8c",
@@ -43234,7 +43966,8 @@
 "robe",
 "hat",
 "embroidery"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-180289",
@@ -43303,7 +44036,8 @@
 "beige",
 "religious",
 "tall"
-]
+],
+"r": 1.7778
 },
 {
 "id": "ad-75aa7324",
@@ -43404,7 +44138,8 @@
 "sun",
 "bird",
 "ladder"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-180319",
@@ -43474,7 +44209,8 @@
 "beige",
 "religious",
 "tall"
-]
+],
+"r": 2.0725
 },
 {
 "id": "ad-56c11850",
@@ -43528,7 +44264,8 @@
 "letters",
 "type",
 "publisher"
-]
+],
+"r": 1.3793
 },
 {
 "id": "pd-7552bc4d",
@@ -43596,7 +44333,8 @@
 "woven",
 "tie-dye",
 "dots"
-]
+],
+"r": 0.725
 },
 {
 "id": "ix-180327",
@@ -43662,7 +44400,8 @@
 "architecture",
 "tower",
 "religious"
-]
+],
+"r": 1.4981
 },
 {
 "id": "ch-d0024e79",
@@ -43719,7 +44458,8 @@
 "arm",
 "pole",
 "bare feet"
-]
+],
+"r": 1.2461
 },
 {
 "id": "pd-078333aa",
@@ -43784,7 +44524,8 @@
 "photo",
 "detail",
 "circular"
-]
+],
+"r": 1.0811
 },
 {
 "id": "ix-180329",
@@ -43847,7 +44588,8 @@
 "tall figure",
 "praying",
 "base"
-]
+],
+"r": 1.7316
 },
 {
 "id": "ch-6ef9df0f",
@@ -43907,7 +44649,8 @@
 "illustration",
 "hand-colored",
 "round"
-]
+],
+"r": 0.99
 },
 {
 "id": "pd-2371790b",
@@ -43970,7 +44713,8 @@
 "sweeping",
 "silhouette",
 "two-tone"
-]
+],
+"r": 1.3937
 },
 {
 "id": "ix-180331",
@@ -44034,7 +44778,8 @@
 "crown",
 "two registers",
 "pale"
-]
+],
+"r": 1.8779
 },
 {
 "id": "ch-7410d92f",
@@ -44088,7 +44833,8 @@
 "path",
 "landscape",
 "bare trees"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-02d580d9",
@@ -44145,7 +44891,8 @@
 "map",
 "ruins",
 "pale"
-]
+],
+"r": 1.487
 },
 {
 "id": "ix-180341",
@@ -44205,7 +44952,8 @@
 "tracery",
 "figures",
 "attendant"
-]
+],
+"r": 1.4925
 },
 {
 "id": "ch-8a40d705",
@@ -44258,7 +45006,8 @@
 "flourish",
 "mask",
 "shell"
-]
+],
+"r": 1.278
 },
 {
 "id": "pd-a91e30a5",
@@ -44320,7 +45069,8 @@
 "military",
 "wash",
 "gray"
-]
+],
+"r": 0.7525
 },
 {
 "id": "ix-180346",
@@ -44384,7 +45134,8 @@
 "woman",
 "chamber",
 "mourners"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ch-c9ed835c",
@@ -44439,7 +45190,8 @@
 "ornament",
 "decorative",
 "foliage"
-]
+],
+"r": 1.5625
 },
 {
 "id": "pd-9b3585f3",
@@ -44502,7 +45254,8 @@
 "headdress",
 "stage",
 "green"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-180356",
@@ -44566,7 +45319,8 @@
 "crown",
 "two registers",
 "cross"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ch-e31e6a09",
@@ -44618,7 +45372,8 @@
 "color print",
 "trees",
 "pavilion"
-]
+],
+"r": 0.725
 },
 {
 "id": "pd-6074bbc5",
@@ -44680,7 +45435,8 @@
 "hair",
 "newspaper",
 "black and white"
-]
+],
+"r": 0.79
 },
 {
 "id": "ix-180357",
@@ -44743,7 +45499,8 @@
 "architecture",
 "pale",
 "tracery"
-]
+],
+"r": 1.061
 },
 {
 "id": "ad-0521da22",
@@ -44795,7 +45552,8 @@
 "fonts",
 "page",
 "text"
-]
+],
+"r": 1.3378
 },
 {
 "id": "pd-e92a4f03",
@@ -44856,7 +45614,8 @@
 "plate",
 "painting",
 "food"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-180358",
@@ -44917,7 +45676,8 @@
 "crown",
 "two registers",
 "cross"
-]
+],
+"r": 1.0471
 },
 {
 "id": "ch-64340a15",
@@ -44970,7 +45730,8 @@
 "curly hair",
 "dress",
 "standing"
-]
+],
+"r": 1.9417
 },
 {
 "id": "pd-c5959052",
@@ -45028,7 +45789,8 @@
 "hair",
 "inscription",
 "print"
-]
+],
+"r": 1.3699
 },
 {
 "id": "ix-180362",
@@ -45092,7 +45854,8 @@
 "angels",
 "saints",
 "cross"
-]
+],
+"r": 1.7778
 },
 {
 "id": "ch-f50c12a3",
@@ -45146,7 +45909,8 @@
 "pale",
 "ornament drawing",
 "mythology"
-]
+],
+"r": 0.6825
 },
 {
 "id": "pd-ced5b109",
@@ -45203,7 +45967,8 @@
 "pale",
 "arches",
 "pedestrians"
-]
+],
+"r": 0.635
 },
 {
 "id": "ix-180366",
@@ -45267,7 +46032,8 @@
 "figures",
 "saints",
 "crown"
-]
+],
+"r": 2.139
 },
 {
 "id": "ch-1de77018",
@@ -45320,7 +46086,8 @@
 "fire",
 "shore",
 "tower"
-]
+],
+"r": 0.9
 },
 {
 "id": "pd-06432aed",
@@ -45383,7 +46150,8 @@
 "village",
 "wooden",
 "display"
-]
+],
+"r": 0.505
 },
 {
 "id": "ix-180367",
@@ -45442,7 +46210,8 @@
 "wings",
 "panel",
 "relief"
-]
+],
+"r": 1.0363
 },
 {
 "id": "ad-647aeef8",
@@ -45495,7 +46264,8 @@
 "headline",
 "serif",
 "sans serif"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-8929d060",
@@ -45558,7 +46328,8 @@
 "hat",
 "sky",
 "water"
-]
+],
+"r": 0.65
 },
 {
 "id": "ix-180416",
@@ -45622,7 +46393,8 @@
 "central",
 "saint",
 "architecture"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ch-8fdec748",
@@ -45676,7 +46448,8 @@
 "card",
 "trade card",
 "bow"
-]
+],
+"r": 0.7575
 },
 {
 "id": "pd-fb6ae5f8",
@@ -45743,7 +46516,8 @@
 "path",
 "portico",
 "gardens"
-]
+],
+"r": 0.49
 },
 {
 "id": "ix-180417",
@@ -45807,7 +46581,8 @@
 "gothic",
 "pale",
 "saint"
-]
+],
+"r": 1.7937
 },
 {
 "id": "ad-9915d483",
@@ -45860,7 +46635,8 @@
 "sample",
 "fonts",
 "words"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-1fe96d55",
@@ -45923,7 +46699,8 @@
 "india",
 "hindu",
 "creature"
-]
+],
+"r": 0.69
 },
 {
 "id": "ix-180419",
@@ -45986,7 +46763,8 @@
 "architecture",
 "pale",
 "saint"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ad-09f1865e",
@@ -46038,7 +46816,8 @@
 "contents",
 "index",
 "book"
-]
+],
+"r": 1.4235
 },
 {
 "id": "pd-123fd004",
@@ -46100,7 +46879,8 @@
 "blue",
 "mountain",
 "fantasy"
-]
+],
+"r": 1.105
 },
 {
 "id": "ix-180421",
@@ -46160,7 +46940,8 @@
 "robe",
 "tall",
 "carved"
-]
+],
+"r": 1.7699
 },
 {
 "id": "ch-956cb273",
@@ -46213,7 +46994,8 @@
 "room",
 "portrait",
 "wall"
-]
+],
+"r": 1.2461
 },
 {
 "id": "pd-7cf939b3",
@@ -46270,7 +47052,8 @@
 "plan",
 "grid",
 "pink"
-]
+],
+"r": 0.68
 },
 {
 "id": "ix-180423",
@@ -46332,7 +47115,8 @@
 "pale",
 "mother",
 "chair"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-e443bb17",
@@ -46387,7 +47171,8 @@
 "mythology",
 "panel",
 "decoration"
-]
+],
+"r": 0.5525
 },
 {
 "id": "pd-32453dbe",
@@ -46449,7 +47234,8 @@
 "illustration",
 "helmet",
 "ancient"
-]
+],
+"r": 1.3746
 },
 {
 "id": "ix-180425",
@@ -46510,7 +47296,8 @@
 "tall",
 "panel",
 "sculpture"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-3704f31d",
@@ -46564,7 +47351,8 @@
 "sepia",
 "pale",
 "decoration"
-]
+],
+"r": 0.995
 },
 {
 "id": "pd-aeec2cc3",
@@ -46625,7 +47413,8 @@
 "tentacles",
 "scientific illustration",
 "yellow"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ix-180445",
@@ -46684,7 +47473,8 @@
 "saint",
 "arm",
 "carved"
-]
+],
+"r": 1.5936
 },
 {
 "id": "ch-8e787cc6",
@@ -46737,7 +47527,8 @@
 "profile",
 "shadow",
 "white"
-]
+],
+"r": 1.9324
 },
 {
 "id": "pd-34df6a44",
@@ -46792,7 +47583,8 @@
 "book",
 "boy",
 "vintage"
-]
+],
+"r": 0.8325
 },
 {
 "id": "ix-180446",
@@ -46852,7 +47644,8 @@
 "stool",
 "carved",
 "book"
-]
+],
+"r": 1.6327
 },
 {
 "id": "ch-feb057a1",
@@ -46903,7 +47696,8 @@
 "boats",
 "decorative",
 "scenes"
-]
+],
+"r": 0.725
 },
 {
 "id": "pd-adb8aca2",
@@ -46963,7 +47757,8 @@
 "bars",
 "illustration",
 "etching"
-]
+],
+"r": 0.815
 },
 {
 "id": "ix-180447",
@@ -47026,7 +47821,8 @@
 "cream colored",
 "small object",
 "draped cloth"
-]
+],
+"r": 1.5936
 },
 {
 "id": "ch-112a6919",
@@ -47082,7 +47878,8 @@
 "slits",
 "flower pattern",
 "toy"
-]
+],
+"r": 1.0152
 },
 {
 "id": "pd-c057489b",
@@ -47140,7 +47937,8 @@
 "wild animal",
 "shrubs",
 "walking"
-]
+],
+"r": 0.8375
 },
 {
 "id": "ix-180448",
@@ -47201,7 +47999,8 @@
 "cream colored",
 "standing figure",
 "draped cloth"
-]
+],
+"r": 1.8605
 },
 {
 "id": "ch-9ba7d434",
@@ -47257,7 +48056,8 @@
 "architecture",
 "room",
 "book page"
-]
+],
+"r": 1.2987
 },
 {
 "id": "pd-af00c49e",
@@ -47319,7 +48119,8 @@
 "tail feathers",
 "wildlife",
 "printed page"
-]
+],
+"r": 1.3699
 },
 {
 "id": "ix-180449",
@@ -47378,7 +48179,8 @@
 "draped cloth",
 "carved figure",
 "figure"
-]
+],
+"r": 1.8182
 },
 {
 "id": "ch-a64c886d",
@@ -47434,7 +48236,8 @@
 "animal",
 "scrollwork",
 "print"
-]
+],
+"r": 0.89
 },
 {
 "id": "pd-79501bf6",
@@ -47507,7 +48310,8 @@
 "military",
 "onlookers",
 "historical event"
-]
+],
+"r": 0.745
 },
 {
 "id": "ix-180450",
@@ -47566,7 +48370,8 @@
 "carved figure",
 "christ",
 "throne"
-]
+],
+"r": 1.8868
 },
 {
 "id": "ch-c987745a",
@@ -47622,7 +48427,8 @@
 "block print",
 "white on brown",
 "grid"
-]
+],
+"r": 0.6725
 },
 {
 "id": "pd-3ffbef7d",
@@ -47688,7 +48494,8 @@
 "wood",
 "wheels",
 "landscape"
-]
+],
+"r": 0.645
 },
 {
 "id": "ix-180451",
@@ -47749,7 +48556,8 @@
 "white",
 "carved figure",
 "draped cloth"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-b41b078e",
@@ -47803,7 +48611,8 @@
 "page",
 "border",
 "etching"
-]
+],
+"r": 1.3793
 },
 {
 "id": "pd-316b7e62",
@@ -47862,7 +48671,8 @@
 "round",
 "baking",
 "cross section"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ix-180452",
@@ -47922,7 +48732,8 @@
 "draped cloth",
 "cream colored",
 "figurine"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-7449b72d",
@@ -47976,7 +48787,8 @@
 "classical figures",
 "pencil",
 "sitting"
-]
+],
+"r": 0.71
 },
 {
 "id": "pd-907f9666",
@@ -48035,7 +48847,8 @@
 "dreaming",
 "outdoors",
 "field"
-]
+],
+"r": 0.81
 },
 {
 "id": "ix-180462",
@@ -48102,7 +48915,8 @@
 "carved figures",
 "pinnacles",
 "folding panels"
-]
+],
+"r": 1.2048
 },
 {
 "id": "ch-fde6feac",
@@ -48158,7 +48972,8 @@
 "print",
 "vignette",
 "clouds"
-]
+],
+"r": 0.7575
 },
 {
 "id": "pd-a925ad59",
@@ -48222,7 +49037,8 @@
 "clay",
 "museum object",
 "round"
-]
+],
+"r": 1.5444
 },
 {
 "id": "ix-180517",
@@ -48290,7 +49106,8 @@
 "martyrdom",
 "carved figures",
 "medieval"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ch-66b94415",
@@ -48343,7 +49160,8 @@
 "trade card",
 "illustration",
 "striped shirt"
-]
+],
+"r": 2.6846
 },
 {
 "id": "pd-7ec38b32",
@@ -48409,7 +49227,8 @@
 "prints",
 "figures",
 "illustration"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-180518",
@@ -48475,7 +49294,8 @@
 "medieval",
 "metal frame",
 "pax"
-]
+],
+"r": 1.0989
 },
 {
 "id": "ad-1dc0a47d",
@@ -48528,7 +49348,8 @@
 "illustrated book",
 "manual",
 "serif type"
-]
+],
+"r": 1.3423
 },
 {
 "id": "pd-19a73232",
@@ -48590,7 +49411,8 @@
 "figures",
 "symmetrical",
 "blackwork"
-]
+],
+"r": 1.3559
 },
 {
 "id": "ix-180520",
@@ -48655,7 +49477,8 @@
 "carved panels",
 "ornate",
 "gray background"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-2b0fbaa1",
@@ -48710,7 +49533,8 @@
 "drawing",
 "classical figure",
 "pencil"
-]
+],
+"r": 1.4599
 },
 {
 "id": "pd-a235530e",
@@ -48776,7 +49600,8 @@
 "strange figure",
 "leaves",
 "watercolor"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-180525",
@@ -48840,7 +49665,8 @@
 "staff",
 "cream colored",
 "gray background"
-]
+],
+"r": 1.3986
 },
 {
 "id": "ch-21a94a4b",
@@ -48896,7 +49722,8 @@
 "cover",
 "book",
 "black and white"
-]
+],
+"r": 1.2195
 },
 {
 "id": "pd-70e9f25a",
@@ -48962,7 +49789,8 @@
 "old print",
 "text block",
 "black and white"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ix-180698",
@@ -49023,7 +49851,8 @@
 "wooden figure",
 "gray background",
 "hands"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-bda9a8d2",
@@ -49075,7 +49904,8 @@
 "covered canoe",
 "tan background",
 "minimal"
-]
+],
+"r": 0.53
 },
 {
 "id": "pd-3c8f5a7d",
@@ -49143,7 +49973,8 @@
 "birds",
 "sepia",
 "carved figure"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-180704",
@@ -49204,7 +50035,8 @@
 "cream colored",
 "draped cloth",
 "small statue"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ad-3193f201",
@@ -49259,7 +50091,8 @@
 "design samples",
 "book page",
 "decorative"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-ad3a2ff9",
@@ -49322,7 +50155,8 @@
 "space",
 "scientific illustration",
 "lines"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ix-180778",
@@ -49386,7 +50220,8 @@
 "medieval",
 "tan",
 "plaque"
-]
+],
+"r": 1.8349
 },
 {
 "id": "ch-236f9fb6",
@@ -49442,7 +50277,8 @@
 "trees",
 "outdoors",
 "black"
-]
+],
+"r": 1.0101
 },
 {
 "id": "pd-a947d91e",
@@ -49509,7 +50345,8 @@
 "costume",
 "lines",
 "decorative print"
-]
+],
+"r": 0.8925
 },
 {
 "id": "ix-180784",
@@ -49575,7 +50412,8 @@
 "carved panel",
 "religious scene",
 "object"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-16e61963",
@@ -49630,7 +50468,8 @@
 "cartouche",
 "typography",
 "baroque"
-]
+],
+"r": 0.6825
 },
 {
 "id": "y225",
@@ -49687,7 +50526,8 @@
 "jacket",
 "wall",
 "picture frame"
-]
+],
+"r": 0.5825
 },
 {
 "id": "ix-181018",
@@ -49753,7 +50593,8 @@
 "hinged panels",
 "gray background",
 "carved figures"
-]
+],
+"r": 0.945
 },
 {
 "id": "ch-bfeda014",
@@ -49810,7 +50651,8 @@
 "drawing",
 "religious symbols",
 "colorful"
-]
+],
+"r": 0.6725
 },
 {
 "id": "l109",
@@ -49880,7 +50722,8 @@
 "crowd",
 "outdoors",
 "colorful"
-]
+],
+"r": 0.67
 },
 {
 "id": "ix-182871",
@@ -49947,7 +50790,8 @@
 "gray background",
 "small object",
 "religious scenes"
-]
+],
+"r": 1.25
 },
 {
 "id": "ad-2e9d8940",
@@ -50001,7 +50845,8 @@
 "advertisement",
 "paper",
 "type"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-5c7a5c75",
@@ -50061,7 +50906,8 @@
 "water",
 "ornament",
 "rock work"
-]
+],
+"r": 1.1976
 },
 {
 "id": "ix-183724",
@@ -50126,7 +50972,8 @@
 "perspective",
 "text",
 "woodcut"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ch-1dabc8c0",
@@ -50181,7 +51028,8 @@
 "pattern",
 "web",
 "cutout"
-]
+],
+"r": 0.8875
 },
 {
 "id": "pd-d1b1353d",
@@ -50243,7 +51091,8 @@
 "text",
 "red",
 "illustration"
-]
+],
+"r": 1.2539
 },
 {
 "id": "ix-183992",
@@ -50310,7 +51159,8 @@
 "angel",
 "panel",
 "gothic"
-]
+],
+"r": 1.7699
 },
 {
 "id": "ch-ffd3642b",
@@ -50366,7 +51216,8 @@
 "design",
 "ornament",
 "bow"
-]
+],
+"r": 1.6461
 },
 {
 "id": "pd-9526d890",
@@ -50430,7 +51281,8 @@
 "sky",
 "boy",
 "bird"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-185620",
@@ -50497,7 +51349,8 @@
 "animals",
 "border",
 "fabric"
-]
+],
+"r": 1.8868
 },
 {
 "id": "ch-0497ffe3",
@@ -50554,7 +51407,8 @@
 "ornate",
 "design",
 "cartouche"
-]
+],
+"r": 1.9802
 },
 {
 "id": "pd-f69db225",
@@ -50614,7 +51468,8 @@
 "rod",
 "table",
 "tool"
-]
+],
+"r": 0.6625
 },
 {
 "id": "ix-188083",
@@ -50681,7 +51536,8 @@
 "grey background",
 "blue",
 "relief"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-92e6213f",
@@ -50737,7 +51593,8 @@
 "rope",
 "hat",
 "figure"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-38cad867",
@@ -50804,7 +51661,8 @@
 "traditional costume",
 "chinese text",
 "portrait"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-188518",
@@ -50863,7 +51721,8 @@
 "tool",
 "handle",
 "object"
-]
+],
+"r": 2.439
 },
 {
 "id": "ad-5428f8f0",
@@ -50918,7 +51777,8 @@
 "columns",
 "bold type",
 "advertisement"
-]
+],
+"r": 0.8425
 },
 {
 "id": "l161",
@@ -50987,7 +51847,8 @@
 "yellow",
 "cabinet",
 "mirror"
-]
+],
+"r": 0.6825
 },
 {
 "id": "ix-188754",
@@ -51050,7 +51911,8 @@
 "mitre",
 "queen",
 "medal"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ch-5c0a5ef6",
@@ -51108,7 +51970,8 @@
 "mountains",
 "print",
 "engraving"
-]
+],
+"r": 0.835
 },
 {
 "id": "pd-e31cd155",
@@ -51176,7 +52039,8 @@
 "dark sky",
 "apollo",
 "astronaut"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-191368",
@@ -51236,7 +52100,8 @@
 "beak",
 "comb",
 "jug"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-a043770f",
@@ -51292,7 +52157,8 @@
 "panel",
 "people",
 "group"
-]
+],
+"r": 0.2875
 },
 {
 "id": "l110",
@@ -51365,7 +52231,8 @@
 "portrait",
 "impressionist",
 "bouquet"
-]
+],
+"r": 1.2422
 },
 {
 "id": "ix-191369",
@@ -51425,7 +52292,8 @@
 "figurine",
 "gilt",
 "bronze"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-fe0a31ef",
@@ -51482,7 +52350,8 @@
 "floral",
 "white",
 "number tag"
-]
+],
+"r": 0.7025
 },
 {
 "id": "pd-3e80d1c6",
@@ -51547,7 +52416,8 @@
 "green",
 "pink border",
 "blue border"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ix-191370",
@@ -51607,7 +52477,8 @@
 "wreath",
 "drapery",
 "virgin"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-b658784c",
@@ -51665,7 +52536,8 @@
 "frame",
 "relief",
 "bust"
-]
+],
+"r": 1.5385
 },
 {
 "id": "pd-aa85078c",
@@ -51721,7 +52593,8 @@
 "robe",
 "kimono",
 "fish"
-]
+],
+"r": 0.68
 },
 {
 "id": "ix-191371",
@@ -51781,7 +52654,8 @@
 "pin",
 "medallion",
 "cabochon"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-6cfb128c",
@@ -51837,7 +52711,8 @@
 "sketch",
 "design",
 "ornament"
-]
+],
+"r": 0.8075
 },
 {
 "id": "pd-32657f17",
@@ -51902,7 +52777,8 @@
 "blue robe",
 "two men",
 "print"
-]
+],
+"r": 0.67
 },
 {
 "id": "ix-191454",
@@ -51969,7 +52845,8 @@
 "kneeling",
 "sky",
 "tree"
-]
+],
+"r": 1.4925
 },
 {
 "id": "ch-b049207a",
@@ -52025,7 +52902,8 @@
 "birds",
 "leaves",
 "watercolor"
-]
+],
+"r": 0.8225
 },
 {
 "id": "pd-5f4b2ee5",
@@ -52090,7 +52968,8 @@
 "robe",
 "seated man",
 "pointing"
-]
+],
+"r": 1.0283
 },
 {
 "id": "ix-191738",
@@ -52153,7 +53032,8 @@
 "dark background",
 "visitation",
 "hands"
-]
+],
+"r": 1.4035
 },
 {
 "id": "ch-400ab9f8",
@@ -52209,7 +53089,8 @@
 "embossed",
 "scrap",
 "victorian"
-]
+],
+"r": 1.3841
 },
 {
 "id": "pd-48c11af2",
@@ -52269,7 +53150,8 @@
 "bird",
 "coins",
 "sketch"
-]
+],
+"r": 0.6625
 },
 {
 "id": "ix-193168",
@@ -52331,7 +53213,8 @@
 "beige",
 "bottle",
 "ceramic"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ch-c3193a6b",
@@ -52386,7 +53269,8 @@
 "sample",
 "fabric",
 "motif"
-]
+],
+"r": 0.655
 },
 {
 "id": "y219",
@@ -52438,7 +53322,8 @@
 "renovation",
 "lamp",
 "floor"
-]
+],
+"r": 0.7725
 },
 {
 "id": "ix-193169",
@@ -52505,7 +53390,8 @@
 "vessel",
 "cross",
 "figures"
-]
+],
+"r": 0.5525
 },
 {
 "id": "ch-d64e1601",
@@ -52559,7 +53445,8 @@
 "frame",
 "figure",
 "print"
-]
+],
+"r": 0.795
 },
 {
 "id": "pd-03ae899a",
@@ -52618,7 +53505,8 @@
 "magnetism",
 "printed",
 "lettering"
-]
+],
+"r": 1.6327
 },
 {
 "id": "ix-193703",
@@ -52677,7 +53565,8 @@
 "crucifix",
 "ornament",
 "medallion"
-]
+],
+"r": 1.3793
 },
 {
 "id": "ch-ff806234",
@@ -52732,7 +53621,8 @@
 "drawing",
 "print",
 "eagle"
-]
+],
+"r": 0.6425
 },
 {
 "id": "pd-b3e90e60",
@@ -52791,7 +53681,8 @@
 "print",
 "palm",
 "table of contents"
-]
+],
+"r": 0.695
 },
 {
 "id": "ix-194191",
@@ -52852,7 +53743,8 @@
 "beard",
 "vestments",
 "wood"
-]
+],
+"r": 2.0305
 },
 {
 "id": "ch-16c2fa1d",
@@ -52907,7 +53799,8 @@
 "relief",
 "sketch",
 "brown"
-]
+],
+"r": 0.4075
 },
 {
 "id": "pd-b9ca4710",
@@ -52973,7 +53866,8 @@
 "blue",
 "print",
 "traditional costume"
-]
+],
+"r": 0.715
 },
 {
 "id": "ix-194820",
@@ -53034,7 +53928,8 @@
 "mane",
 "statue",
 "aquamanile"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-66e1369f",
@@ -53089,7 +53984,8 @@
 "stone carving",
 "frame",
 "pencil drawing"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-229bf044",
@@ -53152,7 +54048,8 @@
 "book page",
 "frame",
 "figure"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ix-194830",
@@ -53211,7 +54108,8 @@
 "paws",
 "gray background",
 "ewer"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-bca34436",
@@ -53265,7 +54163,8 @@
 "poster",
 "sample",
 "shadow letters"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-c44e1365",
@@ -53328,7 +54227,8 @@
 "red dress",
 "sword",
 "hand on hip"
-]
+],
+"r": 1.4085
 },
 {
 "id": "ix-194840",
@@ -53387,7 +54287,8 @@
 "spout",
 "gray background",
 "metal"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-ecb93b08",
@@ -53441,7 +54342,8 @@
 "inscription",
 "ruffles",
 "sitting"
-]
+],
+"r": 1.0989
 },
 {
 "id": "pd-53376b3f",
@@ -53502,7 +54404,8 @@
 "engraving",
 "design",
 "patterns"
-]
+],
+"r": 1.0152
 },
 {
 "id": "ix-194846",
@@ -53562,7 +54465,8 @@
 "figure",
 "wings",
 "animal"
-]
+],
+"r": 1.2422
 },
 {
 "id": "ch-370e97df",
@@ -53615,7 +54519,8 @@
 "buds",
 "still life",
 "petals"
-]
+],
+"r": 0.665
 },
 {
 "id": "pd-6f4592ba",
@@ -53673,7 +54578,8 @@
 "garden",
 "printed page",
 "basin"
-]
+],
+"r": 0.685
 },
 {
 "id": "ix-195227",
@@ -53740,7 +54646,8 @@
 "archway",
 "linen",
 "cloth"
-]
+],
+"r": 1.5873
 },
 {
 "id": "ch-5a9bbd0c",
@@ -53795,7 +54702,8 @@
 "line drawing",
 "paper",
 "plant study"
-]
+],
+"r": 1.4925
 },
 {
 "id": "pd-646dd85e",
@@ -53859,7 +54767,8 @@
 "lights",
 "water",
 "people"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ix-195271",
@@ -53925,7 +54834,8 @@
 "embroidery",
 "ornament",
 "fabric"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ch-4087c514",
@@ -53977,7 +54887,8 @@
 "line drawing",
 "black and white",
 "trivet design"
-]
+],
+"r": 1.0152
 },
 {
 "id": "pd-45aa1acd",
@@ -54040,7 +54951,8 @@
 "pink dress",
 "garden",
 "willow"
-]
+],
+"r": 0.875
 },
 {
 "id": "ix-195283",
@@ -54100,7 +55012,8 @@
 "black",
 "jewel",
 "relief"
-]
+],
+"r": 1.2422
 },
 {
 "id": "ch-eb7b56f2",
@@ -54156,7 +55069,8 @@
 "people",
 "sky",
 "pen and ink"
-]
+],
+"r": 0.81
 },
 {
 "id": "pd-f6472517",
@@ -54211,7 +55125,8 @@
 "print",
 "trees",
 "tower"
-]
+],
+"r": 1.0127
 },
 {
 "id": "ix-195298",
@@ -54263,7 +55178,8 @@
 "jewelry",
 "dark background",
 "sculpture"
-]
+],
+"r": 0.7775
 },
 {
 "id": "ch-c7a9f82b",
@@ -54317,7 +55233,8 @@
 "painting",
 "calligraphy",
 "paper"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-a8d454cd",
@@ -54383,7 +55300,8 @@
 "ground",
 "geology",
 "grotto"
-]
+],
+"r": 0.6075
 },
 {
 "id": "ix-195339",
@@ -54445,7 +55363,8 @@
 "greek inscription",
 "tesserae",
 "people"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ad-ad57f986",
@@ -54498,7 +55417,8 @@
 "design",
 "ornate",
 "rows"
-]
+],
+"r": 1.7621
 },
 {
 "id": "l142",
@@ -54565,7 +55485,8 @@
 "brushstrokes",
 "cannon",
 "curves"
-]
+],
+"r": 1.005
 },
 {
 "id": "ix-195368",
@@ -54626,7 +55547,8 @@
 "curled",
 "decorative",
 "vessel"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ch-ddb40f13",
@@ -54680,7 +55602,8 @@
 "black and white",
 "decorative",
 "statue"
-]
+],
+"r": 1.2821
 },
 {
 "id": "pd-e105fd5d",
@@ -54735,7 +55658,8 @@
 "dark background",
 "vintage photo",
 "arms crossed"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-195382",
@@ -54801,7 +55725,8 @@
 "gray",
 "two sides",
 "reverse"
-]
+],
+"r": 0.4825
 },
 {
 "id": "ad-7380b4ef",
@@ -54853,7 +55778,8 @@
 "typography",
 "design",
 "botanical"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-2840a1eb",
@@ -54917,7 +55843,8 @@
 "pattern",
 "clothing",
 "woven"
-]
+],
+"r": 0.7425
 },
 {
 "id": "ix-195460",
@@ -54975,7 +55902,8 @@
 "light",
 "candle holder",
 "black background"
-]
+],
+"r": 1.227
 },
 {
 "id": "ch-cafb6d3b",
@@ -55028,7 +55956,8 @@
 "handwriting",
 "decorative",
 "vintage"
-]
+],
+"r": 1.3746
 },
 {
 "id": "pd-6323c6aa",
@@ -55088,7 +56017,8 @@
 "scrolls",
 "decorative",
 "panel"
-]
+],
+"r": 0.975
 },
 {
 "id": "ix-195468",
@@ -55146,7 +56076,8 @@
 "container",
 "reliquary",
 "cylinder"
-]
+],
+"r": 1.2461
 },
 {
 "id": "ad-83e55218",
@@ -55198,7 +56129,8 @@
 "listing",
 "columns",
 "announcement"
-]
+],
+"r": 1.8957
 },
 {
 "id": "pd-f5faed1e",
@@ -55258,7 +56190,8 @@
 "coral fungus",
 "plants",
 "colored"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-195473",
@@ -55316,7 +56249,8 @@
 "accessory",
 "metal",
 "ornament"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ad-d5710268",
@@ -55369,7 +56303,8 @@
 "illustration",
 "printed page",
 "design"
-]
+],
+"r": 1.444
 },
 {
 "id": "pd-204dd7c6",
@@ -55432,7 +56367,8 @@
 "bare feet",
 "grass",
 "vintage photo"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-195476",
@@ -55488,7 +56424,8 @@
 "gold cross",
 "object",
 "monogram"
-]
+],
+"r": 1.0554
 },
 {
 "id": "ch-8e5a52bb",
@@ -55542,7 +56479,8 @@
 "stem",
 "decorative",
 "calligraphy"
-]
+],
+"r": 1.0025
 },
 {
 "id": "pd-bde572e6",
@@ -55602,7 +56540,8 @@
 "vines",
 "fruit",
 "text"
-]
+],
+"r": 1.2821
 },
 {
 "id": "ix-195516",
@@ -55669,7 +56608,8 @@
 "hinged",
 "standing figures",
 "ornament"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-d940be63",
@@ -55723,7 +56663,8 @@
 "frame",
 "illustration",
 "margin"
-]
+],
+"r": 1.2158
 },
 {
 "id": "pd-49158e13",
@@ -55787,7 +56728,8 @@
 "rays",
 "ornament",
 "figures"
-]
+],
+"r": 1.039
 },
 {
 "id": "ix-195577",
@@ -55843,7 +56785,8 @@
 "ornament",
 "metalwork",
 "ring"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ad-1c8bcc45",
@@ -55896,7 +56839,8 @@
 "columns",
 "heading",
 "booklet"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-74e06b5e",
@@ -55962,7 +56906,8 @@
 "red",
 "table",
 "smoke"
-]
+],
+"r": 0.67
 },
 {
 "id": "ix-196077",
@@ -56027,7 +56972,8 @@
 "tapestry",
 "figures",
 "scrolls"
-]
+],
+"r": 1.0025
 },
 {
 "id": "ch-e6cda71b",
@@ -56082,7 +57028,8 @@
 "print",
 "paper",
 "shape"
-]
+],
+"r": 0.635
 },
 {
 "id": "pd-ac00e33b",
@@ -56143,7 +57090,8 @@
 "black and white",
 "print",
 "niche"
-]
+],
+"r": 1.2618
 },
 {
 "id": "ix-200652",
@@ -56200,7 +57148,8 @@
 "figure",
 "stone statue",
 "column statue"
-]
+],
+"r": 1.8182
 },
 {
 "id": "ch-ffde9d9d",
@@ -56256,7 +57205,8 @@
 "ornate frame",
 "face",
 "lady"
-]
+],
+"r": 1.1696
 },
 {
 "id": "l175",
@@ -56302,7 +57252,8 @@
 "architecture",
 "smoke",
 "windows"
-]
+],
+"r": 0.935
 },
 {
 "id": "ix-200656",
@@ -56360,7 +57311,8 @@
 "gray",
 "arch",
 "architecture"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-5d606e7e",
@@ -56417,7 +57369,8 @@
 "ornament",
 "sea monster",
 "figures"
-]
+],
+"r": 0.575
 },
 {
 "id": "pd-0a287a46",
@@ -56474,7 +57427,8 @@
 "pillars",
 "arches",
 "rotunda"
-]
+],
+"r": 1.6736
 },
 {
 "id": "ix-200698",
@@ -56532,7 +57486,8 @@
 "carved stone",
 "headband",
 "portrait"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-95271389",
@@ -56587,7 +57542,8 @@
 "decoration",
 "vertical",
 "sketch"
-]
+],
+"r": 2.7972
 },
 {
 "id": "pd-544fe7a7",
@@ -56655,7 +57611,8 @@
 "globe",
 "angel",
 "sky"
-]
+],
+"r": 0.85
 },
 {
 "id": "ix-200712",
@@ -56714,7 +57671,8 @@
 "headdress",
 "sandstone",
 "portrait"
-]
+],
+"r": 1.108
 },
 {
 "id": "ch-de1b7bf9",
@@ -56768,7 +57726,8 @@
 "symmetrical",
 "wash",
 "sketch"
-]
+],
+"r": 1.5094
 },
 {
 "id": "pd-1bb97b18",
@@ -56831,7 +57790,8 @@
 "leaves",
 "ring",
 "lines"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-200776",
@@ -56889,7 +57849,8 @@
 "weathered",
 "headdress",
 "portrait"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-b1dec842",
@@ -56942,7 +57903,8 @@
 "sketch",
 "paragraph",
 "publication"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-1cacc97c",
@@ -57003,7 +57965,8 @@
 "colorful",
 "text",
 "figures"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-200780",
@@ -57062,7 +58025,8 @@
 "seat",
 "portrait",
 "man"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-9f693946",
@@ -57115,7 +58079,8 @@
 "grid",
 "sketch",
 "carving"
-]
+],
+"r": 0.7
 },
 {
 "id": "pd-1d8d1723",
@@ -57176,7 +58141,8 @@
 "rim",
 "geological survey",
 "basin"
-]
+],
+"r": 0.615
 },
 {
 "id": "ix-200783",
@@ -57236,7 +58202,8 @@
 "painted",
 "figure",
 "veil"
-]
+],
+"r": 2.0513
 },
 {
 "id": "ch-f2e0bb5a",
@@ -57292,7 +58259,8 @@
 "decoration",
 "dark",
 "panel"
-]
+],
+"r": 1.4085
 },
 {
 "id": "l130",
@@ -57362,7 +58330,8 @@
 "pedestal",
 "sitting",
 "outdoors"
-]
+],
+"r": 1.2821
 },
 {
 "id": "ix-200787",
@@ -57423,7 +58392,8 @@
 "cloak",
 "figure",
 "veil"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ch-a901140c",
@@ -57478,7 +58448,8 @@
 "design",
 "textile",
 "sprigs"
-]
+],
+"r": 0.69
 },
 {
 "id": "pd-e3e468c1",
@@ -57539,7 +58510,8 @@
 "design",
 "leaves",
 "panel"
-]
+],
+"r": 1.0127
 },
 {
 "id": "ix-200970",
@@ -57599,7 +58571,8 @@
 "base",
 "grey background",
 "gold details"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ch-cab08844",
@@ -57654,7 +58627,8 @@
 "handles",
 "black and white",
 "relief"
-]
+],
+"r": 1.5625
 },
 {
 "id": "pd-0fc65ab3",
@@ -57717,7 +58691,8 @@
 "painting",
 "stems",
 "ground"
-]
+],
+"r": 1.2658
 },
 {
 "id": "ix-200972",
@@ -57777,7 +58752,8 @@
 "rural",
 "print",
 "text"
-]
+],
+"r": 1.2903
 },
 {
 "id": "ch-588c1c8c",
@@ -57831,7 +58807,8 @@
 "sculpture",
 "frame",
 "wall"
-]
+],
+"r": 1.3115
 },
 {
 "id": "pd-86158b27",
@@ -57889,7 +58866,8 @@
 "text",
 "baking",
 "photograph"
-]
+],
+"r": 0.89
 },
 {
 "id": "ix-200980",
@@ -57951,7 +58929,8 @@
 "figure",
 "base",
 "religious"
-]
+],
+"r": 2.0513
 },
 {
 "id": "ch-52c32bec",
@@ -58007,7 +58986,8 @@
 "decoration",
 "pale",
 "frame"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-0e2e8409",
@@ -58071,7 +59051,8 @@
 "border",
 "dark",
 "tan"
-]
+],
+"r": 0.74
 },
 {
 "id": "ix-200993",
@@ -58132,7 +59113,8 @@
 "figure",
 "base",
 "religious"
-]
+],
+"r": 1.7241
 },
 {
 "id": "ad-b96294d1",
@@ -58189,7 +59171,8 @@
 "sideways page",
 "black and white",
 "boat"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-fbce2056",
@@ -58245,7 +59228,8 @@
 "drawing",
 "tabby",
 "small animals"
-]
+],
+"r": 0.64
 },
 {
 "id": "ix-200998",
@@ -58308,7 +59292,8 @@
 "religious",
 "chair",
 "gown"
-]
+],
+"r": 1.5094
 },
 {
 "id": "ad-b037fbfd",
@@ -58364,7 +59349,8 @@
 "black and white",
 "illustration",
 "cartography"
-]
+],
+"r": 1.4235
 },
 {
 "id": "pd-014f836f",
@@ -58428,7 +59414,8 @@
 "landscape",
 "geology",
 "rock formations"
-]
+],
+"r": 0.785
 },
 {
 "id": "ix-200999",
@@ -58492,7 +59479,8 @@
 "religious",
 "figure",
 "wood"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ch-f49786d2",
@@ -58546,7 +59534,8 @@
 "fish",
 "sea",
 "water"
-]
+],
+"r": 1.3841
 },
 {
 "id": "pd-bff514ad",
@@ -58609,7 +59598,8 @@
 "leaves",
 "ring",
 "lines"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-201038",
@@ -58670,7 +59660,8 @@
 "red",
 "religious",
 "figure"
-]
+],
+"r": 1.6327
 },
 {
 "id": "ch-2b75b965",
@@ -58725,7 +59716,8 @@
 "horse",
 "engraving",
 "sky"
-]
+],
+"r": 1.1299
 },
 {
 "id": "pd-02f79a99",
@@ -58787,7 +59779,8 @@
 "face",
 "text",
 "hair"
-]
+],
+"r": 1.3937
 },
 {
 "id": "ix-201045",
@@ -58848,7 +59841,8 @@
 "religious",
 "gown",
 "base"
-]
+],
+"r": 2.0202
 },
 {
 "id": "ch-13e174da",
@@ -58903,7 +59897,8 @@
 "bench",
 "pencil drawing",
 "tan"
-]
+],
+"r": 0.93
 },
 {
 "id": "pd-36b310b5",
@@ -58964,7 +59959,8 @@
 "walking",
 "decorative frame",
 "animals"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-201049",
@@ -59024,7 +60020,8 @@
 "figure",
 "veil",
 "base"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-155db3fc",
@@ -59083,7 +60080,8 @@
 "sepia",
 "vintage",
 "city"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-7d14b19f",
@@ -59145,7 +60143,8 @@
 "hair",
 "magnetic field",
 "lines"
-]
+],
+"r": 0.94
 },
 {
 "id": "ix-201072",
@@ -59205,7 +60204,8 @@
 "man",
 "red",
 "carved stone"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ad-88682ea6",
@@ -59258,7 +60258,8 @@
 "black and white",
 "paper",
 "page number"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-519c32d1",
@@ -59319,7 +60320,8 @@
 "illustration",
 "cloth",
 "worm"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ix-201073",
@@ -59380,7 +60382,8 @@
 "bank",
 "hill",
 "animals"
-]
+],
+"r": 1.3793
 },
 {
 "id": "ch-4d50e656",
@@ -59436,7 +60439,8 @@
 "pair",
 "drawing paper",
 "pale"
-]
+],
+"r": 1.3889
 },
 {
 "id": "pd-a2669bbd",
@@ -59499,7 +60503,8 @@
 "religious text",
 "illustration",
 "brown ink"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-201080",
@@ -59561,7 +60566,8 @@
 "dark background",
 "gown",
 "carved"
-]
+],
+"r": 1.3652
 },
 {
 "id": "ch-81cdd094",
@@ -59614,7 +60620,8 @@
 "wall calendar",
 "print",
 "illustration"
-]
+],
+"r": 2.5478
 },
 {
 "id": "pd-8b6487a2",
@@ -59682,7 +60689,8 @@
 "lettering",
 "landscape",
 "cartoon"
-]
+],
+"r": 0.885
 },
 {
 "id": "ix-201087",
@@ -59743,7 +60751,8 @@
 "figure",
 "long robe",
 "bearded man"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-86ec0e92",
@@ -59801,7 +60810,8 @@
 "black and white",
 "group of people",
 "print"
-]
+],
+"r": 1.4652
 },
 {
 "id": "pd-6ff4dbcf",
@@ -59861,7 +60871,8 @@
 "engraving",
 "planet",
 "cross-section"
-]
+],
+"r": 0.89
 },
 {
 "id": "ix-201089",
@@ -59918,7 +60929,8 @@
 "saint",
 "draped cloth",
 "sash"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-5cdf21cc",
@@ -59974,7 +60986,8 @@
 "gold",
 "colorful",
 "architecture"
-]
+],
+"r": 0.8875
 },
 {
 "id": "pd-d6c9675b",
@@ -60036,7 +61049,8 @@
 "sun rising",
 "print",
 "border"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-201104",
@@ -60092,7 +61106,8 @@
 "royalty",
 "statue",
 "stone"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-96147407",
@@ -60150,7 +61165,8 @@
 "linen",
 "sheet",
 "pale"
-]
+],
+"r": 1.7241
 },
 {
 "id": "pd-f8d5f7b9",
@@ -60214,7 +61230,8 @@
 "design",
 "ink",
 "border"
-]
+],
+"r": 0.885
 },
 {
 "id": "ix-201109",
@@ -60272,7 +61289,8 @@
 "figure",
 "book",
 "stone block"
-]
+],
+"r": 1.5873
 },
 {
 "id": "ch-18919fc1",
@@ -60326,7 +61344,8 @@
 "ornament",
 "radiating lines",
 "pinwheel"
-]
+],
+"r": 0.89
 },
 {
 "id": "pd-c567171d",
@@ -60385,7 +61404,8 @@
 "black and white",
 "steps",
 "vegetation"
-]
+],
+"r": 0.775
 },
 {
 "id": "ix-201112",
@@ -60439,7 +61459,8 @@
 "sculpture",
 "carved",
 "long robe"
-]
+],
+"r": 1.6393
 },
 {
 "id": "ch-8bc93083",
@@ -60496,7 +61517,8 @@
 "blue",
 "red",
 "animal"
-]
+],
+"r": 0.89
 },
 {
 "id": "pd-88f5115a",
@@ -60561,7 +61583,8 @@
 "landscape",
 "caricature",
 "colon"
-]
+],
+"r": 0.88
 },
 {
 "id": "ix-201117",
@@ -60618,7 +61641,8 @@
 "pedestal",
 "religious figure",
 "gothic"
-]
+],
+"r": 1.3115
 },
 {
 "id": "ch-3733f404",
@@ -60672,7 +61696,8 @@
 "symmetrical",
 "lettering",
 "book page"
-]
+],
+"r": 1.3115
 },
 {
 "id": "pd-bd110d92",
@@ -60737,7 +61762,8 @@
 "sphere",
 "chart",
 "figures"
-]
+],
+"r": 0.855
 },
 {
 "id": "ix-201225",
@@ -60798,7 +61824,8 @@
 "white",
 "dark background",
 "baby"
-]
+],
+"r": 1.6736
 },
 {
 "id": "ch-92548c94",
@@ -60858,7 +61885,8 @@
 "rococo",
 "black and white",
 "l'histoire"
-]
+],
+"r": 0.7825
 },
 {
 "id": "pd-1905d1a9",
@@ -60930,7 +61958,8 @@
 "stairs",
 "flexible",
 "performer"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ix-201244",
@@ -60992,7 +62021,8 @@
 "religious figure",
 "dark background",
 "weathered"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ch-1130159f",
@@ -61050,7 +62080,8 @@
 "print",
 "plate",
 "eyespots"
-]
+],
+"r": 1.0101
 },
 {
 "id": "pd-cf872cfc",
@@ -61111,7 +62142,8 @@
 "manuscript",
 "drawing",
 "foliage"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-201245",
@@ -61171,7 +62203,8 @@
 "carved",
 "draped cloth",
 "dark background"
-]
+],
+"r": 1.2539
 },
 {
 "id": "ch-8911e0a4",
@@ -61230,7 +62263,8 @@
 "card",
 "text",
 "lettering"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-7dbf5a1d",
@@ -61296,7 +62330,8 @@
 "etching",
 "lettering",
 "ornament"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-201247",
@@ -61355,7 +62390,8 @@
 "religious figure",
 "carved",
 "woman"
-]
+],
+"r": 1.6129
 },
 {
 "id": "ch-2fb0224b",
@@ -61409,7 +62445,8 @@
 "black and white",
 "framed",
 "manuscript"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-e50588a3",
@@ -61464,7 +62501,8 @@
 "blue",
 "eye",
 "print"
-]
+],
+"r": 0.77
 },
 {
 "id": "ix-201254",
@@ -61524,7 +62562,8 @@
 "brown",
 "light wall",
 "draped cloth"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-2743f90b",
@@ -61580,7 +62619,8 @@
 "print",
 "ornate frame",
 "decorative"
-]
+],
+"r": 0.6775
 },
 {
 "id": "pd-802148ee",
@@ -61646,7 +62686,8 @@
 "latin text",
 "tail",
 "shrubs"
-]
+],
+"r": 0.79
 },
 {
 "id": "ix-201257",
@@ -61711,7 +62752,8 @@
 "seated",
 "dark background",
 "woman"
-]
+],
+"r": 1.6064
 },
 {
 "id": "ch-ead15678",
@@ -61767,7 +62809,8 @@
 "article",
 "paper",
 "printed text"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-0eebca00",
@@ -61830,7 +62873,8 @@
 "cloth",
 "pattern",
 "white"
-]
+],
+"r": 0.4325
 },
 {
 "id": "ix-201258",
@@ -61891,7 +62935,8 @@
 "religious figure",
 "draped cloth",
 "carved"
-]
+],
+"r": 1.7699
 },
 {
 "id": "ch-47044edd",
@@ -61951,7 +62996,8 @@
 "illustration",
 "vessel",
 "sketch"
-]
+],
+"r": 1.5209
 },
 {
 "id": "pd-499f7047",
@@ -62018,7 +63064,8 @@
 "shawl",
 "illustration",
 "frame"
-]
+],
+"r": 1.6667
 },
 {
 "id": "ix-201266",
@@ -62081,7 +63128,8 @@
 "grey",
 "pale background",
 "weathered"
-]
+],
+"r": 1.7241
 },
 {
 "id": "ad-e3ef4598",
@@ -62135,7 +63183,8 @@
 "illustration",
 "border",
 "frame"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-ca2b87b9",
@@ -62196,7 +63245,8 @@
 "lettering",
 "belt",
 "pattern"
-]
+],
+"r": 1.0309
 },
 {
 "id": "ix-201268",
@@ -62258,7 +63308,8 @@
 "cloak",
 "religious figure",
 "headdress"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ch-2d0d4e56",
@@ -62315,7 +63366,8 @@
 "pencil",
 "figure",
 "frame"
-]
+],
+"r": 1.0695
 },
 {
 "id": "pd-a9f92bf9",
@@ -62380,7 +63432,8 @@
 "statue",
 "plants",
 "dark"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ix-201270",
@@ -62440,7 +63493,8 @@
 "grey",
 "religious figure",
 "clergy"
-]
+],
+"r": 1.5326
 },
 {
 "id": "ad-578b49c6",
@@ -62492,7 +63546,8 @@
 "text",
 "print",
 "design"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-0a0754e7",
@@ -62555,7 +63610,8 @@
 "blackwork",
 "pattern",
 "hanging fruit"
-]
+],
+"r": 1.1299
 },
 {
 "id": "ix-201277",
@@ -62612,7 +63668,8 @@
 "gray background",
 "brown",
 "saint"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-cc9269d8",
@@ -62667,7 +63724,8 @@
 "print",
 "engraving",
 "frame"
-]
+],
+"r": 1.3072
 },
 {
 "id": "pd-d8895987",
@@ -62727,7 +63785,8 @@
 "illustration",
 "chart",
 "sky"
-]
+],
+"r": 0.705
 },
 {
 "id": "ix-201282",
@@ -62785,7 +63844,8 @@
 "gray background",
 "medieval",
 "hair"
-]
+],
+"r": 1.81
 },
 {
 "id": "ch-3144a705",
@@ -62839,7 +63899,8 @@
 "textile design",
 "cut corners",
 "stippling"
-]
+],
+"r": 0.6675
 },
 {
 "id": "pd-cc04af54",
@@ -62896,7 +63957,8 @@
 "parchment",
 "colorful",
 "yellow"
-]
+],
+"r": 0.755
 },
 {
 "id": "ix-201331",
@@ -62956,7 +64018,8 @@
 "figures",
 "draped cloth",
 "base"
-]
+],
+"r": 1.4545
 },
 {
 "id": "ch-13f1d85b",
@@ -63010,7 +64073,8 @@
 "brown ink",
 "cherubs",
 "teardrop"
-]
+],
+"r": 1.581
 },
 {
 "id": "pd-f53a3f24",
@@ -63067,7 +64131,8 @@
 "cartography",
 "new york",
 "urban"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-201333",
@@ -63126,7 +64191,8 @@
 "carved stone",
 "medieval",
 "pilgrim"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ad-4f8e04a9",
@@ -63178,7 +64244,8 @@
 "printed text",
 "cityscape",
 "hat"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-acddc033",
@@ -63240,7 +64307,8 @@
 "watercolor",
 "daisy",
 "flower"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ix-201336",
@@ -63301,7 +64369,8 @@
 "gray background",
 "classical",
 "relief"
-]
+],
+"r": 1.9048
 },
 {
 "id": "ch-f069839a",
@@ -63356,7 +64425,8 @@
 "wallpaper design",
 "leaves",
 "grasses"
-]
+],
+"r": 1.227
 },
 {
 "id": "pd-d41ae2d2",
@@ -63417,7 +64487,8 @@
 "black and white",
 "print",
 "lettering"
-]
+],
+"r": 1.1765
 },
 {
 "id": "ix-201338",
@@ -63476,7 +64547,8 @@
 "saint",
 "draped cloth",
 "hands clasped"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-83d3b19c",
@@ -63528,7 +64600,8 @@
 "wooden wheel",
 "sky",
 "lettering"
-]
+],
+"r": 0.7575
 },
 {
 "id": "l116",
@@ -63571,7 +64644,8 @@
 "1897",
 "color print",
 "paper"
-]
+],
+"r": 1.4184
 },
 {
 "id": "ix-201408",
@@ -63635,7 +64709,8 @@
 "interior",
 "stained glass",
 "chapel"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-21a280a1",
@@ -63688,7 +64763,8 @@
 "cut paper",
 "black and white",
 "stagecoach"
-]
+],
+"r": 0.635
 },
 {
 "id": "pd-0745e946",
@@ -63750,7 +64826,8 @@
 "calligraphy",
 "color",
 "object drawing"
-]
+],
+"r": 0.725
 },
 {
 "id": "ix-201424",
@@ -63808,7 +64885,8 @@
 "beige",
 "carved stone",
 "figure"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-f2d237e8",
@@ -63862,7 +64940,8 @@
 "sketch",
 "brown ink",
 "paper"
-]
+],
+"r": 0.8575
 },
 {
 "id": "pd-3dd1a126",
@@ -63924,7 +65003,8 @@
 "fruit",
 "postcard",
 "color"
-]
+],
+"r": 0.6425
 },
 {
 "id": "ix-201425",
@@ -63984,7 +65064,8 @@
 "gray background",
 "annunciation",
 "religious art"
-]
+],
+"r": 1.476
 },
 {
 "id": "ch-2e4b7c34",
@@ -64038,7 +65119,8 @@
 "black and white",
 "neoclassical",
 "proof"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-2186b5a9",
@@ -64098,7 +65180,8 @@
 "brown",
 "white",
 "pores"
-]
+],
+"r": 1.0204
 },
 {
 "id": "ix-201440",
@@ -64155,7 +65238,8 @@
 "head",
 "beard",
 "crown of thorns"
-]
+],
+"r": 1.2539
 },
 {
 "id": "ch-53ffd52d",
@@ -64209,7 +65293,8 @@
 "vessel",
 "bowl",
 "sepia"
-]
+],
+"r": 0.6675
 },
 {
 "id": "pd-d29d26e0",
@@ -64266,7 +65351,8 @@
 "figure",
 "vaulted",
 "stone"
-]
+],
+"r": 0.675
 },
 {
 "id": "ix-201444",
@@ -64323,7 +65409,8 @@
 "man",
 "rider",
 "medieval"
-]
+],
+"r": 1.1429
 },
 {
 "id": "ch-c537a1bd",
@@ -64377,7 +65464,8 @@
 "old map",
 "colored map",
 "figures"
-]
+],
+"r": 0.75
 },
 {
 "id": "pd-cd8613c5",
@@ -64435,7 +65523,8 @@
 "gray background",
 "royal portrait",
 "gold"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-201512",
@@ -64499,7 +65588,8 @@
 "brown",
 "pattern",
 "altar"
-]
+],
+"r": 0.4725
 },
 {
 "id": "ad-46b564de",
@@ -64553,7 +65643,8 @@
 "printed text",
 "specimen page",
 "alphabet"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-a441c2d9",
@@ -64616,7 +65707,8 @@
 "circular frame",
 "soap bubbles",
 "smoke"
-]
+],
+"r": 1.2461
 },
 {
 "id": "ix-201513",
@@ -64675,7 +65767,8 @@
 "wings",
 "medieval",
 "architecture"
-]
+],
+"r": 0.865
 },
 {
 "id": "ch-2796eae4",
@@ -64730,7 +65823,8 @@
 "berries",
 "black and white",
 "repeat pattern"
-]
+],
+"r": 0.66
 },
 {
 "id": "pd-65cf40e9",
@@ -64792,7 +65886,8 @@
 "frame",
 "watercolor",
 "green ground"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-201525",
@@ -64852,7 +65947,8 @@
 "pale marble",
 "column",
 "gray background"
-]
+],
+"r": 1.581
 },
 {
 "id": "ch-154e82e0",
@@ -64905,7 +66001,8 @@
 "frame",
 "architectural design",
 "print"
-]
+],
+"r": 1.3115
 },
 {
 "id": "pd-4c9d90c6",
@@ -64968,7 +66065,8 @@
 "character",
 "red",
 "weapon"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ix-201526",
@@ -65025,7 +66123,8 @@
 "arms outstretched",
 "beard",
 "standing figure"
-]
+],
+"r": 1.0363
 },
 {
 "id": "ad-161e8c1d",
@@ -65077,7 +66176,8 @@
 "advertisement",
 "ink",
 "page"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-7ef99851",
@@ -65134,7 +66234,8 @@
 "bay",
 "park",
 "blocks"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-201556",
@@ -65193,7 +66294,8 @@
 "fragment",
 "sculpture",
 "praying"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-fcab9dd2",
@@ -65246,7 +66348,8 @@
 "hall",
 "pilasters",
 "perspective"
-]
+],
+"r": 0.825
 },
 {
 "id": "pd-7bb528d5",
@@ -65308,7 +66411,8 @@
 "painting",
 "frame",
 "crops"
-]
+],
+"r": 1.194
 },
 {
 "id": "ix-201559",
@@ -65370,7 +66474,8 @@
 "close-up",
 "stone",
 "pedestal"
-]
+],
+"r": 1.084
 },
 {
 "id": "ad-6c5d0ac3",
@@ -65424,7 +66529,8 @@
 "numbers",
 "antique book",
 "page"
-]
+],
+"r": 1.8433
 },
 {
 "id": "pd-42539c18",
@@ -65487,7 +66593,8 @@
 "vintage",
 "spikes",
 "stem"
-]
+],
+"r": 1.173
 },
 {
 "id": "ix-201563",
@@ -65550,7 +66657,8 @@
 "dark background",
 "close-up",
 "column top"
-]
+],
+"r": 0.7525
 },
 {
 "id": "ch-7bbec783",
@@ -65603,7 +66711,8 @@
 "printed",
 "learning",
 "rectangle"
-]
+],
+"r": 1.3072
 },
 {
 "id": "y178",
@@ -65655,7 +66764,8 @@
 "shirt",
 "hat",
 "pine"
-]
+],
+"r": 0.8075
 },
 {
 "id": "ix-201566",
@@ -65716,7 +66826,8 @@
 "close-up",
 "head",
 "architecture"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-ad6cc398",
@@ -65770,7 +66881,8 @@
 "frame",
 "vignette",
 "book"
-]
+],
+"r": 1.2048
 },
 {
 "id": "pd-60efd3e6",
@@ -65830,7 +66942,8 @@
 "colorful",
 "gold",
 "illustration"
-]
+],
+"r": 1.0336
 },
 {
 "id": "ix-201570",
@@ -65895,7 +67008,8 @@
 "grey",
 "column top",
 "monster"
-]
+],
+"r": 1.1142
 },
 {
 "id": "ch-9713f983",
@@ -65949,7 +67063,8 @@
 "figure",
 "hedgehog",
 "ornate"
-]
+],
+"r": 1.2539
 },
 {
 "id": "pd-d6769c09",
@@ -66011,7 +67126,8 @@
 "raw meat",
 "dark",
 "slaughter"
-]
+],
+"r": 1.4184
 },
 {
 "id": "ix-201571",
@@ -66069,7 +67185,8 @@
 "close-up",
 "column top",
 "men"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ad-65afecd3",
@@ -66123,7 +67240,8 @@
 "print",
 "headline",
 "black bar"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-73f94376",
@@ -66188,7 +67306,8 @@
 "yellow fruit",
 "medieval",
 "page"
-]
+],
+"r": 1.1019
 },
 {
 "id": "ix-201575",
@@ -66250,7 +67369,8 @@
 "white",
 "pedestal",
 "ornament"
-]
+],
+"r": 0.825
 },
 {
 "id": "ch-741ec3f7",
@@ -66306,7 +67426,8 @@
 "fabric",
 "skirt",
 "vintage"
-]
+],
+"r": 1.3289
 },
 {
 "id": "pd-b3c674f1",
@@ -66374,7 +67495,8 @@
 "1910s",
 "candle",
 "mary maclane"
-]
+],
+"r": 1.3986
 },
 {
 "id": "ix-201604",
@@ -66436,7 +67558,8 @@
 "women",
 "men",
 "grey"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-183f81fb",
@@ -66490,7 +67613,8 @@
 "paper",
 "cream",
 "black"
-]
+],
+"r": 0.4975
 },
 {
 "id": "pd-e12ea4c5",
@@ -66554,7 +67678,8 @@
 "orange sky",
 "tug boat",
 "ships"
-]
+],
+"r": 0.8325
 },
 {
 "id": "ix-201606",
@@ -66621,7 +67746,8 @@
 "grey",
 "close-up",
 "men"
-]
+],
+"r": 1.1662
 },
 {
 "id": "ch-06398f18",
@@ -66676,7 +67802,8 @@
 "drawing",
 "wrought iron",
 "paper"
-]
+],
+"r": 0.635
 },
 {
 "id": "pd-6fae42ce",
@@ -66744,7 +67871,8 @@
 "nature",
 "vellum",
 "black background"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ix-201608",
@@ -66804,7 +67932,8 @@
 "dark stone",
 "pillar",
 "carved"
-]
+],
+"r": 0.67
 },
 {
 "id": "ch-9752c937",
@@ -66862,7 +67991,8 @@
 "vessel",
 "garland",
 "cup"
-]
+],
+"r": 1.4388
 },
 {
 "id": "pd-66f6eaa7",
@@ -66926,7 +68056,8 @@
 "wood",
 "train car",
 "crop"
-]
+],
+"r": 0.645
 },
 {
 "id": "ix-201610",
@@ -66984,7 +68115,8 @@
 "stone",
 "grey",
 "animal head"
-]
+],
+"r": 0.75
 },
 {
 "id": "ad-6cbd086f",
@@ -67037,7 +68169,8 @@
 "letters",
 "ink",
 "print"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-7c3af191",
@@ -67100,7 +68233,8 @@
 "curve",
 "cream",
 "hand colored"
-]
+],
+"r": 0.7525
 },
 {
 "id": "ix-201617",
@@ -67166,7 +68300,8 @@
 "cathedral",
 "grey",
 "chest"
-]
+],
+"r": 0.765
 },
 {
 "id": "ad-1c305251",
@@ -67220,7 +68355,8 @@
 "lettering",
 "headline",
 "paper"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-fa8444ae",
@@ -67279,7 +68415,8 @@
 "sketch",
 "arch",
 "frame"
-]
+],
+"r": 0.625
 },
 {
 "id": "ix-201624",
@@ -67336,7 +68473,8 @@
 "animal",
 "grey",
 "carved stone"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ch-61978ee4",
@@ -67393,7 +68531,8 @@
 "dress",
 "sitting",
 "woman"
-]
+],
+"r": 0.7775
 },
 {
 "id": "pd-1e46b29f",
@@ -67456,7 +68595,8 @@
 "sea life",
 "drawing",
 "page"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ix-203999",
@@ -67516,7 +68656,8 @@
 "tile floor",
 "pillar",
 "arch"
-]
+],
+"r": 1.9048
 },
 {
 "id": "ch-68f5dc7a",
@@ -67572,7 +68713,8 @@
 "paper",
 "decorative",
 "ex libris"
-]
+],
+"r": 1.4706
 },
 {
 "id": "pd-bdc5326a",
@@ -67636,7 +68778,8 @@
 "studio",
 "indoor",
 "curly hair"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-204000",
@@ -67704,7 +68847,8 @@
 "tile floor",
 "potted plant",
 "shade"
-]
+],
+"r": 1.8868
 },
 {
 "id": "ch-cb0463f1",
@@ -67760,7 +68904,8 @@
 "paper",
 "stone",
 "project"
-]
+],
+"r": 0.665
 },
 {
 "id": "pd-ce341ca0",
@@ -67826,7 +68971,8 @@
 "lush",
 "valley",
 "colored print"
-]
+],
+"r": 0.745
 },
 {
 "id": "ix-204024",
@@ -67885,7 +69031,8 @@
 "figure",
 "wood",
 "art"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ch-49c9ab5c",
@@ -67941,7 +69088,8 @@
 "green frame",
 "pink",
 "historical"
-]
+],
+"r": 1.25
 },
 {
 "id": "pd-64c3e9e0",
@@ -68011,7 +69159,8 @@
 "astronomy",
 "esoteric",
 "black and white"
-]
+],
+"r": 1.1834
 },
 {
 "id": "ix-204026",
@@ -68070,7 +69219,8 @@
 "stone",
 "figures",
 "cloister"
-]
+],
+"r": 1.1594
 },
 {
 "id": "ad-1bec950d",
@@ -68129,7 +69279,8 @@
 "print",
 "grid",
 "vignettes"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-2ab55e57",
@@ -68194,7 +69345,8 @@
 "hill",
 "ground",
 "vintage"
-]
+],
+"r": 1.2085
 },
 {
 "id": "ix-204038",
@@ -68254,7 +69406,8 @@
 "statues",
 "robes",
 "fragment"
-]
+],
+"r": 0.7825
 },
 {
 "id": "ch-c29e77f4",
@@ -68311,7 +69464,8 @@
 "decorative",
 "stand",
 "scrollwork"
-]
+],
+"r": 0.8975
 },
 {
 "id": "pd-8d75042b",
@@ -68380,7 +69534,8 @@
 "illustration",
 "painting",
 "body"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ix-204039",
@@ -68441,7 +69596,8 @@
 "bracket",
 "face",
 "stone blocks"
-]
+],
+"r": 1.1429
 },
 {
 "id": "ad-b5b96921",
@@ -68497,7 +69653,8 @@
 "vintage",
 "letter n",
 "letter h"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-c2717f86",
@@ -68560,7 +69717,8 @@
 "black and white",
 "illustration",
 "standing"
-]
+],
+"r": 1.6667
 },
 {
 "id": "ix-204043",
@@ -68618,7 +69776,8 @@
 "pedestal",
 "gold",
 "museum"
-]
+],
+"r": 1.6529
 },
 {
 "id": "ch-4798b3fd",
@@ -68674,7 +69833,8 @@
 "handwriting",
 "pink",
 "gentleman"
-]
+],
+"r": 1.1662
 },
 {
 "id": "pd-fca6f760",
@@ -68739,7 +69899,8 @@
 "pattern",
 "vertical forms",
 "modernist"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ix-204046",
@@ -68799,7 +69960,8 @@
 "ornament",
 "museum",
 "relief"
-]
+],
+"r": 1.1561
 },
 {
 "id": "ch-6b082e9a",
@@ -68854,7 +70016,8 @@
 "fabric",
 "printed",
 "figure"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-c8674013",
@@ -68917,7 +70080,8 @@
 "musical score",
 "playful",
 "decorative"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-204047",
@@ -68980,7 +70144,8 @@
 "museum",
 "red",
 "gold"
-]
+],
+"r": 1.476
 },
 {
 "id": "ch-cb40b1b9",
@@ -69036,7 +70201,8 @@
 "crosshatch",
 "textile",
 "decorative"
-]
+],
+"r": 0.715
 },
 {
 "id": "pd-64e7da2b",
@@ -69102,7 +70268,8 @@
 "hat",
 "dark background",
 "window"
-]
+],
+"r": 0.815
 },
 {
 "id": "ix-204059",
@@ -69170,7 +70337,8 @@
 "standing",
 "woven",
 "altar"
-]
+],
+"r": 0.4975
 },
 {
 "id": "ch-ed0dfc54",
@@ -69227,7 +70395,8 @@
 "panel",
 "decorative",
 "text"
-]
+],
+"r": 1.6598
 },
 {
 "id": "l153",
@@ -69281,7 +70450,8 @@
 "white",
 "signed",
 "simple"
-]
+],
+"r": 1.1331
 },
 {
 "id": "ix-204060",
@@ -69349,7 +70519,8 @@
 "panel",
 "people",
 "woven"
-]
+],
+"r": 0.4375
 },
 {
 "id": "ch-5e8ac191",
@@ -69408,7 +70579,8 @@
 "vintage",
 "illustration",
 "colorful"
-]
+],
+"r": 0.665
 },
 {
 "id": "pd-57b84416",
@@ -69474,7 +70646,8 @@
 "short hair",
 "smiling",
 "bare feet"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ix-204061",
@@ -69539,7 +70712,8 @@
 "tent",
 "leaves",
 "pattern"
-]
+],
+"r": 0.8825
 },
 {
 "id": "ad-7a35973d",
@@ -69596,7 +70770,8 @@
 "orange decoration",
 "specimen page",
 "margin notes"
-]
+],
+"r": 1.3652
 },
 {
 "id": "pd-da0dfde2",
@@ -69661,7 +70836,8 @@
 "peaks",
 "bolus",
 "earth pigment"
-]
+],
+"r": 1.194
 },
 {
 "id": "ix-204063",
@@ -69728,7 +70904,8 @@
 "fabric",
 "grey background",
 "medieval"
-]
+],
+"r": 1.2048
 },
 {
 "id": "ch-06785383",
@@ -69784,7 +70961,8 @@
 "outdoors",
 "tree",
 "white"
-]
+],
+"r": 0.655
 },
 {
 "id": "pd-6c86f111",
@@ -69850,7 +71028,8 @@
 "fence",
 "road",
 "cartoon"
-]
+],
+"r": 0.9075
 },
 {
 "id": "ix-204069",
@@ -69916,7 +71095,8 @@
 "museum",
 "body",
 "carved wood"
-]
+],
+"r": 1.4981
 },
 {
 "id": "ad-18a9e672",
@@ -69968,7 +71148,8 @@
 "illustration",
 "letterpress",
 "equipment"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-3b63f862",
@@ -70032,7 +71213,8 @@
 "print",
 "clothing",
 "figures"
-]
+],
+"r": 0.71
 },
 {
 "id": "ix-204078",
@@ -70092,7 +71274,8 @@
 "beige",
 "figure",
 "pillar"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ch-e4432b65",
@@ -70147,7 +71330,8 @@
 "women",
 "landscape",
 "horse-drawn"
-]
+],
+"r": 0.6175
 },
 {
 "id": "pd-d02e4779",
@@ -70211,7 +71395,8 @@
 "rivers",
 "colored map",
 "island"
-]
+],
+"r": 0.7375
 },
 {
 "id": "ix-204080",
@@ -70271,7 +71456,8 @@
 "museum",
 "figure",
 "carved"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ad-912b9726",
@@ -70324,7 +71510,8 @@
 "brown",
 "old book",
 "specimen book"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-64312db0",
@@ -70387,7 +71574,8 @@
 "handwritten text",
 "two pages",
 "paper"
-]
+],
+"r": 0.7325
 },
 {
 "id": "ix-204083",
@@ -70455,7 +71643,8 @@
 "decorative arts",
 "museum object",
 "rectangular"
-]
+],
+"r": 2.2222
 },
 {
 "id": "ch-54985784",
@@ -70509,7 +71698,8 @@
 "ornament",
 "architecture",
 "bowl"
-]
+],
+"r": 0.8075
 },
 {
 "id": "pd-2b6baed0",
@@ -70573,7 +71763,8 @@
 "glass slide",
 "nature",
 "rocks"
-]
+],
+"r": 0.995
 },
 {
 "id": "ix-204085",
@@ -70635,7 +71826,8 @@
 "figures",
 "beard",
 "dark robe"
-]
+],
+"r": 0.8575
 },
 {
 "id": "ch-be1bf530",
@@ -70689,7 +71881,8 @@
 "tan",
 "decorative",
 "rectangle"
-]
+],
+"r": 1.3333
 },
 {
 "id": "pd-35a54e10",
@@ -70752,7 +71945,8 @@
 "underwater",
 "sea",
 "beige"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-204089",
@@ -70812,7 +72006,8 @@
 "carved",
 "red",
 "dress"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ch-739da918",
@@ -70868,7 +72063,8 @@
 "paper",
 "sepia",
 "interior"
-]
+],
+"r": 1.1869
 },
 {
 "id": "pd-d2fe4626",
@@ -70932,7 +72128,8 @@
 "bedding",
 "squares",
 "pieced"
-]
+],
+"r": 1.0417
 },
 {
 "id": "ix-204094",
@@ -70993,7 +72190,8 @@
 "ornament",
 "wooden",
 "pedestal"
-]
+],
+"r": 0.785
 },
 {
 "id": "ad-8b53b8d0",
@@ -71047,7 +72245,8 @@
 "lettering",
 "illustration",
 "print"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-3647b208",
@@ -71110,7 +72309,8 @@
 "actor",
 "mustache",
 "japanese painting"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-204099",
@@ -71177,7 +72377,8 @@
 "relief",
 "sitting",
 "cylinder"
-]
+],
+"r": 1.1834
 },
 {
 "id": "ch-c57028e8",
@@ -71233,7 +72434,8 @@
 "black and white",
 "print",
 "drawing"
-]
+],
+"r": 1.3559
 },
 {
 "id": "pd-87446b7e",
@@ -71299,7 +72501,8 @@
 "brown",
 "yellow",
 "landscape"
-]
+],
+"r": 0.8275
 },
 {
 "id": "ix-206603",
@@ -71361,7 +72564,8 @@
 "gray",
 "white background",
 "byzantine"
-]
+],
+"r": 0.92
 },
 {
 "id": "ch-6f54a7ad",
@@ -71417,7 +72621,8 @@
 "paper",
 "sketch",
 "rococo"
-]
+],
+"r": 1.4035
 },
 {
 "id": "pd-e5510d32",
@@ -71481,7 +72686,8 @@
 "skyline",
 "tar roof",
 "woodcut"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-206604",
@@ -71539,7 +72745,8 @@
 "loop",
 "portrait",
 "patina"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ad-fa28cd47",
@@ -71594,7 +72801,8 @@
 "frame",
 "capitals",
 "text"
-]
+],
+"r": 1.3468
 },
 {
 "id": "pd-7fcebef4",
@@ -71657,7 +72865,8 @@
 "starfish",
 "sea",
 "shell"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ix-206605",
@@ -71720,7 +72929,8 @@
 "relief",
 "carving",
 "religious"
-]
+],
+"r": 1.278
 },
 {
 "id": "ad-e7461384",
@@ -71774,7 +72984,8 @@
 "book",
 "capitals",
 "sample text"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-e1d585e7",
@@ -71841,7 +73052,8 @@
 "illustration",
 "gray",
 "stripes"
-]
+],
+"r": 0.7325
 },
 {
 "id": "ix-206606",
@@ -71901,7 +73113,8 @@
 "carving",
 "arms raised",
 "medallion"
-]
+],
+"r": 1.3793
 },
 {
 "id": "ad-0b32ae91",
@@ -71955,7 +73168,8 @@
 "capitals",
 "decorative lettering",
 "shapes"
-]
+],
+"r": 1.3605
 },
 {
 "id": "pd-747aeab3",
@@ -72020,7 +73234,8 @@
 "portrait",
 "night",
 "ground"
-]
+],
+"r": 1.2903
 },
 {
 "id": "ix-206607",
@@ -72080,7 +73295,8 @@
 "painting",
 "church art",
 "blue"
-]
+],
+"r": 1.1364
 },
 {
 "id": "ch-85f78967",
@@ -72133,7 +73349,8 @@
 "typography",
 "page",
 "cloud"
-]
+],
+"r": 1.3746
 },
 {
 "id": "pd-1cff2531",
@@ -72199,7 +73416,8 @@
 "night",
 "frame",
 "dots"
-]
+],
+"r": 1.476
 },
 {
 "id": "ix-206608",
@@ -72258,7 +73476,8 @@
 "antiquity",
 "object",
 "pattern"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ad-116e501e",
@@ -72314,7 +73533,8 @@
 "book",
 "lettering",
 "page"
-]
+],
+"r": 1.7167
 },
 {
 "id": "pd-32994237",
@@ -72380,7 +73600,8 @@
 "old print",
 "colored",
 "david"
-]
+],
+"r": 0.4775
 },
 {
 "id": "ix-206609",
@@ -72441,7 +73662,8 @@
 "terracotta",
 "saint",
 "object"
-]
+],
+"r": 0.72
 },
 {
 "id": "ch-aceae7b2",
@@ -72496,7 +73718,8 @@
 "sketch",
 "architecture",
 "decoration"
-]
+],
+"r": 0.625
 },
 {
 "id": "pd-d4d6dc6a",
@@ -72561,7 +73784,8 @@
 "evening",
 "figure",
 "trees"
-]
+],
+"r": 1.476
 },
 {
 "id": "ix-206610",
@@ -72622,7 +73846,8 @@
 "object",
 "saint",
 "two handles"
-]
+],
+"r": 1.1662
 },
 {
 "id": "ad-0e032328",
@@ -72676,7 +73901,8 @@
 "signs",
 "book",
 "letters"
-]
+],
+"r": 1.7857
 },
 {
 "id": "pd-0e0707e3",
@@ -72740,7 +73966,8 @@
 "crown",
 "kneeling figure",
 "architecture"
-]
+],
+"r": 1.4184
 },
 {
 "id": "ix-206612",
@@ -72798,7 +74025,8 @@
 "orange",
 "blue",
 "head"
-]
+],
+"r": 1.023
 },
 {
 "id": "ch-b123a6c5",
@@ -72852,7 +74080,8 @@
 "green",
 "pink",
 "skirt"
-]
+],
+"r": 1.1799
 },
 {
 "id": "pd-b47de780",
@@ -72908,7 +74137,8 @@
 "brown",
 "tail",
 "painting"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-206613",
@@ -72965,7 +74195,8 @@
 "orange",
 "blue",
 "head"
-]
+],
+"r": 0.885
 },
 {
 "id": "ch-39a2585b",
@@ -73019,7 +74250,8 @@
 "stone",
 "pen and ink",
 "sketch"
-]
+],
+"r": 0.865
 },
 {
 "id": "pd-21cbbd7e",
@@ -73082,7 +74314,8 @@
 "dome",
 "interior",
 "classical"
-]
+],
+"r": 0.765
 },
 {
 "id": "ix-206614",
@@ -73142,7 +74375,8 @@
 "foliage",
 "sculpture",
 "plaque"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-9b65b5ba",
@@ -73197,7 +74431,8 @@
 "gray",
 "room",
 "watercolor"
-]
+],
+"r": 1.2539
 },
 {
 "id": "pd-d89803b4",
@@ -73266,7 +74501,8 @@
 "red",
 "curtain",
 "oil painting"
-]
+],
+"r": 0.7325
 },
 {
 "id": "ix-206615",
@@ -73324,7 +74560,8 @@
 "lettering",
 "icon",
 "gilded"
-]
+],
+"r": 1.0782
 },
 {
 "id": "ad-4e2b6310",
@@ -73380,7 +74617,8 @@
 "steamboat",
 "wagon",
 "bird"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-db71b3b7",
@@ -73442,7 +74680,8 @@
 "surface",
 "detail",
 "sepia photo"
-]
+],
+"r": 1.0695
 },
 {
 "id": "ix-206675",
@@ -73502,7 +74741,8 @@
 "round",
 "geometric",
 "ornament"
-]
+],
+"r": 0.91
 },
 {
 "id": "ch-a6055562",
@@ -73558,7 +74798,8 @@
 "illustration",
 "banana",
 "print"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-4477b179",
@@ -73623,7 +74864,8 @@
 "watercolor",
 "nature",
 "leaf"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-206676",
@@ -73682,7 +74924,8 @@
 "round",
 "ornament",
 "figure"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-173fb9ef",
@@ -73738,7 +74981,8 @@
 "rococo",
 "circle",
 "leaves"
-]
+],
+"r": 1.2539
 },
 {
 "id": "pd-09acbd8b",
@@ -73798,7 +75042,8 @@
 "shapes",
 "patterned",
 "pendants"
-]
+],
+"r": 0.8575
 },
 {
 "id": "ix-206681",
@@ -73858,7 +75103,8 @@
 "round",
 "geometric",
 "ornament"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-55d43937",
@@ -73912,7 +75158,8 @@
 "trees",
 "costume",
 "plate"
-]
+],
+"r": 0.74
 },
 {
 "id": "pd-9c663003",
@@ -73976,7 +75223,8 @@
 "robe",
 "tree",
 "illustrated page"
-]
+],
+"r": 0.465
 },
 {
 "id": "ix-206736",
@@ -74035,7 +75283,8 @@
 "figure",
 "wood",
 "border"
-]
+],
+"r": 0.58
 },
 {
 "id": "ch-057a3f02",
@@ -74090,7 +75339,8 @@
 "paper",
 "art",
 "shirtless"
-]
+],
+"r": 0.73
 },
 {
 "id": "pd-c991520c",
@@ -74153,7 +75403,8 @@
 "gems",
 "rods",
 "scientific illustration"
-]
+],
+"r": 1.3158
 },
 {
 "id": "ix-206812",
@@ -74212,7 +75463,8 @@
 "figure",
 "fragment",
 "statue"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ch-cb32af61",
@@ -74269,7 +75521,8 @@
 "ornament",
 "painting",
 "leaves"
-]
+],
+"r": 0.7475
 },
 {
 "id": "pd-1409a0d7",
@@ -74328,7 +75581,8 @@
 "insect",
 "vegetation",
 "chariot"
-]
+],
+"r": 0.77
 },
 {
 "id": "ix-206821",
@@ -74389,7 +75643,8 @@
 "close-up",
 "standing",
 "woodcarving"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ad-f5238ab6",
@@ -74439,7 +75694,8 @@
 "ornament",
 "announcement",
 "poster"
-]
+],
+"r": 1.8519
 },
 {
 "id": "pd-e4b94d72",
@@ -74505,7 +75761,8 @@
 "black and white",
 "plate",
 "field"
-]
+],
+"r": 0.61
 },
 {
 "id": "ix-206850",
@@ -74565,7 +75822,8 @@
 "ancient",
 "claws",
 "horns"
-]
+],
+"r": 0.705
 },
 {
 "id": "ch-d5fc38f6",
@@ -74620,7 +75878,8 @@
 "colored",
 "stand",
 "figure"
-]
+],
+"r": 1.3201
 },
 {
 "id": "pd-4fa3f6df",
@@ -74687,7 +75946,8 @@
 "bare",
 "leg",
 "rock"
-]
+],
+"r": 0.68
 },
 {
 "id": "ix-206851",
@@ -74747,7 +76007,8 @@
 "sculpture",
 "circle",
 "leaves"
-]
+],
+"r": 0.675
 },
 {
 "id": "ad-232209da",
@@ -74801,7 +76062,8 @@
 "ornament",
 "page",
 "words"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-4f661629",
@@ -74861,7 +76123,8 @@
 "relief",
 "black and white",
 "print"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-206853",
@@ -74915,7 +76178,8 @@
 "pink stone",
 "sculpture",
 "head"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ad-3c335644",
@@ -74967,7 +76231,8 @@
 "text",
 "price",
 "cents"
-]
+],
+"r": 0.7
 },
 {
 "id": "pd-ced31eca",
@@ -75024,7 +76289,8 @@
 "plate",
 "text label",
 "prize"
-]
+],
+"r": 0.805
 },
 {
 "id": "ix-206867",
@@ -75082,7 +76348,8 @@
 "sculpture",
 "pillar",
 "relief"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ch-29cf86aa",
@@ -75139,7 +76406,8 @@
 "ink",
 "sketch",
 "armor"
-]
+],
+"r": 0.9825
 },
 {
 "id": "pd-3cb95ea8",
@@ -75203,7 +76471,8 @@
 "text",
 "figure",
 "standing"
-]
+],
+"r": 1.4035
 },
 {
 "id": "ix-206870",
@@ -75262,7 +76531,8 @@
 "architecture",
 "sculpture",
 "relief"
-]
+],
+"r": 0.955
 },
 {
 "id": "ch-6d2027d3",
@@ -75316,7 +76586,8 @@
 "design",
 "pale",
 "foliage"
-]
+],
+"r": 1.6064
 },
 {
 "id": "pd-5ea211fd",
@@ -75383,7 +76654,8 @@
 "black and white",
 "border",
 "cartouche"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ix-206873",
@@ -75442,7 +76714,8 @@
 "sculpture",
 "relief",
 "head"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ad-7e5f4165",
@@ -75492,7 +76765,8 @@
 "sepia",
 "print",
 "small picture"
-]
+],
+"r": 1.6064
 },
 {
 "id": "pd-5823d54a",
@@ -75556,7 +76830,8 @@
 "figures",
 "robes",
 "grass"
-]
+],
+"r": 1.105
 },
 {
 "id": "ix-206878",
@@ -75615,7 +76890,8 @@
 "relief",
 "volutes",
 "pattern"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ad-8826cd2d",
@@ -75669,7 +76945,8 @@
 "page",
 "bold letters",
 "fancy type"
-]
+],
+"r": 1.626
 },
 {
 "id": "pd-0d2c09c7",
@@ -75740,7 +77017,8 @@
 "cups",
 "basket",
 "figures"
-]
+],
+"r": 1.444
 },
 {
 "id": "ix-206880",
@@ -75798,7 +77076,8 @@
 "relief",
 "head",
 "scrolls"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ch-62d1135e",
@@ -75849,7 +77128,8 @@
 "skull",
 "walking",
 "month pages"
-]
+],
+"r": 2.2857
 },
 {
 "id": "pd-769d915a",
@@ -75912,7 +77192,8 @@
 "architecture",
 "temple",
 "figures"
-]
+],
+"r": 1.0152
 },
 {
 "id": "ix-206883",
@@ -75972,7 +77253,8 @@
 "sculpture",
 "relief",
 "head"
-]
+],
+"r": 0.99
 },
 {
 "id": "ch-2dd52705",
@@ -76023,7 +77305,8 @@
 "ornament",
 "door",
 "design"
-]
+],
+"r": 0.725
 },
 {
 "id": "pd-b2195e3c",
@@ -76085,7 +77368,8 @@
 "circle",
 "settlement",
 "figures"
-]
+],
+"r": 1.3029
 },
 {
 "id": "ix-206887",
@@ -76144,7 +77428,8 @@
 "relief",
 "head",
 "leaves"
-]
+],
+"r": 0.8775
 },
 {
 "id": "ad-40990465",
@@ -76196,7 +77481,8 @@
 "page",
 "numbers",
 "fancy type"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-98b2a121",
@@ -76255,7 +77541,8 @@
 "figures",
 "people",
 "boy"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-206888",
@@ -76313,7 +77600,8 @@
 "relief",
 "head",
 "creature"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ch-a1c8098c",
@@ -76366,7 +77654,8 @@
 "profile",
 "figures",
 "cap"
-]
+],
+"r": 1.6064
 },
 {
 "id": "pd-62b5a7c4",
@@ -76423,7 +77712,8 @@
 "bushes",
 "reeds",
 "wash"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-206889",
@@ -76480,7 +77770,8 @@
 "sculpture",
 "relief",
 "head"
-]
+],
+"r": 0.875
 },
 {
 "id": "ch-24496647",
@@ -76533,7 +77824,8 @@
 "grey paper",
 "ornament",
 "study"
-]
+],
+"r": 1.4337
 },
 {
 "id": "pd-a5a45d78",
@@ -76586,7 +77878,8 @@
 "figures",
 "wooden stand",
 "instrument"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-206891",
@@ -76644,7 +77937,8 @@
 "sculpture",
 "circle",
 "leaves"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ch-656a65bb",
@@ -76696,7 +77990,8 @@
 "tiers",
 "scroll",
 "shell"
-]
+],
+"r": 1.5209
 },
 {
 "id": "y235",
@@ -76754,7 +78049,8 @@
 "studio photo",
 "blue background",
 "apollo"
-]
+],
+"r": 1.2618
 },
 {
 "id": "ix-206899",
@@ -76811,7 +78107,8 @@
 "brown",
 "pattern",
 "lion"
-]
+],
+"r": 0.2525
 },
 {
 "id": "ch-078b1917",
@@ -76865,7 +78162,8 @@
 "scroll",
 "pen and ink",
 "urn"
-]
+],
+"r": 0.79
 },
 {
 "id": "pd-77da55d6",
@@ -76927,7 +78225,8 @@
 "tartan",
 "figure",
 "walking"
-]
+],
+"r": 1.6129
 },
 {
 "id": "ix-206931",
@@ -76987,7 +78286,8 @@
 "man",
 "white stone",
 "grief"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-ee6d29d8",
@@ -77039,7 +78339,8 @@
 "column",
 "cartoon",
 "1897"
-]
+],
+"r": 1.3937
 },
 {
 "id": "pd-4f678d4b",
@@ -77108,7 +78409,8 @@
 "cartouche",
 "figures",
 "basket"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ix-206936",
@@ -77166,7 +78468,8 @@
 "standing",
 "carved wood",
 "religious"
-]
+],
+"r": 1.6807
 },
 {
 "id": "ch-702d0942",
@@ -77220,7 +78523,8 @@
 "pillar",
 "arms",
 "warrior"
-]
+],
+"r": 1.3841
 },
 {
 "id": "pd-1a62508f",
@@ -77288,7 +78592,8 @@
 "black and white",
 "handwriting",
 "illustration"
-]
+],
+"r": 0.7125
 },
 {
 "id": "ix-206945",
@@ -77348,7 +78653,8 @@
 "carving",
 "hair",
 "pale"
-]
+],
+"r": 1.6878
 },
 {
 "id": "ch-d735a7af",
@@ -77406,7 +78712,8 @@
 "print",
 "bridal veil falls",
 "yosemite"
-]
+],
+"r": 1.4925
 },
 {
 "id": "pd-6a2bcaff",
@@ -77474,7 +78781,8 @@
 "animal",
 "illumination",
 "creature"
-]
+],
+"r": 0.935
 },
 {
 "id": "ix-206954",
@@ -77542,7 +78850,8 @@
 "cloak",
 "carving",
 "drapery"
-]
+],
+"r": 1.99
 },
 {
 "id": "ch-404a6277",
@@ -77600,7 +78909,8 @@
 "leaves",
 "mask",
 "flourish"
-]
+],
+"r": 2.3392
 },
 {
 "id": "pd-1731747d",
@@ -77667,7 +78977,8 @@
 "drawing",
 "pattern",
 "newport"
-]
+],
+"r": 0.715
 },
 {
 "id": "ix-206960",
@@ -77729,7 +79040,8 @@
 "drapery",
 "wooden figure",
 "dark"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ch-d3e15762",
@@ -77787,7 +79099,8 @@
 "drops",
 "scroll",
 "decoration"
-]
+],
+"r": 1.3889
 },
 {
 "id": "pd-bd71a947",
@@ -77849,7 +79162,8 @@
 "display",
 "curiosities",
 "gallery"
-]
+],
+"r": 0.7375
 },
 {
 "id": "ix-206992",
@@ -77913,7 +79227,8 @@
 "decorative",
 "pillar",
 "relief"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-22a4058f",
@@ -77970,7 +79285,8 @@
 "tan",
 "paper",
 "measurements"
-]
+],
+"r": 1.6129
 },
 {
 "id": "pd-854beff3",
@@ -78034,7 +79350,8 @@
 "pasture",
 "tan",
 "lamb"
-]
+],
+"r": 0.825
 },
 {
 "id": "ix-206993",
@@ -78094,7 +79411,8 @@
 "damaged",
 "classical",
 "close-up"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-ca2c70b9",
@@ -78151,7 +79469,8 @@
 "drapery",
 "sky",
 "etching"
-]
+],
+"r": 1.1299
 },
 {
 "id": "pd-f98c13ba",
@@ -78219,7 +79538,8 @@
 "building",
 "waterfront",
 "sky"
-]
+],
+"r": 0.835
 },
 {
 "id": "ix-207006",
@@ -78284,7 +79604,8 @@
 "drapery",
 "religious art",
 "cloak"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-4d50e656",
@@ -78340,7 +79661,8 @@
 "pair",
 "drawing paper",
 "pale"
-]
+],
+"r": 1.3889
 },
 {
 "id": "pd-f891503a",
@@ -78401,7 +79723,8 @@
 "black and white",
 "table",
 "drapery"
-]
+],
+"r": 0.8375
 },
 {
 "id": "ix-207007",
@@ -78461,7 +79784,8 @@
 "panels",
 "ornament",
 "block"
-]
+],
+"r": 0.79
 },
 {
 "id": "ch-255de028",
@@ -78519,7 +79843,8 @@
 "cloth",
 "border",
 "octagon"
-]
+],
+"r": 0.65
 },
 {
 "id": "pd-986eb6c6",
@@ -78585,7 +79910,8 @@
 "watercolor",
 "nature",
 "ground"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-207035",
@@ -78651,7 +79977,8 @@
 "pedestal",
 "brown",
 "gilded"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-b563209a",
@@ -78709,7 +80036,8 @@
 "crowd",
 "scroll",
 "decoration"
-]
+],
+"r": 1.4337
 },
 {
 "id": "pd-d74c356f",
@@ -78778,7 +80106,8 @@
 "path",
 "red",
 "yellow"
-]
+],
+"r": 0.895
 },
 {
 "id": "ix-207039",
@@ -78838,7 +80167,8 @@
 "carved head",
 "medieval",
 "column top"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-4c1e1b2f",
@@ -78895,7 +80225,8 @@
 "decoration",
 "book page",
 "figure"
-]
+],
+"r": 1.4286
 },
 {
 "id": "pd-5c34abb9",
@@ -78961,7 +80292,8 @@
 "column",
 "stiff pose",
 "colored print"
-]
+],
+"r": 0.9025
 },
 {
 "id": "ix-207041",
@@ -79021,7 +80353,8 @@
 "ornament",
 "animal",
 "ancient"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-871c78d0",
@@ -79082,7 +80415,8 @@
 "vessel",
 "handle",
 "oval frame"
-]
+],
+"r": 1.2579
 },
 {
 "id": "pd-eba63ded",
@@ -79149,7 +80483,8 @@
 "pointing",
 "colored print",
 "skin"
-]
+],
+"r": 1.1494
 },
 {
 "id": "ix-207056",
@@ -79209,7 +80544,8 @@
 "medieval",
 "pedestal",
 "damaged"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ad-6af9811f",
@@ -79266,7 +80602,8 @@
 "printing",
 "letterpress",
 "words"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-3d35b760",
@@ -79327,7 +80664,8 @@
 "great lakes",
 "ocean",
 "geography"
-]
+],
+"r": 0.84
 },
 {
 "id": "ix-207058",
@@ -79390,7 +80728,8 @@
 "carved",
 "base",
 "sculpted figure"
-]
+],
+"r": 1.444
 },
 {
 "id": "ch-51dac9b4",
@@ -79447,7 +80786,8 @@
 "hills",
 "painting",
 "lake"
-]
+],
+"r": 0.68
 },
 {
 "id": "pd-a08eb879",
@@ -79515,7 +80855,8 @@
 "gray",
 "boots",
 "standing"
-]
+],
+"r": 0.98
 },
 {
 "id": "ix-207064",
@@ -79582,7 +80923,8 @@
 "lettering",
 "sculpture",
 "border text"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-0932a5a0",
@@ -79638,7 +80980,8 @@
 "dots",
 "vessel",
 "cards"
-]
+],
+"r": 1.5748
 },
 {
 "id": "pd-d02b0d77",
@@ -79694,7 +81037,8 @@
 "plan",
 "hudson river",
 "east river"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-207068",
@@ -79753,7 +81097,8 @@
 "gray background",
 "pale",
 "figurine"
-]
+],
+"r": 1.25
 },
 {
 "id": "ad-ffffa4be",
@@ -79810,7 +81155,8 @@
 "specimen",
 "wood type",
 "printed words"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-3b28c214",
@@ -79872,7 +81218,8 @@
 "dark background",
 "nude",
 "figures"
-]
+],
+"r": 0.735
 },
 {
 "id": "ix-207073",
@@ -79940,7 +81287,8 @@
 "religious art",
 "cape",
 "base"
-]
+],
+"r": 1.444
 },
 {
 "id": "ch-208bcdd2",
@@ -80001,7 +81349,8 @@
 "ornament",
 "still life",
 "mask"
-]
+],
+"r": 0.66
 },
 {
 "id": "pd-cdaa4f78",
@@ -80063,7 +81412,8 @@
 "room",
 "window",
 "book illustration"
-]
+],
+"r": 0.845
 },
 {
 "id": "ix-207075",
@@ -80123,7 +81473,8 @@
 "sitting",
 "hands together",
 "gothic"
-]
+],
+"r": 1.2862
 },
 {
 "id": "ch-efe08669",
@@ -80182,7 +81533,8 @@
 "sketch",
 "baby",
 "wings"
-]
+],
+"r": 0.765
 },
 {
 "id": "pd-eb0027b2",
@@ -80241,7 +81593,8 @@
 "legs",
 "plate",
 "scientific"
-]
+],
+"r": 0.7825
 },
 {
 "id": "ix-207083",
@@ -80309,7 +81662,8 @@
 "carved scene",
 "drapery",
 "deathbed"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-a095782e",
@@ -80366,7 +81720,8 @@
 "text",
 "alphabet",
 "big letters"
-]
+],
+"r": 1.81
 },
 {
 "id": "pd-49ad4a35",
@@ -80429,7 +81784,8 @@
 "gold border",
 "panels",
 "nude"
-]
+],
+"r": 1.3289
 },
 {
 "id": "ix-207502",
@@ -80489,7 +81845,8 @@
 "detail",
 "stitching",
 "animals"
-]
+],
+"r": 1.8349
 },
 {
 "id": "ch-17e283e8",
@@ -80543,7 +81900,8 @@
 "repeat pattern",
 "screen",
 "motif"
-]
+],
+"r": 0.6075
 },
 {
 "id": "pd-20a77e0b",
@@ -80606,7 +81964,8 @@
 "engraving",
 "border",
 "medallion"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-207569",
@@ -80668,7 +82027,8 @@
 "embroidery",
 "black and white",
 "people"
-]
+],
+"r": 6.8966
 },
 {
 "id": "ad-5084303e",
@@ -80721,7 +82081,8 @@
 "page",
 "decorative",
 "figure"
-]
+],
+"r": 1.7621
 },
 {
 "id": "pd-2095d0df",
@@ -80783,7 +82144,8 @@
 "illustration",
 "colour",
 "painting"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-207570",
@@ -80847,7 +82209,8 @@
 "colour",
 "saints",
 "arches"
-]
+],
+"r": 0.3925
 },
 {
 "id": "ad-809e1572",
@@ -80900,7 +82263,8 @@
 "lettering",
 "print",
 "book page"
-]
+],
+"r": 1.6194
 },
 {
 "id": "pd-55a301aa",
@@ -80957,7 +82321,8 @@
 "woodcut",
 "figures",
 "bones"
-]
+],
+"r": 0.6775
 },
 {
 "id": "ix-207624",
@@ -81011,7 +82376,8 @@
 "gold",
 "religious",
 "blue robe"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-3fb71f6b",
@@ -81065,7 +82431,8 @@
 "wildlife",
 "stripe",
 "band"
-]
+],
+"r": 0.4525
 },
 {
 "id": "l101",
@@ -81091,7 +82458,8 @@
 "source": "Library of Congress",
 "link": "https://www.loc.gov/item/2026164129/",
 "cat": "Architecture",
-"large": "https://tile.loc.gov/image-services/iiif/master:pnp:ppmscd:06300:06362u/full/1200,/0/default.jpg"
+"large": "https://tile.loc.gov/image-services/iiif/master:pnp:ppmscd:06300:06362u/full/1200,/0/default.jpg",
+"r": 1.4242
 },
 {
 "id": "ix-207628",
@@ -81151,7 +82519,8 @@
 "halo",
 "colour",
 "people"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-8b3749c4",
@@ -81205,7 +82574,8 @@
 "motion",
 "ink wash",
 "loose lines"
-]
+],
+"r": 0.32
 },
 {
 "id": "pd-3e31180b",
@@ -81267,7 +82637,8 @@
 "texture",
 "close-up",
 "plate"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-207629",
@@ -81330,7 +82701,8 @@
 "bearded man",
 "angel",
 "colour"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-8f572065",
@@ -81384,7 +82756,8 @@
 "decorative",
 "silverware",
 "tableware"
-]
+],
+"r": 0.7425
 },
 {
 "id": "l172",
@@ -81440,7 +82813,8 @@
 "paper",
 "composition",
 "colour blocks"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-207630",
@@ -81504,7 +82878,8 @@
 "ornament",
 "figures",
 "bound figure"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-658138b0",
@@ -81558,7 +82933,8 @@
 "ornate",
 "architecture",
 "print"
-]
+],
+"r": 2.381
 },
 {
 "id": "pd-5e2050d4",
@@ -81615,7 +82991,8 @@
 "illustration",
 "printed text",
 "old book"
-]
+],
+"r": 0.7325
 },
 {
 "id": "ix-207634",
@@ -81679,7 +83056,8 @@
 "crowd",
 "colour",
 "saint"
-]
+],
+"r": 0.75
 },
 {
 "id": "ch-52d2a5da",
@@ -81732,7 +83110,8 @@
 "ground",
 "art",
 "design"
-]
+],
+"r": 0.7425
 },
 {
 "id": "pd-fa8e3122",
@@ -81793,7 +83172,8 @@
 "paper",
 "ink",
 "art study"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-207641",
@@ -81847,7 +83227,8 @@
 "panel",
 "colour",
 "canopy"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ch-fbb24c6b",
@@ -81899,7 +83280,8 @@
 "blue curtains",
 "painting",
 "colour print"
-]
+],
+"r": 0.7725
 },
 {
 "id": "pd-ab3a71b7",
@@ -81959,7 +83341,8 @@
 "decorative",
 "creatures",
 "lunar shape"
-]
+],
+"r": 0.9225
 },
 {
 "id": "ix-207646",
@@ -82029,7 +83412,8 @@
 "french text",
 "greece",
 "print"
-]
+],
+"r": 0.835
 },
 {
 "id": "ch-34e35139",
@@ -82082,7 +83466,8 @@
 "drawing",
 "pedestal",
 "decorative"
-]
+],
+"r": 1.4493
 },
 {
 "id": "l47",
@@ -82125,7 +83510,8 @@
 "board",
 "colours",
 "religious"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-207740",
@@ -82188,7 +83574,8 @@
 "decorative",
 "weaving",
 "gold thread"
-]
+],
+"r": 10.0
 },
 {
 "id": "ch-fcf90f72",
@@ -82240,7 +83627,8 @@
 "colour print",
 "lithograph",
 "countryside"
-]
+],
+"r": 0.5675
 },
 {
 "id": "pd-b877134b",
@@ -82303,7 +83691,8 @@
 "label",
 "paper",
 "drawing"
-]
+],
+"r": 1.1204
 },
 {
 "id": "ix-207894",
@@ -82366,7 +83755,8 @@
 "standing figures",
 "fragment",
 "gold thread"
-]
+],
+"r": 1.7467
 },
 {
 "id": "ch-ea8c4acd",
@@ -82420,7 +83810,8 @@
 "medallion",
 "architecture",
 "border"
-]
+],
+"r": 1.4925
 },
 {
 "id": "pd-4a1e0834",
@@ -82482,7 +83873,8 @@
 "watercolour",
 "colour",
 "art"
-]
+],
+"r": 1.2048
 },
 {
 "id": "ix-207938",
@@ -82536,7 +83928,8 @@
 "blue",
 "pattern",
 "tapestry"
-]
+],
+"r": 0.96
 },
 {
 "id": "ad-6589f432",
@@ -82589,7 +83982,8 @@
 "display type",
 "print",
 "typography"
-]
+],
+"r": 0.8425
 },
 {
 "id": "pd-679634ef",
@@ -82652,7 +84046,8 @@
 "border",
 "medallion",
 "lace"
-]
+],
+"r": 1.2821
 },
 {
 "id": "ix-207946",
@@ -82715,7 +84110,8 @@
 "fragment",
 "cloth",
 "people"
-]
+],
+"r": 1.5209
 },
 {
 "id": "ch-1b1f245c",
@@ -82768,7 +84164,8 @@
 "writing",
 "flourish",
 "cursive"
-]
+],
+"r": 0.815
 },
 {
 "id": "pd-225d0f9b",
@@ -82830,7 +84227,8 @@
 "hills",
 "sky",
 "flatbed"
-]
+],
+"r": 0.6475
 },
 {
 "id": "ix-208092",
@@ -82892,7 +84290,8 @@
 "robe",
 "blue robe",
 "altar frontal"
-]
+],
+"r": 0.69
 },
 {
 "id": "ch-428cd9f3",
@@ -82945,7 +84344,8 @@
 "book page",
 "decorative",
 "sketch"
-]
+],
+"r": 1.3746
 },
 {
 "id": "pd-d8eddc15",
@@ -83008,7 +84408,8 @@
 "square",
 "colour",
 "repeat pattern"
-]
+],
+"r": 0.87
 },
 {
 "id": "ix-208311",
@@ -83065,7 +84466,8 @@
 "gold",
 "metal",
 "painting"
-]
+],
+"r": 0.69
 },
 {
 "id": "ch-9bdfafa7",
@@ -83118,7 +84520,8 @@
 "humour",
 "animals",
 "engraving"
-]
+],
+"r": 0.62
 },
 {
 "id": "pd-d4d8bd94",
@@ -83181,7 +84584,8 @@
 "yellow",
 "stone",
 "tower"
-]
+],
+"r": 1.1905
 },
 {
 "id": "ix-208650",
@@ -83242,7 +84646,8 @@
 "religious",
 "halo",
 "panel"
-]
+],
+"r": 0.87
 },
 {
 "id": "ad-b54c4def",
@@ -83294,7 +84699,8 @@
 "heading",
 "sample",
 "printed page"
-]
+],
+"r": 1.3605
 },
 {
 "id": "pd-984a12d5",
@@ -83359,7 +84765,8 @@
 "fantasy art",
 "dark background",
 "reeds"
-]
+],
+"r": 0.9275
 },
 {
 "id": "ix-209033",
@@ -83414,7 +84821,8 @@
 "cream",
 "raised pattern",
 "relief"
-]
+],
+"r": 0.3875
 },
 {
 "id": "ad-535c28c0",
@@ -83477,7 +84885,8 @@
 "numbered",
 "ten illustrations",
 "philadelphia"
-]
+],
+"r": 1.626
 },
 {
 "id": "l117",
@@ -83524,7 +84933,8 @@
 "animals",
 "decorative",
 "illustration"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ix-209123",
@@ -83585,7 +84995,8 @@
 "colorful",
 "wool",
 "cloth"
-]
+],
+"r": 0.7225
 },
 {
 "id": "ch-58575937",
@@ -83641,7 +85052,8 @@
 "paper",
 "leaves",
 "border"
-]
+],
+"r": 1.3699
 },
 {
 "id": "pd-9a1b6de3",
@@ -83703,7 +85115,8 @@
 "pink",
 "yellow border",
 "manuscript"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-209133",
@@ -83762,7 +85175,8 @@
 "border",
 "colorful",
 "geometric pattern"
-]
+],
+"r": 1.2618
 },
 {
 "id": "ch-c6257bbf",
@@ -83820,7 +85234,8 @@
 "vines",
 "botanical",
 "floral"
-]
+],
+"r": 0.9325
 },
 {
 "id": "pd-5d6209d7",
@@ -83883,7 +85298,8 @@
 "diagram",
 "dark",
 "bands"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-209138",
@@ -83948,7 +85364,8 @@
 "woven",
 "cloth",
 "ornate"
-]
+],
+"r": 1.2158
 },
 {
 "id": "ch-4bba9fdb",
@@ -84006,7 +85423,8 @@
 "woman",
 "winged",
 "headdress"
-]
+],
+"r": 0.7
 },
 {
 "id": "pd-91783e5d",
@@ -84064,7 +85482,8 @@
 "clouds",
 "beams",
 "dark"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ix-210232",
@@ -84128,7 +85547,8 @@
 "floral",
 "scrolls",
 "trim"
-]
+],
+"r": 3.7037
 },
 {
 "id": "ch-efa788a7",
@@ -84182,7 +85602,8 @@
 "lettering",
 "stairs",
 "plan"
-]
+],
+"r": 1.4085
 },
 {
 "id": "pd-73b93c47",
@@ -84242,7 +85663,8 @@
 "garden",
 "path",
 "hills"
-]
+],
+"r": 0.6675
 },
 {
 "id": "ix-210245",
@@ -84304,7 +85726,8 @@
 "gilt",
 "ribbon",
 "brown"
-]
+],
+"r": 1.6598
 },
 {
 "id": "ch-16b4b1aa",
@@ -84359,7 +85782,8 @@
 "design",
 "blank space",
 "border"
-]
+],
+"r": 1.3793
 },
 {
 "id": "y233",
@@ -84408,7 +85832,8 @@
 "wires",
 "cable",
 "equipment"
-]
+],
+"r": 1.2658
 },
 {
 "id": "ix-210279",
@@ -84477,7 +85902,8 @@
 "icon",
 "gothic",
 "two panels"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-4f60b3a8",
@@ -84535,7 +85961,8 @@
 "sculpture",
 "pedestal",
 "scroll"
-]
+],
+"r": 1.6
 },
 {
 "id": "pd-c5bd1d91",
@@ -84595,7 +86022,8 @@
 "lettering",
 "plan",
 "alley"
-]
+],
+"r": 0.605
 },
 {
 "id": "ix-210977",
@@ -84664,7 +86092,8 @@
 "biblical",
 "dark background",
 "gold"
-]
+],
+"r": 0.4925
 },
 {
 "id": "ch-bc625d2e",
@@ -84720,7 +86149,8 @@
 "vignette",
 "illustration",
 "sketch"
-]
+],
+"r": 1.2821
 },
 {
 "id": "pd-e231c9ca",
@@ -84786,7 +86216,8 @@
 "square",
 "red brick",
 "stone"
-]
+],
+"r": 0.7725
 },
 {
 "id": "ix-210978",
@@ -84846,7 +86277,8 @@
 "green",
 "dark background",
 "biblical"
-]
+],
+"r": 0.6025
 },
 {
 "id": "ad-be64a435",
@@ -84899,7 +86331,8 @@
 "stripes",
 "orange border",
 "book page"
-]
+],
+"r": 1.3029
 },
 {
 "id": "pd-985c4af1",
@@ -84966,7 +86399,8 @@
 "decorative",
 "monument",
 "figures"
-]
+],
+"r": 1.2048
 },
 {
 "id": "ix-211939",
@@ -85033,7 +86467,8 @@
 "panel",
 "naked figures",
 "saints"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ad-ccb37cb3",
@@ -85089,7 +86524,8 @@
 "stage",
 "red",
 "columns"
-]
+],
+"r": 2.2857
 },
 {
 "id": "l131",
@@ -85154,7 +86590,8 @@
 "mirror",
 "people",
 "fashion"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-212169",
@@ -85215,7 +86652,8 @@
 "stone pedestal",
 "sculpture",
 "plants"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ch-dbd289f2",
@@ -85267,7 +86705,8 @@
 "sketch",
 "paper",
 "classical"
-]
+],
+"r": 1.3841
 },
 {
 "id": "pd-d7c2c1d4",
@@ -85333,7 +86772,8 @@
 "rocks",
 "night",
 "dark"
-]
+],
+"r": 0.9225
 },
 {
 "id": "ix-212263",
@@ -85393,7 +86833,8 @@
 "panel",
 "standing figure",
 "ornament"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ch-35c19fa0",
@@ -85446,7 +86887,8 @@
 "dark",
 "white",
 "octagon"
-]
+],
+"r": 0.73
 },
 {
 "id": "pd-20d56f92",
@@ -85510,7 +86952,8 @@
 "people",
 "trees",
 "falling snow"
-]
+],
+"r": 1.2821
 },
 {
 "id": "ix-212282",
@@ -85571,7 +87014,8 @@
 "stool",
 "harp player",
 "circle"
-]
+],
+"r": 0.975
 },
 {
 "id": "ch-11ac36a2",
@@ -85627,7 +87071,8 @@
 "text",
 "purple",
 "greeting card"
-]
+],
+"r": 0.64
 },
 {
 "id": "pd-265a013f",
@@ -85696,7 +87141,8 @@
 "interior",
 "white suit",
 "cabin"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-212329",
@@ -85756,7 +87202,8 @@
 "curved panel",
 "red",
 "gold"
-]
+],
+"r": 1.9608
 },
 {
 "id": "ch-5fec742e",
@@ -85810,7 +87257,8 @@
 "wavy edge",
 "old document",
 "deed"
-]
+],
+"r": 0.3675
 },
 {
 "id": "l103",
@@ -85855,7 +87303,8 @@
 "people",
 "pointed hats",
 "print"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ix-212361",
@@ -85917,7 +87366,8 @@
 "robes",
 "hand gesture",
 "panel"
-]
+],
+"r": 1.5094
 },
 {
 "id": "ch-f4747fe1",
@@ -85974,7 +87424,8 @@
 "watercolor",
 "wash",
 "black and white"
-]
+],
+"r": 0.72
 },
 {
 "id": "pd-9f9a5210",
@@ -86038,7 +87489,8 @@
 "script",
 "illuminated manuscript",
 "figures"
-]
+],
+"r": 0.84
 },
 {
 "id": "ix-212371",
@@ -86101,7 +87553,8 @@
 "panel",
 "robes",
 "hands"
-]
+],
+"r": 1.5686
 },
 {
 "id": "ch-0dbe27ed",
@@ -86157,7 +87610,8 @@
 "blue wash",
 "sketch",
 "paper"
-]
+],
+"r": 1.2195
 },
 {
 "id": "pd-abed2c31",
@@ -86216,7 +87670,8 @@
 "engraving",
 "landscape",
 "dark"
-]
+],
+"r": 0.7325
 },
 {
 "id": "ix-212376",
@@ -86277,7 +87732,8 @@
 "window",
 "panel",
 "three figures"
-]
+],
+"r": 1.5686
 },
 {
 "id": "ad-89aaf4f2",
@@ -86331,7 +87787,8 @@
 "print",
 "cartouche",
 "plate"
-]
+],
+"r": 1.3158
 },
 {
 "id": "pd-45d1795b",
@@ -86390,7 +87847,8 @@
 "colorful",
 "gold border",
 "mountains"
-]
+],
+"r": 0.66
 },
 {
 "id": "ix-212379",
@@ -86457,7 +87915,8 @@
 "window",
 "religious",
 "medieval"
-]
+],
+"r": 2.7586
 },
 {
 "id": "ch-3fa55a61",
@@ -86512,7 +87971,8 @@
 "ornate",
 "clouds",
 "pattern"
-]
+],
+"r": 0.795
 },
 {
 "id": "pd-a8fbdebf",
@@ -86576,7 +88036,8 @@
 "livestock",
 "cliff",
 "field"
-]
+],
+"r": 0.84
 },
 {
 "id": "ix-212381",
@@ -86636,7 +88097,8 @@
 "two figures",
 "church window",
 "arch"
-]
+],
+"r": 2.0101
 },
 {
 "id": "ad-872f55a6",
@@ -86685,7 +88147,8 @@
 "headlines",
 "list",
 "program"
-]
+],
+"r": 2.0
 },
 {
 "id": "pd-33a2be8f",
@@ -86749,7 +88212,8 @@
 "gold",
 "women",
 "chair"
-]
+],
+"r": 0.79
 },
 {
 "id": "ix-212395",
@@ -86807,7 +88271,8 @@
 "beard",
 "figure",
 "arch"
-]
+],
+"r": 3.1008
 },
 {
 "id": "ch-9e04a298",
@@ -86863,7 +88328,8 @@
 "hair",
 "studies",
 "paper"
-]
+],
+"r": 1.3072
 },
 {
 "id": "pd-bfb9c099",
@@ -86930,7 +88396,8 @@
 "boulders",
 "yellow bird",
 "colorful"
-]
+],
+"r": 0.8
 },
 {
 "id": "ix-212438",
@@ -86989,7 +88456,8 @@
 "symmetrical",
 "robe",
 "religious figure"
-]
+],
+"r": 1.0811
 },
 {
 "id": "ch-df893536",
@@ -87047,7 +88515,8 @@
 "finial",
 "wings",
 "coat of arms"
-]
+],
+"r": 1.1662
 },
 {
 "id": "l132",
@@ -87112,7 +88581,8 @@
 "oil painting",
 "hand",
 "gesture"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ix-212445",
@@ -87175,7 +88645,8 @@
 "panel",
 "figures",
 "standing"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-6696f903",
@@ -87228,7 +88699,8 @@
 "book page",
 "serif type",
 "dotted leaders"
-]
+],
+"r": 1.4235
 },
 {
 "id": "pd-4f03ef5a",
@@ -87290,7 +88762,8 @@
 "freight car",
 "horizon",
 "text"
-]
+],
+"r": 0.6425
 },
 {
 "id": "ix-212446",
@@ -87347,7 +88820,8 @@
 "arch",
 "figures",
 "gold"
-]
+],
+"r": 1.5504
 },
 {
 "id": "ch-a6d2aa38",
@@ -87402,7 +88876,8 @@
 "pages",
 "bound book",
 "green cover"
-]
+],
+"r": 0.7075
 },
 {
 "id": "pd-413e374d",
@@ -87466,7 +88941,8 @@
 "print",
 "pond",
 "humor"
-]
+],
+"r": 0.8825
 },
 {
 "id": "ix-212452",
@@ -87526,7 +89002,8 @@
 "cloak",
 "purple",
 "pink"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-529949dc",
@@ -87580,7 +89057,8 @@
 "display type",
 "paper",
 "sample text"
-]
+],
+"r": 0.8425
 },
 {
 "id": "pd-dfef5a79",
@@ -87646,7 +89124,8 @@
 "text",
 "ornament",
 "beast"
-]
+],
+"r": 0.705
 },
 {
 "id": "ix-212453",
@@ -87705,7 +89184,8 @@
 "flower shape",
 "religious symbol",
 "window"
-]
+],
+"r": 0.93
 },
 {
 "id": "ch-3779ef68",
@@ -87757,7 +89237,8 @@
 "humor",
 "calendar pages",
 "death figure"
-]
+],
+"r": 1.3937
 },
 {
 "id": "pd-a8619dc5",
@@ -87819,7 +89300,8 @@
 "text",
 "demonstration",
 "rows"
-]
+],
+"r": 0.425
 },
 {
 "id": "ix-212469",
@@ -87877,7 +89359,8 @@
 "emblem",
 "medieval",
 "stripes"
-]
+],
+"r": 0.9825
 },
 {
 "id": "ch-ed122e0f",
@@ -87934,7 +89417,8 @@
 "architecture",
 "decoration",
 "relief"
-]
+],
+"r": 1.3158
 },
 {
 "id": "pd-2284319b",
@@ -87991,7 +89475,8 @@
 "cover",
 "animal",
 "mane"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-212470",
@@ -88055,7 +89540,8 @@
 "emblem",
 "window",
 "medieval"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-baef8f06",
@@ -88112,7 +89598,8 @@
 "decorative",
 "design",
 "metalwork"
-]
+],
+"r": 1.5152
 },
 {
 "id": "ix-212488",
@@ -88170,7 +89657,8 @@
 "figure",
 "yellow",
 "cloak"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ix-212490",
@@ -88229,7 +89717,8 @@
 "figure",
 "medieval",
 "yellow"
-]
+],
+"r": 1.9512
 },
 {
 "id": "ad-a7a2be24",
@@ -88280,7 +89769,8 @@
 "dense text",
 "old book",
 "ink"
-]
+],
+"r": 1.7857
 },
 {
 "id": "ix-212491",
@@ -88339,7 +89829,8 @@
 "cloak",
 "red",
 "white"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ix-212493",
@@ -88396,7 +89887,8 @@
 "cloak",
 "vestments",
 "red"
-]
+],
+"r": 1.8349
 },
 {
 "id": "ch-fa935c9c",
@@ -88450,7 +89942,8 @@
 "drapery",
 "foliage",
 "drawing"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-212494",
@@ -88509,7 +90002,8 @@
 "blue",
 "red",
 "yellow"
-]
+],
+"r": 1.8182
 },
 {
 "id": "ix-212497",
@@ -88567,7 +90061,8 @@
 "blue",
 "gold",
 "church window"
-]
+],
+"r": 1.7467
 },
 {
 "id": "ch-6c5f237b",
@@ -88620,7 +90115,8 @@
 "wax seal",
 "cover",
 "tassels"
-]
+],
+"r": 0.7025
 },
 {
 "id": "ix-212507",
@@ -88682,7 +90178,8 @@
 "yellow",
 "gold",
 "standing"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ix-212509",
@@ -88744,7 +90241,8 @@
 "kneeling figures",
 "tunic",
 "arms"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ch-55fe8a1d",
@@ -88802,7 +90300,8 @@
 "pedestal",
 "angel",
 "gilt"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-212530",
@@ -88862,7 +90361,8 @@
 "religious figure",
 "cloak",
 "vestments"
-]
+],
+"r": 1.8692
 },
 {
 "id": "ix-212534",
@@ -88922,7 +90422,8 @@
 "gesture",
 "hand raised",
 "robe"
-]
+],
+"r": 1.8605
 },
 {
 "id": "ch-f83d928d",
@@ -88978,7 +90479,8 @@
 "paper",
 "illustration",
 "pink"
-]
+],
+"r": 1.5625
 },
 {
 "id": "ix-212535",
@@ -89036,7 +90538,8 @@
 "robe",
 "people",
 "hands clasped"
-]
+],
+"r": 1.7391
 },
 {
 "id": "ix-212549",
@@ -89101,7 +90604,8 @@
 "crowd",
 "robe",
 "cloak"
-]
+],
+"r": 1.7778
 },
 {
 "id": "ad-1403aee2",
@@ -89154,7 +90658,8 @@
 "notice",
 "headlines",
 "list"
-]
+],
+"r": 2.2857
 },
 {
 "id": "ix-212550",
@@ -89211,7 +90716,8 @@
 "gesture",
 "figures",
 "pointing"
-]
+],
+"r": 1.8519
 },
 {
 "id": "ix-212551",
@@ -89269,7 +90775,8 @@
 "cloak",
 "vestments",
 "gold"
-]
+],
+"r": 1.7544
 },
 {
 "id": "ch-aefe2393",
@@ -89325,7 +90832,8 @@
 "cornice",
 "stone",
 "niche"
-]
+],
+"r": 1.278
 },
 {
 "id": "ix-212552",
@@ -89384,7 +90892,8 @@
 "cloak",
 "gold",
 "standing"
-]
+],
+"r": 1.8605
 },
 {
 "id": "ix-212565",
@@ -89448,7 +90957,8 @@
 "carving",
 "two panels",
 "red background"
-]
+],
+"r": 1.8018
 },
 {
 "id": "ch-9ea84dfd",
@@ -89505,7 +91015,8 @@
 "standing men",
 "cream background",
 "border"
-]
+],
+"r": 0.6575
 },
 {
 "id": "ix-212571",
@@ -89570,7 +91081,8 @@
 "armor",
 "religious",
 "close-up"
-]
+],
+"r": 1.1527
 },
 {
 "id": "ix-212574",
@@ -89629,7 +91141,8 @@
 "memorial",
 "design",
 "brown wash"
-]
+],
+"r": 1.7857
 },
 {
 "id": "ch-7da31919",
@@ -89684,7 +91197,8 @@
 "flourish",
 "black and white",
 "paper"
-]
+],
+"r": 0.6925
 },
 {
 "id": "ix-212579",
@@ -89746,7 +91260,8 @@
 "clouds",
 "sun",
 "man"
-]
+],
+"r": 0.9775
 },
 {
 "id": "ix-212580",
@@ -89803,7 +91318,8 @@
 "brown border",
 "round window",
 "profile"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-0a8d55a8",
@@ -89856,7 +91372,8 @@
 "headings",
 "book page",
 "grey background"
-]
+],
+"r": 0.8425
 },
 {
 "id": "ix-212587",
@@ -89914,7 +91431,8 @@
 "tunic",
 "standing",
 "roundels"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-213168",
@@ -89978,7 +91496,8 @@
 "nude figure",
 "pen and ink",
 "crosses"
-]
+],
+"r": 1.2658
 },
 {
 "id": "ch-188856c5",
@@ -90032,7 +91551,8 @@
 "lace",
 "fashion",
 "clothing"
-]
+],
+"r": 1.0929
 },
 {
 "id": "ix-36808",
@@ -90091,7 +91611,8 @@
 "enamel",
 "gilded",
 "frame"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-40834",
@@ -90155,7 +91676,8 @@
 "lying down",
 "plant",
 "arm raised"
-]
+],
+"r": 0.755
 },
 {
 "id": "ad-b227982b",
@@ -90212,7 +91734,8 @@
 "french",
 "printing",
 "centered text"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ix-42266",
@@ -90273,7 +91796,8 @@
 "religious",
 "chair",
 "columns"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-42270",
@@ -90335,7 +91859,8 @@
 "veil",
 "painted",
 "pale"
-]
+],
+"r": 1.3559
 },
 {
 "id": "ch-21a85b09",
@@ -90396,7 +91921,8 @@
 "stone basin",
 "print",
 "story illustration"
-]
+],
+"r": 0.8775
 },
 {
 "id": "ix-42286",
@@ -90456,7 +91982,8 @@
 "chair",
 "robe",
 "veil"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-42309",
@@ -90517,7 +92044,8 @@
 "robe",
 "dark wood",
 "columns"
-]
+],
+"r": 1.8265
 },
 {
 "id": "ch-4b3198bc",
@@ -90573,7 +92101,8 @@
 "bugs",
 "blue",
 "yellow leaves"
-]
+],
+"r": 1.2308
 },
 {
 "id": "ix-47724",
@@ -90627,7 +92156,8 @@
 "cross shape",
 "carving",
 "standing"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-59919",
@@ -90687,7 +92217,8 @@
 "animals",
 "scroll border",
 "flat"
-]
+],
+"r": 0.185
 },
 {
 "id": "ch-88cd2ce9",
@@ -90742,7 +92273,8 @@
 "painted",
 "botanical",
 "garden"
-]
+],
+"r": 0.785
 },
 {
 "id": "ix-59920",
@@ -90804,7 +92336,8 @@
 "shell niche",
 "animal head",
 "pale"
-]
+],
+"r": 1.1765
 },
 {
 "id": "ix-59932",
@@ -90869,7 +92402,8 @@
 "crowd",
 "white",
 "sculpture"
-]
+],
+"r": 0.3675
 },
 {
 "id": "ad-5df407a8",
@@ -90921,7 +92455,8 @@
 "decorative border",
 "scroll ornament",
 "letters"
-]
+],
+"r": 1.8519
 },
 {
 "id": "ix-60019",
@@ -90987,7 +92522,8 @@
 "sculpture",
 "fragment",
 "pale"
-]
+],
+"r": 0.2975
 },
 {
 "id": "ix-60020",
@@ -91050,7 +92586,8 @@
 "carving",
 "white",
 "rock"
-]
+],
+"r": 0.8
 },
 {
 "id": "ch-db668b41",
@@ -91104,7 +92641,8 @@
 "pillars",
 "spires",
 "colorful"
-]
+],
+"r": 0.9025
 },
 {
 "id": "ix-60026",
@@ -91163,7 +92701,8 @@
 "stone block",
 "architectural fragment",
 "close-up"
-]
+],
+"r": 0.9975
 },
 {
 "id": "ix-60027",
@@ -91227,7 +92766,8 @@
 "bearded man",
 "pale",
 "frame"
-]
+],
+"r": 0.3725
 },
 {
 "id": "ch-38bc1d0b",
@@ -91282,7 +92822,8 @@
 "black and white",
 "paper",
 "sketch"
-]
+],
+"r": 1.3841
 },
 {
 "id": "ix-60716",
@@ -91346,7 +92887,8 @@
 "painted",
 "blue",
 "green"
-]
+],
+"r": 1.3072
 },
 {
 "id": "ix-61232",
@@ -91405,7 +92947,8 @@
 "display case",
 "relief",
 "fragment"
-]
+],
+"r": 2.5
 },
 {
 "id": "ch-ce15bbd1",
@@ -91460,7 +93003,8 @@
 "scroll",
 "print",
 "border"
-]
+],
+"r": 1.5385
 },
 {
 "id": "ix-61236",
@@ -91519,7 +93063,8 @@
 "metal",
 "relief",
 "figure"
-]
+],
+"r": 2.0101
 },
 {
 "id": "ix-61408",
@@ -91584,7 +93129,8 @@
 "purple",
 "metal",
 "rectangle"
-]
+],
+"r": 0.5075
 },
 {
 "id": "ch-ea380233",
@@ -91637,7 +93183,8 @@
 "printed",
 "advertisement",
 "paper"
-]
+],
+"r": 2.6846
 },
 {
 "id": "ix-62605",
@@ -91698,7 +93245,8 @@
 "reflective",
 "close-up",
 "scratches"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-62650",
@@ -91764,7 +93312,8 @@
 "bowl",
 "decorative",
 "ornate"
-]
+],
+"r": 1.25
 },
 {
 "id": "ch-b783f888",
@@ -91818,7 +93367,8 @@
 "sky",
 "ancient building",
 "arches"
-]
+],
+"r": 1.2384
 },
 {
 "id": "ix-62808",
@@ -91884,7 +93434,8 @@
 "decorative",
 "pedestal",
 "grey"
-]
+],
+"r": 1.1594
 },
 {
 "id": "ix-62810",
@@ -91951,7 +93502,8 @@
 "circles",
 "grey",
 "pedestal"
-]
+],
+"r": 1.0471
 },
 {
 "id": "ch-58e5c38e",
@@ -92008,7 +93560,8 @@
 "landscape",
 "watercolor",
 "yellow"
-]
+],
+"r": 0.7525
 },
 {
 "id": "ix-62811",
@@ -92074,7 +93627,8 @@
 "grey",
 "pedestal",
 "relief"
-]
+],
+"r": 1.0753
 },
 {
 "id": "ix-62812",
@@ -92132,7 +93686,8 @@
 "reflective",
 "pewter",
 "flat"
-]
+],
+"r": 0.925
 },
 {
 "id": "ch-14db828f",
@@ -92187,7 +93742,8 @@
 "black and white",
 "notice",
 "shop sign"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-63584",
@@ -92253,7 +93809,8 @@
 "figure",
 "robe",
 "veil"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-64370",
@@ -92313,7 +93870,8 @@
 "relief panels",
 "fragment",
 "frieze"
-]
+],
+"r": 0.62
 },
 {
 "id": "ch-29edce90",
@@ -92370,7 +93928,8 @@
 "botanical",
 "berries",
 "stems"
-]
+],
+"r": 1.5444
 },
 {
 "id": "ix-64636",
@@ -92434,7 +93993,8 @@
 "ornament",
 "religious art",
 "gray"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-64639",
@@ -92486,7 +94046,8 @@
 "decoration",
 "church",
 "plate"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ch-415ba1e5",
@@ -92539,7 +94100,8 @@
 "pattern",
 "drawing",
 "rococo"
-]
+],
+"r": 0.77
 },
 {
 "id": "ix-64666",
@@ -92602,7 +94164,8 @@
 "ornament",
 "gray",
 "liturgical object"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-64667",
@@ -92657,7 +94220,8 @@
 "decoration",
 "vase",
 "object"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ch-c1bb1969",
@@ -92714,7 +94278,8 @@
 "crown",
 "animal",
 "print"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-66691",
@@ -92768,7 +94333,8 @@
 "stone wall",
 "religious art",
 "sculpture"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-66722",
@@ -92831,7 +94397,8 @@
 "bowl",
 "pedestal",
 "stone"
-]
+],
+"r": 0.9725
 },
 {
 "id": "ad-5e5c0530",
@@ -92883,7 +94450,8 @@
 "ornamental",
 "design",
 "chart"
-]
+],
+"r": 1.3514
 },
 {
 "id": "ix-66732",
@@ -92947,7 +94515,8 @@
 "gray",
 "group",
 "silver"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-66733",
@@ -93011,7 +94580,8 @@
 "sword",
 "gray",
 "tunic"
-]
+],
+"r": 1.0
 },
 {
 "id": "ad-f76ac552",
@@ -93063,7 +94633,8 @@
 "stage",
 "old print",
 "lettering"
-]
+],
+"r": 2.2989
 },
 {
 "id": "ix-66734",
@@ -93127,7 +94698,8 @@
 "gray",
 "club",
 "shield"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-67374",
@@ -93188,7 +94760,8 @@
 "base",
 "brown",
 "carved figure"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-954d4ae9",
@@ -93241,7 +94814,8 @@
 "hill",
 "landscape",
 "pen and ink"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-67691",
@@ -93305,7 +94879,8 @@
 "vessels",
 "jars",
 "gray"
-]
+],
+"r": 0.995
 },
 {
 "id": "ix-67692",
@@ -93369,7 +94944,8 @@
 "standing",
 "halo",
 "gray"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-86364813",
@@ -93424,7 +95000,8 @@
 "geometric",
 "rosette",
 "black and red"
-]
+],
+"r": 0.66
 },
 {
 "id": "ix-67694",
@@ -93488,7 +95065,8 @@
 "crowd",
 "gray",
 "helmets"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-67701",
@@ -93544,7 +95122,8 @@
 "sculpture",
 "man",
 "drapery"
-]
+],
+"r": 1.0724
 },
 {
 "id": "ch-921c9319",
@@ -93598,7 +95177,8 @@
 "floral corners",
 "border",
 "woodcut"
-]
+],
+"r": 1.2346
 },
 {
 "id": "ix-67756",
@@ -93656,7 +95236,8 @@
 "building",
 "design",
 "illustration"
-]
+],
+"r": 1.3158
 },
 {
 "id": "ix-67814",
@@ -93720,7 +95301,8 @@
 "cross",
 "brown",
 "pedestal"
-]
+],
+"r": 1.0
 },
 {
 "id": "ch-d2493e2d",
@@ -93774,7 +95356,8 @@
 "text",
 "black and white",
 "pencil"
-]
+],
+"r": 1.2539
 },
 {
 "id": "ix-67933",
@@ -93834,7 +95417,8 @@
 "religious",
 "colorful",
 "metal"
-]
+],
+"r": 0.9925
 },
 {
 "id": "ix-67942",
@@ -93901,7 +95485,8 @@
 "art object",
 "arches",
 "wooden box"
-]
+],
+"r": 0.62
 },
 {
 "id": "ch-c36cc8bc",
@@ -93954,7 +95539,8 @@
 "doll",
 "colorful",
 "paper figure"
-]
+],
+"r": 1.6807
 },
 {
 "id": "ix-68675",
@@ -94014,7 +95600,8 @@
 "religious art",
 "decorative",
 "colored"
-]
+],
+"r": 1.2195
 },
 {
 "id": "ix-72025",
@@ -94073,7 +95660,8 @@
 "letters",
 "aaron",
 "religious art"
-]
+],
+"r": 1.626
 },
 {
 "id": "ad-edeb65e9",
@@ -94125,7 +95713,8 @@
 "logo",
 "print",
 "lettering"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-72323",
@@ -94183,7 +95772,8 @@
 "armor",
 "standing",
 "plaque"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-72325",
@@ -94245,7 +95835,8 @@
 "figures",
 "frame",
 "standing"
-]
+],
+"r": 1.2085
 },
 {
 "id": "ad-731ee304",
@@ -94297,7 +95888,8 @@
 "book",
 "crest",
 "wings"
-]
+],
+"r": 1.8519
 },
 {
 "id": "ix-72328",
@@ -94356,7 +95948,8 @@
 "sculpture",
 "cream",
 "plaque"
-]
+],
+"r": 1.2579
 },
 {
 "id": "ix-72336",
@@ -94422,7 +96015,8 @@
 "religious",
 "sculpture",
 "pale"
-]
+],
+"r": 1.3841
 },
 {
 "id": "ch-3582797f",
@@ -94476,7 +96070,8 @@
 "lines",
 "geometric",
 "repeat pattern"
-]
+],
+"r": 0.655
 },
 {
 "id": "ix-72399",
@@ -94540,7 +96135,8 @@
 "plaque",
 "soul",
 "gold"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-72422",
@@ -94601,7 +96197,8 @@
 "religious art",
 "plaque",
 "figures"
-]
+],
+"r": 1.3889
 },
 {
 "id": "ch-03531da2",
@@ -94654,7 +96251,8 @@
 "panel",
 "foliage",
 "interior design"
-]
+],
+"r": 0.77
 },
 {
 "id": "ix-72889",
@@ -94718,7 +96316,8 @@
 "container",
 "carved figures",
 "close-up"
-]
+],
+"r": 0.8725
 },
 {
 "id": "ix-73010",
@@ -94779,7 +96378,8 @@
 "border",
 "frame",
 "standing"
-]
+],
+"r": 1.5038
 },
 {
 "id": "ch-c11bfabf",
@@ -94833,7 +96433,8 @@
 "black and white",
 "motif",
 "gray"
-]
+],
+"r": 0.73
 },
 {
 "id": "ix-73025",
@@ -94892,7 +96493,8 @@
 "seal",
 "object",
 "bust"
-]
+],
+"r": 1.0178
 },
 {
 "id": "ix-73027",
@@ -94953,7 +96555,8 @@
 "carved",
 "ancient",
 "staff"
-]
+],
+"r": 1.227
 },
 {
 "id": "ch-34b83e50",
@@ -95004,7 +96607,8 @@
 "black and white",
 "hall",
 "house"
-]
+],
+"r": 0.7375
 },
 {
 "id": "ix-73081",
@@ -95062,7 +96666,8 @@
 "brown",
 "pitcher",
 "vessel"
-]
+],
+"r": 1.0309
 },
 {
 "id": "ix-73087",
@@ -95123,7 +96728,8 @@
 "grey background",
 "cat",
 "beast"
-]
+],
+"r": 0.9
 },
 {
 "id": "ch-d3c7c9d6",
@@ -95176,7 +96782,8 @@
 "pink",
 "paper lace",
 "colored"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ix-73088",
@@ -95240,7 +96847,8 @@
 "religious",
 "walking",
 "buildings"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ix-73100",
@@ -95298,7 +96906,8 @@
 "panel",
 "frame",
 "bottom scene"
-]
+],
+"r": 1.4286
 },
 {
 "id": "ch-b4e70ac7",
@@ -95353,7 +96962,8 @@
 "rural scene",
 "black and white",
 "dancers"
-]
+],
+"r": 0.73
 },
 {
 "id": "ix-73101",
@@ -95417,7 +97027,8 @@
 "panel",
 "figures",
 "plaque"
-]
+],
+"r": 2.1164
 },
 {
 "id": "ix-73141",
@@ -95474,7 +97085,8 @@
 "relief",
 "panel",
 "frame"
-]
+],
+"r": 1.581
 },
 {
 "id": "ad-f9bf0da3",
@@ -95527,7 +97139,8 @@
 "book",
 "type",
 "vintage"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ix-73336",
@@ -95591,7 +97204,8 @@
 "border",
 "christ",
 "halo"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-75181",
@@ -95648,7 +97262,8 @@
 "body",
 "wooden",
 "dark"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ix-75214",
@@ -95708,7 +97323,8 @@
 "figure",
 "gray",
 "white"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ix-75617",
@@ -95767,7 +97383,8 @@
 "face",
 "white",
 "classical"
-]
+],
+"r": 1.6
 },
 {
 "id": "ix-75656",
@@ -95825,7 +97442,8 @@
 "stand",
 "classical",
 "white"
-]
+],
+"r": 1.2048
 },
 {
 "id": "ix-75770",
@@ -95883,7 +97501,8 @@
 "gray background",
 "carving",
 "long robe"
-]
+],
+"r": 2.1739
 },
 {
 "id": "ix-76748",
@@ -95948,7 +97567,8 @@
 "three figures",
 "carved panel",
 "gray background"
-]
+],
+"r": 0.8
 },
 {
 "id": "ix-76815",
@@ -96013,7 +97633,8 @@
 "cloak",
 "standing figures",
 "religious painting"
-]
+],
+"r": 1.2012
 },
 {
 "id": "ix-76880",
@@ -96081,7 +97702,8 @@
 "panel",
 "gold leaf",
 "small scenes"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-76904",
@@ -96152,7 +97774,8 @@
 "gold leaf",
 "hills",
 "halo"
-]
+],
+"r": 1.0309
 },
 {
 "id": "ix-76936",
@@ -96217,7 +97840,8 @@
 "group of people",
 "martyrdom",
 "gold leaf"
-]
+],
+"r": 0.7925
 },
 {
 "id": "ix-76938",
@@ -96275,7 +97899,8 @@
 "altarpiece",
 "gold leaf",
 "dark border"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-76952",
@@ -96342,7 +97967,8 @@
 "hills",
 "people",
 "halo"
-]
+],
+"r": 0.535
 },
 {
 "id": "ix-76976",
@@ -96401,7 +98027,8 @@
 "pointed arch",
 "portrait",
 "bald head"
-]
+],
+"r": 1.9704
 },
 {
 "id": "ix-77082",
@@ -96468,7 +98095,8 @@
 "robe",
 "arch",
 "veil"
-]
+],
+"r": 1.581
 },
 {
 "id": "ix-77088",
@@ -96527,7 +98155,8 @@
 "decorative band",
 "medallions",
 "gray background"
-]
+],
+"r": 0.5025
 },
 {
 "id": "ix-77103",
@@ -96587,7 +98216,8 @@
 "dark border",
 "religious painting",
 "holding child"
-]
+],
+"r": 1.4337
 },
 {
 "id": "ix-77110",
@@ -96648,7 +98278,8 @@
 "bearded man",
 "altarpiece",
 "veil"
-]
+],
+"r": 1.5504
 },
 {
 "id": "ix-77111",
@@ -96708,7 +98339,8 @@
 "halo",
 "background architecture",
 "seated woman"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-77176",
@@ -96774,7 +98406,8 @@
 "altarpiece",
 "veil",
 "two saints"
-]
+],
+"r": 1.5873
 },
 {
 "id": "ix-77177",
@@ -96835,7 +98468,8 @@
 "veil",
 "seated woman",
 "patterned background"
-]
+],
+"r": 1.4815
 },
 {
 "id": "ix-77185",
@@ -96898,7 +98532,8 @@
 "book",
 "patterned background",
 "altarpiece"
-]
+],
+"r": 0.72
 },
 {
 "id": "ix-77212",
@@ -96958,7 +98593,8 @@
 "hands",
 "older man",
 "two men"
-]
+],
+"r": 3.2258
 },
 {
 "id": "ix-77213",
@@ -97025,7 +98661,8 @@
 "veil",
 "pedestal",
 "foliage border"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-77217",
@@ -97093,7 +98730,8 @@
 "man sitting",
 "red drapery",
 "wooden frame"
-]
+],
+"r": 0.795
 },
 {
 "id": "ix-77220",
@@ -97156,7 +98794,8 @@
 "halo",
 "wooden frame",
 "gold leaf"
-]
+],
+"r": 1.5444
 },
 {
 "id": "ix-77222",
@@ -97216,7 +98855,8 @@
 "holding child",
 "religious painting",
 "panel painting"
-]
+],
+"r": 1.4599
 },
 {
 "id": "ix-77285",
@@ -97281,7 +98921,8 @@
 "pale",
 "carving",
 "scenes"
-]
+],
+"r": 0.62
 },
 {
 "id": "ix-77409",
@@ -97349,7 +98990,8 @@
 "red",
 "religious scene",
 "tunic"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-77435",
@@ -97415,7 +99057,8 @@
 "rectangular",
 "sculpted scenes",
 "decorative border"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-77474",
@@ -97479,7 +99122,8 @@
 "pale robe",
 "pink robe",
 "religious scene"
-]
+],
+"r": 1.3986
 },
 {
 "id": "ix-77525",
@@ -97547,7 +99191,8 @@
 "metal clasp",
 "gray background",
 "relief"
-]
+],
+"r": 0.8
 },
 {
 "id": "ix-77624",
@@ -97615,7 +99260,8 @@
 "arch",
 "gable",
 "frame"
-]
+],
+"r": 1.8957
 },
 {
 "id": "ix-77627",
@@ -97674,7 +99320,8 @@
 "cloak",
 "dark background",
 "bare feet"
-]
+],
+"r": 1.6736
 },
 {
 "id": "ix-77637",
@@ -97733,7 +99380,8 @@
 "gold leaf",
 "bare hand",
 "religious painting"
-]
+],
+"r": 1.7021
 },
 {
 "id": "ix-77647",
@@ -97800,7 +99448,8 @@
 "standing figures",
 "stone walls",
 "gold background"
-]
+],
+"r": 1.8779
 },
 {
 "id": "ix-77653",
@@ -97863,7 +99512,8 @@
 "mourners",
 "nude",
 "loincloth"
-]
+],
+"r": 1.8433
 },
 {
 "id": "ix-77668",
@@ -97930,7 +99580,8 @@
 "arches",
 "altarpiece",
 "veil"
-]
+],
+"r": 1.5686
 },
 {
 "id": "ix-77933",
@@ -97990,7 +99641,8 @@
 "gold border",
 "two men",
 "religious painting"
-]
+],
+"r": 1.99
 },
 {
 "id": "ix-78219",
@@ -98056,7 +99708,8 @@
 "stacked figures",
 "curved shape",
 "architecture"
-]
+],
+"r": 1.3378
 },
 {
 "id": "ix-78255",
@@ -98119,7 +99772,8 @@
 "foliage",
 "carved border",
 "black background"
-]
+],
+"r": 2.2599
 },
 {
 "id": "ix-78404",
@@ -98184,7 +99838,8 @@
 "standing figures",
 "hands",
 "blue cloak"
-]
+],
+"r": 1.5326
 },
 {
 "id": "ix-82221",
@@ -98250,7 +99905,8 @@
 "building",
 "animal",
 "gray stone"
-]
+],
+"r": 1.9324
 },
 {
 "id": "ix-82677",
@@ -98314,7 +99970,8 @@
 "chair",
 "basket",
 "figure"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-83624",
@@ -98378,7 +100035,8 @@
 "holding child",
 "figurine",
 "drapery"
-]
+],
+"r": 1.7021
 },
 {
 "id": "ix-84447",
@@ -98443,7 +100101,8 @@
 "circle",
 "gray background",
 "pendant"
-]
+],
+"r": 0.97
 },
 {
 "id": "ix-84448",
@@ -98510,7 +100169,8 @@
 "medallion",
 "standing figures",
 "religious"
-]
+],
+"r": 0.7725
 },
 {
 "id": "ix-84449",
@@ -98577,7 +100237,8 @@
 "metalwork",
 "gray background",
 "plaques"
-]
+],
+"r": 0.795
 },
 {
 "id": "ix-84724",
@@ -98638,7 +100299,8 @@
 "circle",
 "carved figure",
 "border"
-]
+],
+"r": 1.0178
 },
 {
 "id": "ix-84742",
@@ -98699,7 +100361,8 @@
 "ornate border",
 "foliage border",
 "figure"
-]
+],
+"r": 1.6194
 },
 {
 "id": "ix-84748",
@@ -98766,7 +100429,8 @@
 "ornament",
 "carved scene",
 "tomb"
-]
+],
+"r": 1.2739
 },
 {
 "id": "ix-84776",
@@ -98830,7 +100494,8 @@
 "carved border",
 "flowers",
 "rosette"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-88060",
@@ -98890,7 +100555,8 @@
 "panel",
 "religious painting",
 "cloak"
-]
+],
+"r": 1.7316
 },
 {
 "id": "ix-89256",
@@ -98953,7 +100619,8 @@
 "carved border",
 "pilasters",
 "rectangular stone"
-]
+],
+"r": 2.0202
 },
 {
 "id": "ix-89268",
@@ -99015,7 +100682,8 @@
 "rectangular panel",
 "stone tablet",
 "foliage"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-89270",
@@ -99076,7 +100744,8 @@
 "old photograph",
 "gray",
 "rough edges"
-]
+],
+"r": 0.41
 },
 {
 "id": "ix-89276",
@@ -99140,7 +100809,8 @@
 "rectangular",
 "gray",
 "ornament"
-]
+],
+"r": 1.444
 },
 {
 "id": "ix-89281",
@@ -99204,7 +100874,8 @@
 "rounded top",
 "slab",
 "ornament"
-]
+],
+"r": 1.3937
 },
 {
 "id": "ix-89290",
@@ -99266,7 +100937,8 @@
 "black and white",
 "symbol",
 "text"
-]
+],
+"r": 1.81
 },
 {
 "id": "ix-89293",
@@ -99327,7 +100999,8 @@
 "pillars",
 "slab",
 "ornament"
-]
+],
+"r": 1.5326
 },
 {
 "id": "ix-89296",
@@ -99385,7 +101058,8 @@
 "slab",
 "ornament",
 "stone slab"
-]
+],
+"r": 1.7167
 },
 {
 "id": "ix-89298",
@@ -99444,7 +101118,8 @@
 "pattern",
 "text",
 "sun"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-89299",
@@ -99502,7 +101177,8 @@
 "text",
 "rounded top",
 "worn"
-]
+],
+"r": 1.4652
 },
 {
 "id": "ix-89338",
@@ -99562,7 +101238,8 @@
 "black and white",
 "wings",
 "stone slab"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-89339",
@@ -99620,7 +101297,8 @@
 "rectangular",
 "frame",
 "text"
-]
+],
+"r": 1.476
 },
 {
 "id": "ix-89807",
@@ -99679,7 +101357,8 @@
 "medallion",
 "hole",
 "village"
-]
+],
+"r": 0.9075
 },
 {
 "id": "ix-90374",
@@ -99741,7 +101420,8 @@
 "religious",
 "carved",
 "gothic"
-]
+],
+"r": 1.6
 },
 {
 "id": "ix-90673",
@@ -99802,7 +101482,8 @@
 "cobalt",
 "decorative",
 "standing"
-]
+],
+"r": 0.8675
 },
 {
 "id": "ix-90675",
@@ -99860,7 +101541,8 @@
 "face",
 "shoulders",
 "black and gold"
-]
+],
+"r": 1.0127
 },
 {
 "id": "ix-90677",
@@ -99922,7 +101604,8 @@
 "round",
 "man",
 "lettering"
-]
+],
+"r": 1.1204
 },
 {
 "id": "ix-90678",
@@ -99981,7 +101664,8 @@
 "clear glass",
 "couple",
 "ornament"
-]
+],
+"r": 1.005
 },
 {
 "id": "ix-90798",
@@ -100042,7 +101726,8 @@
 "pale green glass",
 "saints",
 "gilded"
-]
+],
+"r": 0.9325
 },
 {
 "id": "ix-90801",
@@ -100107,7 +101792,8 @@
 "leaves",
 "pattern",
 "figures"
-]
+],
+"r": 1.1628
 },
 {
 "id": "ix-90805",
@@ -100169,7 +101855,8 @@
 "medallion",
 "pale glass",
 "round"
-]
+],
+"r": 1.1594
 },
 {
 "id": "ix-90809",
@@ -100229,7 +101916,8 @@
 "pale glass",
 "ornament",
 "vivat"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-90811",
@@ -100292,7 +101980,8 @@
 "ornament",
 "circle",
 "bowl"
-]
+],
+"r": 1.1236
 },
 {
 "id": "ix-90814",
@@ -100350,7 +102039,8 @@
 "shards",
 "round",
 "decorative"
-]
+],
+"r": 0.995
 },
 {
 "id": "ix-90816",
@@ -100408,7 +102098,8 @@
 "face",
 "shoulders",
 "medallion"
-]
+],
+"r": 0.995
 },
 {
 "id": "ix-90818",
@@ -100471,7 +102162,8 @@
 "ornament",
 "two people",
 "circle"
-]
+],
+"r": 0.965
 },
 {
 "id": "ix-91038",
@@ -100530,7 +102222,8 @@
 "stand",
 "gilded",
 "reliquary"
-]
+],
+"r": 0.8
 },
 {
 "id": "ix-91519",
@@ -100590,7 +102283,8 @@
 "vessel",
 "tail",
 "animal figure"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91522",
@@ -100652,7 +102346,8 @@
 "metal",
 "gold metal",
 "rider"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91527",
@@ -100712,7 +102407,8 @@
 "tail",
 "gold metal",
 "animal figure"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91531",
@@ -100772,7 +102468,8 @@
 "tail",
 "gold metal",
 "animal figure"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91537",
@@ -100833,7 +102530,8 @@
 "standing",
 "animal",
 "vessel"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91539",
@@ -100894,7 +102592,8 @@
 "tail",
 "gold metal",
 "animal figure"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91571",
@@ -100959,7 +102658,8 @@
 "plate",
 "decorative",
 "ancient"
-]
+],
+"r": 0.905
 },
 {
 "id": "ix-91733",
@@ -101022,7 +102722,8 @@
 "animal",
 "gold metal",
 "statue"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91838",
@@ -101083,7 +102784,8 @@
 "pitcher",
 "vessel",
 "statue"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91840",
@@ -101147,7 +102849,8 @@
 "saddle",
 "standing",
 "statue"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91841",
@@ -101207,7 +102910,8 @@
 "standing",
 "gold metal",
 "statue"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-91905",
@@ -101266,7 +102970,8 @@
 "statue",
 "bronze",
 "sleeve"
-]
+],
+"r": 1.6327
 },
 {
 "id": "ix-92070",
@@ -101327,7 +103032,8 @@
 "statue",
 "standing",
 "beard"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-92342",
@@ -101388,7 +103094,8 @@
 "gold metal",
 "statue",
 "mounted knight"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-92347",
@@ -101448,7 +103155,8 @@
 "tail",
 "legs",
 "spout"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-92351",
@@ -101508,7 +103216,8 @@
 "statue",
 "figures",
 "crawling"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-92697",
@@ -101573,7 +103282,8 @@
 "statue",
 "bronze",
 "sleeve"
-]
+],
+"r": 1.0
 },
 {
 "id": "ix-93251",
@@ -101637,7 +103347,8 @@
 "sculpture",
 "arch",
 "figure"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-94099",
@@ -101705,7 +103416,8 @@
 "museum object",
 "gray",
 "cross"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-94941",
@@ -101770,7 +103482,8 @@
 "red robe",
 "blue robe",
 "triptych"
-]
+],
+"r": 0.8375
 },
 {
 "id": "ix-95117",
@@ -101835,7 +103548,8 @@
 "altarpiece",
 "figures",
 "gold leaf"
-]
+],
+"r": 1.4235
 },
 {
 "id": "ix-97562",
@@ -101898,7 +103612,8 @@
 "fleur de lis",
 "stained glass window",
 "medieval"
-]
+],
+"r": 0.8825
 },
 {
 "id": "ix-hds20250311002",
@@ -101963,7 +103678,8 @@
 "niches",
 "frame",
 "religious carving"
-]
+],
+"r": 1.2232
 },
 {
 "id": "ix-hds20250411003",
@@ -102028,7 +103744,8 @@
 "people",
 "robes",
 "tall"
-]
+],
+"r": 2.963
 },
 {
 "id": "ix-jls20191024001",
@@ -102093,7 +103810,8 @@
 "carved",
 "medallion",
 "ornament"
-]
+],
+"r": 1.7094
 },
 {
 "id": "ix-jls20191024008",
@@ -102158,7 +103876,8 @@
 "carved",
 "interlace",
 "ornament"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20191025006",
@@ -102223,7 +103942,8 @@
 "arch",
 "stone",
 "figure"
-]
+],
+"r": 1.2698
 },
 {
 "id": "ix-jls20191025008",
@@ -102278,7 +103998,8 @@
 "wood",
 "staff",
 "curved"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-jls20191025009",
@@ -102343,7 +104064,8 @@
 "halo",
 "carved panel",
 "religious"
-]
+],
+"r": 0.925
 },
 {
 "id": "ix-jls20191025010",
@@ -102406,7 +104128,8 @@
 "object",
 "foliage",
 "close-up"
-]
+],
+"r": 0.8075
 },
 {
 "id": "ix-jls20191025011",
@@ -102472,7 +104195,8 @@
 "container",
 "medieval",
 "columns"
-]
+],
+"r": 0.8575
 },
 {
 "id": "ix-jls20191025012",
@@ -102540,7 +104264,8 @@
 "religious",
 "beige",
 "cover"
-]
+],
+"r": 2.0725
 },
 {
 "id": "ix-jls20191025013",
@@ -102601,7 +104326,8 @@
 "robes",
 "medieval",
 "panel"
-]
+],
+"r": 1.3423
 },
 {
 "id": "ix-jls20191025014",
@@ -102668,7 +104394,8 @@
 "religious",
 "animal",
 "beige"
-]
+],
+"r": 1.4706
 },
 {
 "id": "ix-jls20191025015",
@@ -102734,7 +104461,8 @@
 "medieval",
 "arch",
 "curled"
-]
+],
+"r": 1.5326
 },
 {
 "id": "ix-jls20191025016",
@@ -102800,7 +104528,8 @@
 "rectangular",
 "beige",
 "table"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-jls20191108001",
@@ -102869,7 +104598,8 @@
 "gold border",
 "vellum",
 "colorful"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-jls20191120007",
@@ -102937,7 +104667,8 @@
 "square",
 "beige",
 "hunting"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-jls20191121001",
@@ -103001,7 +104732,8 @@
 "beige",
 "border",
 "scene"
-]
+],
+"r": 1.0363
 },
 {
 "id": "ix-jls20191121002",
@@ -103068,7 +104800,8 @@
 "beige",
 "figures",
 "men"
-]
+],
+"r": 1.0204
 },
 {
 "id": "ix-jls20191121003",
@@ -103134,7 +104867,8 @@
 "round",
 "lobed",
 "wall"
-]
+],
+"r": 0.985
 },
 {
 "id": "ix-jls20191219001",
@@ -103201,7 +104935,8 @@
 "beige",
 "hunting",
 "leaves"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-jls20191219002",
@@ -103264,7 +104999,8 @@
 "cloak",
 "figure",
 "small"
-]
+],
+"r": 1.7937
 },
 {
 "id": "ix-jls20191219003",
@@ -103330,7 +105066,8 @@
 "beige",
 "people",
 "halo"
-]
+],
+"r": 0.7825
 },
 {
 "id": "ix-jls20200113001",
@@ -103397,7 +105134,8 @@
 "medallion",
 "beige",
 "table"
-]
+],
+"r": 0.9975
 },
 {
 "id": "ix-jls20200113004",
@@ -103461,7 +105199,8 @@
 "renaissance",
 "woman",
 "baby"
-]
+],
+"r": 1.2945
 },
 {
 "id": "ix-jls20200114001",
@@ -103526,7 +105265,8 @@
 "paper",
 "open book",
 "perspective"
-]
+],
+"r": 0.76
 },
 {
 "id": "ix-jls20200114002",
@@ -103589,7 +105329,8 @@
 "plan",
 "architect",
 "sketch"
-]
+],
+"r": 1.487
 },
 {
 "id": "ix-jls20200114004",
@@ -103650,7 +105391,8 @@
 "medieval",
 "tall",
 "figure"
-]
+],
+"r": 1.8265
 },
 {
 "id": "ix-jls20200117001",
@@ -103716,7 +105458,8 @@
 "painted",
 "sculpture",
 "figure"
-]
+],
+"r": 1.3245
 },
 {
 "id": "ix-jls20200117003",
@@ -103779,7 +105522,8 @@
 "carved",
 "gilded",
 "blue"
-]
+],
+"r": 1.4085
 },
 {
 "id": "ix-jls20200318001",
@@ -103835,7 +105579,8 @@
 "folio",
 "pages",
 "gray background"
-]
+],
+"r": 0.6975
 },
 {
 "id": "ix-jls20200514004",
@@ -103900,7 +105645,8 @@
 "table",
 "arcade",
 "decorative"
-]
+],
+"r": 0.75
 },
 {
 "id": "ix-jls20200921009",
@@ -103960,7 +105706,8 @@
 "beige",
 "royal",
 "robes"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20201104006",
@@ -104024,7 +105771,8 @@
 "beige",
 "love",
 "wall"
-]
+],
+"r": 1.0444
 },
 {
 "id": "ix-jls20210127001",
@@ -104091,7 +105839,8 @@
 "beige",
 "niches",
 "pinnacles"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20210127002",
@@ -104158,7 +105907,8 @@
 "saints",
 "beige",
 "niches"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20210127003",
@@ -104225,7 +105975,8 @@
 "beige",
 "panel",
 "group"
-]
+],
+"r": 1.0724
 },
 {
 "id": "ix-jls20210715001",
@@ -104290,7 +106041,8 @@
 "beige",
 "rosettes",
 "decorative"
-]
+],
+"r": 1.3333
 },
 {
 "id": "ix-jls20210720001",
@@ -104356,7 +106108,8 @@
 "beige",
 "gothic arches",
 "sorrow"
-]
+],
+"r": 1.1299
 },
 {
 "id": "ix-jls20210720003",
@@ -104422,7 +106175,8 @@
 "silver frame",
 "robes",
 "rectangular"
-]
+],
+"r": 1.1869
 },
 {
 "id": "ix-jls20210729001",
@@ -104488,7 +106242,8 @@
 "halo",
 "beige",
 "flag"
-]
+],
+"r": 1.3793
 },
 {
 "id": "ix-jls20210729002",
@@ -104553,7 +106308,8 @@
 "beige",
 "crowd",
 "sculpture"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20210803001",
@@ -104620,7 +106376,8 @@
 "robes",
 "beige",
 "crowd"
-]
+],
+"r": 1.3514
 },
 {
 "id": "ix-jls20210803002",
@@ -104686,7 +106443,8 @@
 "gothic",
 "rectangular",
 "beige"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ix-jls20210803003",
@@ -104753,7 +106511,8 @@
 "women",
 "halo",
 "beige"
-]
+],
+"r": 1.4134
 },
 {
 "id": "ix-jls20210803004",
@@ -104817,7 +106576,8 @@
 "judas",
 "crowd",
 "beige"
-]
+],
+"r": 1.3559
 },
 {
 "id": "ix-jls20210803005",
@@ -104883,7 +106643,8 @@
 "gifts",
 "stable",
 "beige"
-]
+],
+"r": 1.4493
 },
 {
 "id": "ix-jls20231101001",
@@ -104949,7 +106710,8 @@
 "fragment",
 "rectangular",
 "arches"
-]
+],
+"r": 0.8725
 },
 {
 "id": "ix-jls20231212001",
@@ -105006,7 +106768,8 @@
 "standing",
 "inscription",
 "beige"
-]
+],
+"r": 1.25
 },
 {
 "id": "ix-jls20231212002",
@@ -105071,7 +106834,8 @@
 "scenes",
 "beige",
 "panels"
-]
+],
+"r": 1.1834
 },
 {
 "id": "ix-jls20231222002",
@@ -105137,7 +106901,8 @@
 "niches",
 "tall",
 "white"
-]
+],
+"r": 0.725
 },
 {
 "id": "ix-jls20231229002",
@@ -105202,7 +106967,8 @@
 "beige",
 "bishop",
 "soldier"
-]
+],
+"r": 2.2472
 },
 {
 "id": "ix-jls20231229003",
@@ -105270,7 +107036,8 @@
 "container",
 "beige",
 "brass"
-]
+],
+"r": 0.8625
 },
 {
 "id": "ix-jls20240110001",
@@ -105332,7 +107099,8 @@
 "beige",
 "pattern",
 "rows"
-]
+],
+"r": 0.4125
 },
 {
 "id": "ix-jls20240116002",
@@ -105398,7 +107166,8 @@
 "robes",
 "symbols",
 "beige"
-]
+],
+"r": 1.626
 },
 {
 "id": "ix-jls20250721001",
@@ -105464,7 +107233,8 @@
 "beige",
 "trees",
 "arches"
-]
+],
+"r": 1.4388
 },
 {
 "id": "ix-jls20250808001",
@@ -105527,7 +107297,8 @@
 "decorative",
 "board game",
 "animal"
-]
+],
+"r": 1.1429
 },
 {
 "id": "ix-jls20260122001",
@@ -105591,7 +107362,8 @@
 "pendant",
 "byzantine",
 "medieval"
-]
+],
+"r": 1.1765
 },
 {
 "id": "ix-mar20191225001",
@@ -105661,7 +107433,8 @@
 "symmetrical",
 "small scenes",
 "close-up"
-]
+],
+"r": 1.5267
 },
 {
 "id": "ix-pap20220421001",
@@ -105727,7 +107500,8 @@
 "medieval",
 "cream color",
 "close-up"
-]
+],
+"r": 0.71
 },
 {
 "id": "ix-pap20240502001",
@@ -105795,7 +107569,8 @@
 "background figures",
 "cream color",
 "plaque"
-]
+],
+"r": 1.0782
 },
 {
 "id": "ix-pap20250703001",
@@ -105857,7 +107632,8 @@
 "medieval",
 "frontal",
 "raised arms"
-]
+],
+"r": 0.4475
 },
 {
 "id": "ix-pap20250723001",
@@ -105918,6 +107694,7 @@
 "rays",
 "bearded man",
 "blue"
-]
+],
+"r": 1.5267
 }
 ]

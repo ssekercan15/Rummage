@@ -125,12 +125,15 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
   const setCount = (change) => setShownCount((c) => ({ id: photo.id, n: typeof change === 'function' ? change(c.id === photo.id ? c.n : BATCH) : change }));
   useEffect(() => { scroll.current?.scrollTo({ y: 0, animated: false }); }, [photo.id]);
 
-  // The image shows whole: once it loads, its box takes the image's own shape (within limits).
-  const [shapes, setShapes] = useState({}); // photo id -> height / width
-  const heroH = shapes[photo.id] ? Math.min(Math.max(s(HERO_W) * shapes[photo.id], s(HERO_MIN_H)), s(HERO_MAX_H)) : s(HERO_H);
+  // The image shows whole, in a box of its own shape (within limits). Shapes are stored in the
+  // library (photo.r, height / width), so the box is right before the image arrives; a photo
+  // without one learns its shape when the image loads.
+  const [shapes, setShapes] = useState({}); // photo id -> height / width, learned on load
+  const shapeOf = (p) => p.r || shapes[p.id];
+  const heroH = shapeOf(photo) ? Math.min(Math.max(s(HERO_W) * shapeOf(photo), s(HERO_MIN_H)), s(HERO_MAX_H)) : s(HERO_H);
   const learnShape = (id) => (e) => {
     const { width, height } = e?.source || {};
-    if (width && height) setShapes((m) => (m[id] ? m : { ...m, [id]: height / width }));
+    if (width && height && !byId.get(id)?.r) setShapes((m) => (m[id] ? m : { ...m, [id]: height / width }));
   };
 
   const set = useMemo(() => setFor(photo), [photo]);
@@ -280,7 +283,7 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
         <View style={[styles.heroBox, { height: heroH }]}>
           <Animated.View style={[styles.track, { transform: [{ translateX: trackX }] }]}>
             {(set || [photo]).map((p, i) => (
-              <View key={p.id} style={[styles.heroSlot, { height: heroH }, !shapes[p.id] && styles.heroWaiting]}>
+              <View key={p.id} style={[styles.heroSlot, { height: heroH }, !shapeOf(p) && styles.heroWaiting]}>
                 {/* Only this image and its neighbours load; the rest of a long set waits. */}
                 {Math.abs(i - setIndex) <= 1 && (
                   <ArchiveImage photo={p} prefer="large" placeholder={imageFor(p)} placeholderContentFit="contain" contentFit="contain" onLoad={learnShape(p.id)} style={[styles.hero, { height: heroH }]} transition={200} accessibilityLabel={p.title} />
