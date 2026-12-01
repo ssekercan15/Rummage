@@ -52,6 +52,40 @@
         document.documentElement.classList.add('standalone');
       }
     </script>
+    <script>
+      // Stay up to date: a home-screen app on iPhone keeps running the version it opened with.
+      // So whenever the app comes back into view, see whether the site now serves a newer
+      // build (its script has a new name), and if so reload. Folders and topics are kept on
+      // the device, so nothing saved is lost. Checks at most once a minute.
+      (function () {
+        var BUILD = /\/_expo\/static\/js\/web\/[^"']+\.js/;
+        var mine = null;
+        var lastCheck = 0;
+        function current() {
+          if (mine) return mine;
+          for (var i = 0; i < document.scripts.length; i++) {
+            var m = (document.scripts[i].src || '').match(BUILD);
+            if (m) return (mine = m[0]);
+          }
+          return null;
+        }
+        function check() {
+          var now = Date.now();
+          if (document.visibilityState !== 'visible' || now - lastCheck < 60000 || !current()) return;
+          lastCheck = now;
+          fetch('/?v=' + now, { cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.text() : ''; })
+            .then(function (html) {
+              var m = html.match(BUILD);
+              if (m && m[0] !== current()) location.reload();
+            })
+            .catch(function () {});
+        }
+        document.addEventListener('visibilitychange', check);
+        window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
+        window.addEventListener('focus', check);
+      })();
+    </script>
   </head>
 
   <body>
