@@ -107,8 +107,10 @@ function Rummage({ savedProfile, savedFolders }) {
   };
   // The Explore tab refreshes home: no search or filters, back at the top, and a new mix
   // dealt with the same spinning logo as pulling down (Explore runs it when the count changes).
+  // Coming back from My Archive is the exception: home is just as it was left.
   const [refreshSignal, setRefreshSignal] = useState(0);
   const goExplore = () => {
+    if (stack[0].name === 'archive') { setStack([{ name: 'explore' }]); return; }
     goHome();
     setRefreshSignal((n) => n + 1);
   };
