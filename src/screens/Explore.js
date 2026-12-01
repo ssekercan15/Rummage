@@ -365,7 +365,7 @@ export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, 
 
   // Applied filters move to the front of the row so they're always in view.
   const chips = [
-    { key: 'color', on: filters.mode !== null, width: 92, selected: colorState.mode !== null, onPress: () => togglePanel('color'), onClear: colorState.mode !== null ? clearColor : null, ...colorChip },
+    { key: 'color', on: filters.mode !== null, width: 74, selected: colorState.mode !== null, onPress: () => togglePanel('color'), onClear: colorState.mode !== null ? clearColor : null, ...colorChip },
     { key: 'time', on: isNarrowed(filters.range), label: 'Time Period', width: 134, selected: timeOn, fill: timeOn ? COLORS.blue : null, textColor: timeOn ? COLORS.paper : null, onPress: () => togglePanel('time'), onClear: rangeSet ? clearRange : null },
     ...CATEGORIES.map((c) => {
       const on = filters.cats.includes(c.label);
@@ -496,7 +496,7 @@ const styles = StyleSheet.create({
   brandText: { fontSize: s(32), lineHeight: s(36), fontFamily: FONTS.serifBold },
   profile: { position: 'absolute', left: s(337), top: s(71) },
   scrim: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 },
-  searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(22), paddingRight: s(4), justifyContent: 'center', backgroundColor: COLORS.ink },
+  searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(15), paddingRight: s(4), justifyContent: 'center', backgroundColor: COLORS.ink },
   // Web only: drop the browser's blue focus ring; the pill border already frames the field.
   input: { fontFamily: FONTS.serif, fontSize: s(17), color: COLORS.soft, padding: 0, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
   chips: { position: 'absolute', left: 0, right: 0, top: s(168), height: s(39) },
