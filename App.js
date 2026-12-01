@@ -101,8 +101,13 @@ function Rummage({ savedProfile, savedFolders }) {
     setPromptsOn(true);
     setStack([{ name: 'explore' }]);
   };
+  // The Explore tab refreshes home: a new mix (as pull to refresh deals), no search or
+  // filters, back at the top.
   const goExplore = () => {
-    if (screen.name === 'explore') { goHome(); return; } // tapping Explore again returns to the home mix
+    const next = buildForYou(profile) ?? shuffledMix(filters.reason);
+    setFeed(next);
+    setFilters(newFilters(filters.reason, next));
+    setPromptsOn(true);
     setStack([{ name: 'explore' }]);
   };
 

@@ -1,8 +1,10 @@
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { Animated, Dimensions, Linking, PanResponder, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Animated, Dimensions, Linking, PanResponder, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import * as Clipboard from 'expo-clipboard';
 import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
 import { glide, SWEEP_IN, SWEEP_OUT } from '../motion';
 import { byId, imageFor, sameTimePeriod, setFor, similarSubject } from '../library';
+import { citationHtml, citationParts, citationText, rememberedStyle, rememberStyle, STYLES } from '../cite';
 import { EDGE, swipeOf, SwipeClaim, trackStart } from '../swipeBack';
 import { COLORS, FONTS, s, T, useFit } from '../theme';
 
@@ -107,6 +109,62 @@ function Context({ photo, onSearch }) {
         </View>
       )}
       <View style={styles.rule} />
+    </View>
+  );
+}
+
+// Copy a citation: in a browser as rich text too, so the title stays italic when pasted
+// into a document; on phones as plain text.
+async function copyCitation(parts) {
+  const text = citationText(parts);
+  if (Platform.OS === 'web' && typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/plain': new Blob([text], { type: 'text/plain' }),
+        'text/html': new Blob([citationHtml(parts)], { type: 'text/html' }),
+      })]);
+      return;
+    } catch { /* fall back to plain text */ }
+  }
+  await Clipboard.setStringAsync(text);
+}
+
+// "Cite this image": the citation in Chicago, MLA or APA, with a copy button.
+function Cite({ photo }) {
+  const [open, setOpen] = useState(false);
+  const [style, setStyle] = useState(rememberedStyle);
+  const [copied, setCopied] = useState(null); // the citation text last copied
+  const parts = citationParts(photo, style);
+  const text = citationText(parts);
+  const pick = (st) => { rememberStyle(st); setStyle(st); };
+  const copy = () => copyCitation(parts).then(() => setCopied(text)).catch(() => {});
+  useEffect(() => {
+    if (!copied) return undefined;
+    const timer = setTimeout(() => setCopied(null), 1800);
+    return () => clearTimeout(timer);
+  }, [copied]);
+  return (
+    <View style={styles.cite}>
+      <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" accessibilityState={{ expanded: open }} hitSlop={s(8)} style={styles.citeToggle}>
+        <T style={styles.citeToggleText}>{open ? 'Hide citation' : 'Cite this image'}</T>
+      </Pressable>
+      {open && (
+        <View style={styles.citeBox}>
+          <View style={styles.citeStyles}>
+            {STYLES.map((st) => (
+              <Pressable key={st} onPress={() => pick(st)} accessibilityRole="button" accessibilityState={{ selected: st === style }} style={[styles.citeStyle, st === style && styles.citeStyleOn]}>
+                <T style={[styles.citeStyleText, st === style && styles.citeStyleTextOn]}>{st}</T>
+              </Pressable>
+            ))}
+          </View>
+          <T selectable style={styles.citeText}>
+            {parts.map((p, i) => <T key={i} style={p.i && styles.citeTitle}>{p.t}</T>)}
+          </T>
+          <Pressable onPress={copy} accessibilityRole="button" accessibilityLabel={`Copy ${style} citation`} style={[styles.copy, copied === text && styles.copyDone]}>
+            <T style={styles.copyText}>{copied === text ? 'Copied' : 'Copy'}</T>
+          </Pressable>
+        </View>
+      )}
     </View>
   );
 }
@@ -301,6 +359,7 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
               <T style={styles.link}>{photo.source} ↗</T>
             </Pressable>
           )}
+          <Cite key={photo.id} photo={photo} />
         </View>
         <Context photo={photo} onSearch={onSearch} />
         <View style={styles.tabs}>
@@ -343,6 +402,20 @@ const styles = StyleSheet.create({
   title: { fontFamily: FONTS.serifBold, fontSize: s(23), lineHeight: s(28) },
   meta: { marginTop: s(4), marginBottom: s(4), fontSize: s(14), color: COLORS.muted },
   link: { fontSize: s(14), textDecorationLine: 'underline' },
+  cite: { marginTop: s(12) },
+  citeToggle: { alignSelf: 'flex-start', height: s(32), paddingHorizontal: s(13), borderWidth: 1, borderColor: '#4a4a4a', borderRadius: s(16), justifyContent: 'center' },
+  citeToggleText: { fontFamily: FONTS.sans, fontSize: s(14), color: COLORS.soft },
+  citeBox: { marginTop: s(10), padding: s(14), gap: s(12), borderWidth: 1, borderColor: '#262626', borderRadius: s(10), backgroundColor: '#0d0d0d' },
+  citeStyles: { flexDirection: 'row', gap: s(6) },
+  citeStyle: { height: s(28), paddingHorizontal: s(12), borderRadius: s(14), borderWidth: 0.5, borderColor: '#4a4a4a', justifyContent: 'center' },
+  citeStyleOn: { backgroundColor: COLORS.blue, borderColor: COLORS.paper },
+  citeStyleText: { fontFamily: FONTS.sans, fontSize: s(13), color: COLORS.soft },
+  citeStyleTextOn: { color: COLORS.paper },
+  citeText: { fontSize: s(15), lineHeight: s(22), color: COLORS.soft },
+  citeTitle: { fontFamily: FONTS.serifItalic },
+  copy: { alignSelf: 'flex-start', height: s(32), minWidth: s(80), paddingHorizontal: s(16), borderWidth: 1, borderColor: COLORS.paper, borderRadius: s(16), alignItems: 'center', justifyContent: 'center' },
+  copyDone: { backgroundColor: COLORS.blue },
+  copyText: { fontFamily: FONTS.sans, fontSize: s(14) },
   ctx: { paddingTop: s(16), paddingHorizontal: s(21), gap: s(18) },
   block: {},
   label: { marginBottom: s(6), fontFamily: FONTS.sans, fontSize: s(12), lineHeight: s(16), letterSpacing: s(0.8), textTransform: 'uppercase', color: COLORS.muted },
