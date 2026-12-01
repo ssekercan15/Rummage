@@ -1,5 +1,5 @@
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { Animated, Dimensions, Linking, PanResponder, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Animated, Dimensions, Linking, PanResponder, Platform, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
 import * as Clipboard from 'expo-clipboard';
 import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
 import { glide, SWEEP_IN, SWEEP_OUT } from '../motion';
@@ -129,6 +129,19 @@ async function copyCitation(parts) {
   await Clipboard.setStringAsync(text);
 }
 
+// Share a photo: the phone's share sheet (or the browser's, where it has one) with the title
+// and the archive's page for it. Browsers without one get the link copied instead.
+// Resolves true when the link was copied, so the button can say so.
+async function sharePhoto(photo) {
+  const text = [photo.title, photo.link].filter(Boolean).join('\n');
+  if (Platform.OS === 'web' && !navigator.share) {
+    await Clipboard.setStringAsync(text);
+    return true;
+  }
+  await Share.share(Platform.OS === 'ios' && photo.link ? { message: photo.title, url: photo.link } : { message: text });
+  return false;
+}
+
 // "Cite this image": the citation in Chicago, MLA or APA, with a copy button.
 function Cite({ photo }) {
   const [open, setOpen] = useState(false);
@@ -172,8 +185,15 @@ function Cite({ photo }) {
 // sequence: ids of the grid this photo was opened from, and at: its place there. Swiping
 // left or right moves along that grid (onMove(id, at)). When the photo is part of a set,
 // swiping on the image moves through the set first (onMove(id)), with dots underneath.
-export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOpenPhoto, onSearch, onMove }) {
+// setStart: the photo tapped to get here, where its set begins.
+export default function Photo({ photo, setStart, sequence, at, saved, onBack, onSave, onOpenPhoto, onSearch, onMove }) {
   const { barShift } = useFit();
+  const [linkCopied, setLinkCopied] = useState(null); // photo id whose link was just copied
+  useEffect(() => {
+    if (!linkCopied) return undefined;
+    const timer = setTimeout(() => setLinkCopied(null), 1800);
+    return () => clearTimeout(timer);
+  }, [linkCopied]);
   const scroll = useRef(null);
   const [chosenTab, setTab] = useState(photo.year ? 'time' : 'subject');
   const tab = photo.year ? chosenTab : 'subject';
@@ -194,7 +214,14 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
     if (width && height && !byId.get(id)?.r) setShapes((m) => (m[id] ? m : { ...m, [id]: height / width }));
   };
 
-  const set = useMemo(() => setFor(photo), [photo]);
+  // A set begins at the photo that was tapped, then runs on in order and wraps round to the
+  // ones before it, so the first dot is always the photo chosen.
+  const set = useMemo(() => {
+    const all = setFor(photo);
+    if (!all) return null;
+    const from = Math.max(0, all.findIndex((p) => p.id === setStart));
+    return [...all.slice(from), ...all.slice(0, from)];
+  }, [photo, setStart]);
   const setIndex = set ? set.indexOf(photo) : 0;
   const step = s(HERO_W + HERO_GAP);
   const [pageX] = useState(() => new Animated.Value(0)); // the whole page, between photos
@@ -377,8 +404,11 @@ export default function Photo({ photo, sequence, at, saved, onBack, onSave, onOp
       </Animated.View>
       <View style={styles.bar}>
         <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}><BackIcon /></Pressable>
-        {/* Outline until the photo is in a folder, then blue */}
-        <PillButton label="Save" on={saved} onPress={onSave} accessibilityLabel={saved ? 'Saved. Change folders' : 'Save to a folder'} />
+        <View style={styles.barRight}>
+          <PillButton label={linkCopied === photo.id ? 'Link copied' : 'Share'} onPress={() => sharePhoto(photo).then((copied) => copied && setLinkCopied(photo.id)).catch(() => {})} accessibilityLabel={`Share ${photo.title}`} />
+          {/* Outline until the photo is in a folder, then blue */}
+          <PillButton label="Save" on={saved} onPress={onSave} accessibilityLabel={saved ? 'Saved. Change folders' : 'Save to a folder'} />
+        </View>
       </View>
     </View>
   );
@@ -388,6 +418,7 @@ const styles = StyleSheet.create({
   root: { position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: COLORS.ink },
   scroll: { position: 'absolute', left: 0, right: 0, top: s(113), bottom: 0 },
   bar: { position: 'absolute', left: s(21), right: s(21), top: s(59), height: s(38), flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  barRight: { flexDirection: 'row', gap: s(8) },
   back: { width: s(38), height: s(38), marginLeft: -s(7), alignItems: 'center', justifyContent: 'center' },
   heroBox: { width: s(HERO_W), marginHorizontal: s(21), overflow: 'hidden', borderRadius: s(1) },
   track: { flexDirection: 'row', gap: s(HERO_GAP) },

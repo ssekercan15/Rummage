@@ -66,8 +66,9 @@ function Fade({ height, toBottom, opacity = 1 }) {
 
 const SCREEN_H = Dimensions.get('window').height;
 
-export function Collection({ collection, onBack, onOpenPhoto, onAdd }) {
+export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete }) {
   const { barShift } = useFit();
+  const [confirming, setConfirming] = useState(false);
   const photos = photosOf(collection);
 
   // Keep Rummaging: worked out once the page has swept in, from the folder as it was opened;
@@ -128,8 +129,24 @@ export function Collection({ collection, onBack, onOpenPhoto, onAdd }) {
       <Fade height={159} toBottom />
       <View style={styles.bar}>
         <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}><BackIcon /></Pressable>
-        <PillButton label="Share" onPress={share} />
+        <View style={styles.barRight}>
+          <PillButton label="Delete" onPress={() => setConfirming(true)} accessibilityLabel={`Delete the folder ${collection.name}`} />
+          <PillButton label="Share" onPress={share} />
+        </View>
       </View>
+      {/* Deleting asks first; the photos themselves stay in Rummage. */}
+      {confirming && (
+        <Pressable style={styles.scrim} onPress={() => setConfirming(false)} accessibilityLabel="Cancel">
+          <Pressable style={styles.confirm} onPress={() => {}} accessibilityRole="alert">
+            <T style={styles.confirmTitle}>Delete “{collection.name}”?</T>
+            <T style={styles.confirmText}>The folder goes away for good. Its {plural(collection.photos.length)} stay in Rummage.</T>
+            <View style={styles.confirmRow}>
+              <PillButton label="Cancel" onPress={() => setConfirming(false)} />
+              <PillButton label="Delete" onPress={onDelete} style={styles.danger} accessibilityLabel={`Yes, delete ${collection.name}`} />
+            </View>
+          </Pressable>
+        </Pressable>
+      )}
     </View>
   );
 }
@@ -150,6 +167,13 @@ const styles = StyleSheet.create({
   count: { fontSize: s(13), color: COLORS.muted },
   empty: { width: s(351), paddingTop: s(24), fontSize: s(17), lineHeight: s(23), color: COLORS.muted },
   bar: { position: 'absolute', left: s(21), right: s(21), top: s(59), height: s(38), flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  barRight: { flexDirection: 'row', gap: s(8) },
+  scrim: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.6)', justifyContent: 'center', paddingHorizontal: s(28) },
+  confirm: { padding: s(20), gap: s(10), borderRadius: s(14), borderWidth: 1, borderColor: '#333', backgroundColor: '#111' },
+  confirmTitle: { fontFamily: FONTS.serifBold, fontSize: s(21), lineHeight: s(26) },
+  confirmText: { fontSize: s(15), lineHeight: s(21), color: COLORS.soft },
+  confirmRow: { flexDirection: 'row', justifyContent: 'flex-end', gap: s(8), marginTop: s(6) },
+  danger: { backgroundColor: COLORS.oxblood },
   back: { width: s(38), height: s(38), marginLeft: -s(7), alignItems: 'center', justifyContent: 'center' },
   // Scrolls under the top bar (behind a fade) rather than stopping below it
   detailScroll: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 },

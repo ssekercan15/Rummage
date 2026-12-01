@@ -475,6 +475,14 @@ export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, 
           allowFontScaling={false}
           accessibilityLabel="Search the archives"
         />
+        {/* Clears the search in one tap; only there while something is typed */}
+        {!!filters.q && (
+          <Pressable onPress={() => setFilters((f) => ({ ...f, q: '' }))} accessibilityRole="button" accessibilityLabel="Clear search" hitSlop={s(10)} style={styles.searchClear}>
+            <Svg width={s(12)} height={s(12)} viewBox="0 0 12 12" fill="none">
+              <Path d="M2 2L10 10M10 2L2 10" stroke={COLORS.soft} strokeWidth={1.5} strokeLinecap="round" />
+            </Svg>
+          </Pressable>
+        )}
       </Animated.View>
 
       <Animated.ScrollView
@@ -506,9 +514,10 @@ const styles = StyleSheet.create({
   brandText: { fontSize: s(32), lineHeight: s(36), fontFamily: FONTS.serifBold },
   profile: { position: 'absolute', left: s(337), top: s(PROFILE_TOP) },
   scrim: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 },
-  searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(15), paddingRight: s(4), justifyContent: 'center', backgroundColor: COLORS.ink },
+  searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(15), paddingRight: s(4), flexDirection: 'row', alignItems: 'center', backgroundColor: COLORS.ink },
+  searchClear: { width: s(30), height: s(30), alignItems: 'center', justifyContent: 'center' },
   // Web only: drop the browser's blue focus ring; the pill border already frames the field.
-  input: { fontFamily: FONTS.serif, fontSize: s(17), color: COLORS.soft, padding: 0, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
+  input: { flex: 1, alignSelf: 'stretch', fontFamily: FONTS.serif, fontSize: s(17), color: COLORS.soft, padding: 0, ...(Platform.OS === 'web' && { outlineStyle: 'none' }) },
   chips: { position: 'absolute', left: 0, right: 0, top: s(168), height: s(39) },
   chipsContent: { paddingHorizontal: s(30), gap: s(7) },
   chip: { height: s(39), borderWidth: 0.5, borderColor: COLORS.blue, borderRadius: s(31), flexDirection: 'row', gap: s(6), alignItems: 'center', justifyContent: 'center' },

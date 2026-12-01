@@ -71,12 +71,16 @@ function Rummage({ savedProfile, savedFolders }) {
   const openPhoto = (id, list) => {
     updateProfile((p) => recordOpen(p, byId.get(id)));
     const at = list ? list.indexOf(id) : -1;
-    push({ name: 'photo', id, list: at >= 0 ? list : null, at: at >= 0 ? at : null });
+    push({ name: 'photo', id, start: id, list: at >= 0 ? list : null, at: at >= 0 ? at : null });
   };
   // Swiping on the photo screen swaps the photo in place; at changes only when moving along the grid.
+  // start is the photo the person arrived at, so a set begins from it; moving within the set keeps it.
   const movePhoto = (id, at) => {
     updateProfile((p) => recordOpen(p, byId.get(id)));
-    setStack((st) => [...st.slice(0, -1), { ...st[st.length - 1], id, at: at ?? st[st.length - 1].at }]);
+    setStack((st) => {
+      const top = st[st.length - 1];
+      return [...st.slice(0, -1), { ...top, id, at: at ?? top.at, start: at != null ? id : top.start }];
+    });
   };
   const startOver = () => {
     clearProfile();
@@ -125,6 +129,13 @@ function Rummage({ savedProfile, savedFolders }) {
     }));
   };
 
+  // Deleting a folder closes it and returns to My Archive in one step, so the folder's
+  // screen never shows without its folder. The photos stay in Rummage.
+  const deleteCollection = (index) => {
+    setStack((st) => st.filter((e) => e.name !== 'collection' || e.index !== index)
+      .map((e) => (e.name === 'collection' && e.index > index ? { ...e, index: e.index - 1 } : e)));
+    setCollections((all) => all.filter((_, i) => i !== index));
+  };
   const createCollection = (name, photoId) => {
     setCollections((all) => (all.some((c) => c.name === name) ? all : [{ name, photos: photoId ? [photoId] : [] }, ...all]));
     if (!photoId) setSheet(null);
@@ -172,10 +183,10 @@ function Rummage({ savedProfile, savedFolders }) {
             <Collections collections={collections} onOpen={(index) => push({ name: 'collection', index })} onNew={() => setSheet({ photoId: null })} />
           )}
           {entry.name === 'collection' && (
-            <Collection collection={collections[entry.index]} onBack={goBack} onOpenPhoto={openPhoto} onAdd={(id) => toggleSaved(entry.index, id)} />
+            <Collection collection={collections[entry.index]} onBack={goBack} onOpenPhoto={openPhoto} onAdd={(id) => toggleSaved(entry.index, id)} onDelete={() => deleteCollection(entry.index)} />
           )}
           {entry.name === 'photo' && (
-            <Photo photo={byId.get(entry.id)} sequence={entry.list} at={entry.at} onMove={movePhoto} saved={collections.some((c) => c.photos.includes(entry.id))} onBack={goBack} onSave={() => setSheet({ photoId: entry.id })} onOpenPhoto={openPhoto} onSearch={searchFor} />
+            <Photo photo={byId.get(entry.id)} setStart={entry.start} sequence={entry.list} at={entry.at} onMove={movePhoto} saved={collections.some((c) => c.photos.includes(entry.id))} onBack={goBack} onSave={() => setSheet({ photoId: entry.id })} onOpenPhoto={openPhoto} onSearch={searchFor} />
           )}
         </SwipeBack>
       ))}
