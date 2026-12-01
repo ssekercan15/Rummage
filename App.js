@@ -22,14 +22,19 @@ import ProfileSheet from './src/screens/ProfileSheet';
 import SaveSheet from './src/screens/SaveSheet';
 import SwipeBack from './src/swipeBack';
 import { loadFolders, saveFolders } from './src/folders';
+import { folderFromAddress } from './src/folderLink';
 import { WEB_MAX_WIDTH } from './src/theme';
 
 // Keep at most ~200 MB of viewed photos on the phone; the least recently seen go first.
 if (Platform.OS === 'ios') Image.configureCache({ maxDiskSize: 200 * 1024 * 1024 });
 
 function Rummage({ savedProfile, savedFolders }) {
-  // Each entry is a screen: { name: 'explore' | 'archive' | 'photo' | 'collection', id?, index? }.
-  const [stack, setStack] = useState([{ name: 'onboarding' }]);
+  // Each entry is a screen: { name: 'explore' | 'archive' | 'photo' | 'collection' | 'shared', id?, index?, folder? }.
+  // Opened from a shared folder's link: that folder straight away, over the home page.
+  const [stack, setStack] = useState(() => {
+    const folder = folderFromAddress();
+    return folder ? [{ name: 'explore' }, { name: 'shared', folder }] : [{ name: 'onboarding' }];
+  });
   // Folders come back from the device; a new user starts with an empty Archive.
   const [collections, setCollections] = useState(() => savedFolders ?? []);
   useEffect(() => { saveFolders(collections); }, [collections]);
@@ -138,6 +143,15 @@ function Rummage({ savedProfile, savedFolders }) {
       .map((e) => (e.name === 'collection' && e.index > index ? { ...e, index: e.index - 1 } : e)));
     setCollections((all) => all.filter((_, i) => i !== index));
   };
+  // Saving a shared folder: a copy in My Archive, under a new name if that one is taken.
+  const saveSharedFolder = (folder) => {
+    setCollections((all) => {
+      const taken = new Set(all.map((c) => c.name));
+      let name = folder.name;
+      for (let n = 2; taken.has(name); n += 1) name = `${folder.name} (${n})`;
+      return [{ name, photos: folder.photos.slice() }, ...all];
+    });
+  };
   const createCollection = (name, photoId) => {
     setCollections((all) => (all.some((c) => c.name === name) ? all : [{ name, photos: photoId ? [photoId] : [] }, ...all]));
     if (!photoId) setSheet(null);
@@ -186,6 +200,9 @@ function Rummage({ savedProfile, savedFolders }) {
           )}
           {entry.name === 'collection' && (
             <Collection collection={collections[entry.index]} onBack={goBack} onOpenPhoto={openPhoto} onAdd={(id) => toggleSaved(entry.index, id)} onDelete={() => deleteCollection(entry.index)} />
+          )}
+          {entry.name === 'shared' && (
+            <Collection collection={entry.folder} shared onSaveCopy={() => saveSharedFolder(entry.folder)} onBack={goBack} onOpenPhoto={openPhoto} />
           )}
           {entry.name === 'photo' && (
             <Photo photo={byId.get(entry.id)} setStart={entry.start} sequence={entry.list} at={entry.at} onMove={movePhoto} saved={collections.some((c) => c.photos.includes(entry.id))} onBack={goBack} onSave={() => setSheet({ photoId: entry.id })} onOpenPhoto={openPhoto} onSearch={searchFor} />

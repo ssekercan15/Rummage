@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import { Animated, Dimensions, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Animated, Dimensions, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
 import { byId, suggestionsFor } from '../library';
 import { NATIVE, SWEEP_IN } from '../motion';
+import { shareFolder } from '../folderLink';
 import { COLORS, FONTS, s, T, useFit } from '../theme';
 
 const plural = (n) => `${n} image${n === 1 ? '' : 's'}`;
@@ -66,9 +67,18 @@ function Fade({ height, toBottom, opacity = 1 }) {
 
 const SCREEN_H = Dimensions.get('window').height;
 
-export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete }) {
+// shared: a folder opened from someone's link. It isn't in My Archive, so instead of Delete it
+// offers Save folder (onSaveCopy), and its suggestions have no "+".
+export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete, shared, onSaveCopy }) {
   const { barShift } = useFit();
   const [confirming, setConfirming] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
+  const [savedCopy, setSavedCopy] = useState(false);
+  useEffect(() => {
+    if (!linkCopied) return undefined;
+    const timer = setTimeout(() => setLinkCopied(false), 1800);
+    return () => clearTimeout(timer);
+  }, [linkCopied]);
   const photos = photosOf(collection);
 
   // Keep Rummaging: worked out once the page has swept in, from the folder as it was opened;
@@ -100,10 +110,8 @@ export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete })
   const years = photos.map((p) => p.year).filter(Boolean);
   const range = years.length ? ` · ${Math.min(...years)}–${Math.max(...years)}` : '';
 
-  const share = () => {
-    const links = photos.map((p) => p.link).filter(Boolean);
-    Share.share({ message: [collection.name, ...links].join('\n') }).catch(() => {});
-  };
+  // Share sends a link to the folder itself (see folderLink.js).
+  const share = () => shareFolder(collection).then((how) => how === 'copied' && setLinkCopied(true)).catch(() => {});
 
   return (
     <View style={[styles.root, { top: 0 - s(barShift) }]}>
@@ -120,7 +128,7 @@ export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete })
         {suggestions.length > 0 && (
           <Animated.View onLayout={(e) => setSectionY(e.nativeEvent.layout.y)} style={{ opacity: sectionOpacity }}>
             <T style={styles.keep}>Keep Rummaging</T>
-            <Masonry photos={suggestions} onPress={onOpenPhoto} onAdd={onAdd} />
+            <Masonry photos={suggestions} onPress={onOpenPhoto} onAdd={shared ? undefined : onAdd} />
           </Animated.View>
         )}
       </Animated.ScrollView>
@@ -130,8 +138,13 @@ export function Collection({ collection, onBack, onOpenPhoto, onAdd, onDelete })
       <View style={styles.bar}>
         <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}><BackIcon /></Pressable>
         <View style={styles.barRight}>
-          <PillButton label="Delete" onPress={() => setConfirming(true)} accessibilityLabel={`Delete the folder ${collection.name}`} />
-          <PillButton label="Share" onPress={share} />
+          {shared ? (
+            <PillButton label={savedCopy ? 'Saved' : 'Save folder'} on={savedCopy} onPress={() => { if (!savedCopy) { onSaveCopy(); setSavedCopy(true); } }}
+              accessibilityLabel={savedCopy ? 'Saved to My Archive' : `Save ${collection.name} to My Archive`} />
+          ) : (
+            <PillButton label="Delete" onPress={() => setConfirming(true)} accessibilityLabel={`Delete the folder ${collection.name}`} />
+          )}
+          <PillButton label={linkCopied ? 'Link copied' : 'Share'} onPress={share} accessibilityLabel={`Share a link to ${collection.name}`} />
         </View>
       </View>
       {/* Deleting asks first; the photos themselves stay in Rummage. */}
