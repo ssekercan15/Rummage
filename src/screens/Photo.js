@@ -1,9 +1,10 @@
 import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { Animated, Dimensions, Linking, PanResponder, Platform, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Animated, Dimensions, Linking, PanResponder, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import * as Clipboard from 'expo-clipboard';
 import { ArchiveImage, BackIcon, Masonry, PillButton } from '../components';
 import { glide, SWEEP_IN, SWEEP_OUT } from '../motion';
 import { byId, imageFor, sameTimePeriod, setFor, similarSubject } from '../library';
+import { preparePhotoShare, sharePhoto } from '../sharePhoto';
 import { citationHtml, citationParts, citationText, rememberedStyle, rememberStyle, STYLES } from '../cite';
 import { EDGE, swipeOf, SwipeClaim, trackStart } from '../swipeBack';
 import { COLORS, FONTS, s, T, useFit } from '../theme';
@@ -129,19 +130,6 @@ async function copyCitation(parts) {
   await Clipboard.setStringAsync(text);
 }
 
-// Share a photo: the phone's share sheet (or the browser's, where it has one) with the title
-// and the archive's page for it. Browsers without one get the link copied instead.
-// Resolves true when the link was copied, so the button can say so.
-async function sharePhoto(photo) {
-  const text = [photo.title, photo.link].filter(Boolean).join('\n');
-  if (Platform.OS === 'web' && !navigator.share) {
-    await Clipboard.setStringAsync(text);
-    return true;
-  }
-  await Share.share(Platform.OS === 'ios' && photo.link ? { message: photo.title, url: photo.link } : { message: text });
-  return false;
-}
-
 // "Cite this image": the citation in Chicago, MLA or APA, with a copy button.
 function Cite({ photo }) {
   const [open, setOpen] = useState(false);
@@ -189,6 +177,11 @@ function Cite({ photo }) {
 export default function Photo({ photo, setStart, sequence, at, saved, onBack, onSave, onOpenPhoto, onSearch, onMove }) {
   const { barShift } = useFit();
   const [linkCopied, setLinkCopied] = useState(null); // photo id whose link was just copied
+  // Get the picture ready to share once the page has slid in, so Share sends it at once.
+  useEffect(() => {
+    const timer = setTimeout(() => preparePhotoShare(photo), SWEEP_IN.duration + 300);
+    return () => clearTimeout(timer);
+  }, [photo]);
   useEffect(() => {
     if (!linkCopied) return undefined;
     const timer = setTimeout(() => setLinkCopied(null), 1800);
@@ -405,7 +398,7 @@ export default function Photo({ photo, setStart, sequence, at, saved, onBack, on
       <View style={styles.bar}>
         <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}><BackIcon /></Pressable>
         <View style={styles.barRight}>
-          <PillButton label={linkCopied === photo.id ? 'Link copied' : 'Share'} onPress={() => sharePhoto(photo).then((copied) => copied && setLinkCopied(photo.id)).catch(() => {})} accessibilityLabel={`Share ${photo.title}`} />
+          <PillButton label={linkCopied === photo.id ? 'Link copied' : 'Share'} onPress={() => sharePhoto(photo).then((how) => how === 'copied' && setLinkCopied(photo.id)).catch(() => {})} accessibilityLabel={`Share ${photo.title}`} />
           {/* Outline until the photo is in a folder, then blue */}
           <PillButton label="Save" on={saved} onPress={onSave} accessibilityLabel={saved ? 'Saved. Change folders' : 'Save to a folder'} />
         </View>
