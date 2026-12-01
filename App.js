@@ -101,14 +101,12 @@ function Rummage({ savedProfile, savedFolders }) {
     setPromptsOn(true);
     setStack([{ name: 'explore' }]);
   };
-  // The Explore tab refreshes home: a new mix (as pull to refresh deals), no search or
-  // filters, back at the top.
+  // The Explore tab refreshes home: no search or filters, back at the top, and a new mix
+  // dealt with the same spinning logo as pulling down (Explore runs it when the count changes).
+  const [refreshSignal, setRefreshSignal] = useState(0);
   const goExplore = () => {
-    const next = buildForYou(profile) ?? shuffledMix(filters.reason);
-    setFeed(next);
-    setFilters(newFilters(filters.reason, next));
-    setPromptsOn(true);
-    setStack([{ name: 'explore' }]);
+    goHome();
+    setRefreshSignal((n) => n + 1);
   };
 
   // A subject tag on a photo opens Explore searching for that subject.
@@ -165,7 +163,7 @@ function Rummage({ savedProfile, savedFolders }) {
     <View style={styles.app}>
       {/* Screens stay mounted under the top one, so going back keeps your scroll position. */}
       <View style={StyleSheet.absoluteFill} pointerEvents={screen.name === 'explore' ? 'auto' : 'none'}>
-        <Explore filters={filters} setFilters={setFilters} promptsOn={promptsOn} setPromptsOn={setPromptsOn} onOpenPhoto={openPhoto} onPickCategory={(label) => updateProfile((p) => recordCategory(p, label))} onOpenProfile={() => setProfileOpen(true)} onHome={goHome} onRefresh={refreshHome} />
+        <Explore filters={filters} setFilters={setFilters} promptsOn={promptsOn} setPromptsOn={setPromptsOn} onOpenPhoto={openPhoto} onPickCategory={(label) => updateProfile((p) => recordCategory(p, label))} onOpenProfile={() => setProfileOpen(true)} onHome={goHome} onRefresh={refreshHome} refreshSignal={refreshSignal} />
       </View>
       {stack.map((entry, depth) => entry.name !== 'explore' && (
         // Any screen opened on top of another can be swiped right to go back.

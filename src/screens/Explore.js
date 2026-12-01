@@ -25,7 +25,8 @@ const REFRESH_MS = 650;
 const RISE = 36;
 const SEARCH_W = 338;
 const SEARCH_SHORT = SEARCH_W - 31 - 10; // profile icon width + a gap
-const PROFILE_DROP = 119 - RISE + (39 - 33) / 2 - 71; // from its own row to centered in the search row
+const PROFILE_TOP = 75; // centred on the Rummage wordmark (its row runs 73–109)
+const PROFILE_DROP = 119 - RISE + (39 - 33) / 2 - PROFILE_TOP; // from its own row to centered in the search row
 const PICKER_WIDTH = 302;
 const PICKER_HEIGHT = 201;
 const KNOB = 27;
@@ -228,7 +229,7 @@ function ColorPanel({ draft, setDraft, onApply }) {
   );
 }
 
-export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, onOpenPhoto, onPickCategory, onOpenProfile, onHome, onRefresh }) {
+export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, onOpenPhoto, onPickCategory, onOpenProfile, onHome, onRefresh, refreshSignal }) {
   const { homeShift } = useFit();
   const [panel, setPanel] = useState(null); // 'color' | 'time' | null
   const [colorDraft, setColorDraft] = useState(null);
@@ -272,6 +273,15 @@ export default function Explore({ filters, setFilters, promptsOn, setPromptsOn, 
   };
   const refreshRef = useRef(refresh);
   useEffect(() => { refreshRef.current = refresh; });
+  // Tapping Explore in the bottom bar: back to the top and refresh, as if pulled down.
+  const handledSignal = useRef(refreshSignal);
+  useEffect(() => {
+    if (refreshSignal === handledSignal.current) return;
+    handledSignal.current = refreshSignal;
+    setPanel(null);
+    listRef.current?.scrollToOffset({ offset: 0, animated: false });
+    refreshRef.current();
+  }, [refreshSignal]);
   // iPhone: the list stretches past its top (negative scroll); that stretch drives the logo.
   useEffect(() => {
     if (Platform.OS !== 'ios') return undefined;
@@ -494,7 +504,7 @@ const styles = StyleSheet.create({
   pullMark: { position: 'absolute', top: s(217 - 12), left: 0, right: 0, alignItems: 'center' },
   brandRow: { flexDirection: 'row', alignItems: 'center', gap: s(13) },
   brandText: { fontSize: s(32), lineHeight: s(36), fontFamily: FONTS.serifBold },
-  profile: { position: 'absolute', left: s(337), top: s(71) },
+  profile: { position: 'absolute', left: s(337), top: s(PROFILE_TOP) },
   scrim: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 },
   searchBox: { position: 'absolute', left: s(29), top: s(119), height: s(39), borderWidth: 0.5, borderColor: COLORS.paper, borderRadius: s(31), paddingLeft: s(15), paddingRight: s(4), justifyContent: 'center', backgroundColor: COLORS.ink },
   // Web only: drop the browser's blue focus ring; the pill border already frames the field.
