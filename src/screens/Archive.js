@@ -31,10 +31,10 @@ export function Collections({ collections, onOpen, onNew }) {
   return (
     <View style={[styles.root, { top: 0 - s(homeShift) }]}>
       <View style={styles.pageHead}>
-        <T style={styles.pageTitle}>Archive</T>
-        <PillButton label="+ New" onPress={onNew} accessibilityLabel="New collection" />
+        <T style={styles.pageTitle}>My Archive</T>
+        <PillButton label="+ New" onPress={onNew} accessibilityLabel="New folder" />
       </View>
-      <T style={styles.summary}>{collections.length} collection{collections.length === 1 ? '' : 's'} · {plural(total)}</T>
+      <T style={styles.summary}>{collections.length} folder{collections.length === 1 ? '' : 's'} · {plural(total)}</T>
       <ScrollView style={styles.cardScroll} contentContainerStyle={styles.cards} showsVerticalScrollIndicator={false}>
         {collections.map((c, i) => <Card key={c.name} collection={c} onPress={() => onOpen(i)} />)}
         {collections.length === 0 && (

@@ -33,6 +33,18 @@ function Rummage({ savedProfile, savedFolders }) {
   // Folders come back from the device; a new user starts with an empty Archive.
   const [collections, setCollections] = useState(() => savedFolders ?? []);
   useEffect(() => { saveFolders(collections); }, [collections]);
+  // Fetch folder photos in the background, so My Archive's thumbnails are ready when it
+  // opens instead of starting from grey (some archives take seconds per image).
+  // Covers first, then the rest of each folder; each address only once per launch.
+  const fetched = useRef(new Set());
+  useEffect(() => {
+    const urlsOf = (ids) => ids.map((id) => byId.get(id)?.file).filter((f) => f && /^https?:/.test(f) && !fetched.current.has(f));
+    const covers = urlsOf(collections.flatMap((c) => c.photos.slice(0, 3)));
+    const rest = urlsOf(collections.flatMap((c) => c.photos.slice(3)));
+    [...covers, ...rest].forEach((f) => fetched.current.add(f));
+    if (covers.length) Image.prefetch(covers, 'memory-disk').catch(() => {});
+    if (rest.length) Image.prefetch(rest, 'memory-disk').catch(() => {});
+  }, [collections]);
   const [profile, setProfile] = useState(savedProfile);
   // Worked out once per launch, so the grid doesn't reshuffle while someone is browsing.
   const launchFeed = useMemo(() => buildForYou(savedProfile), [savedProfile]);
