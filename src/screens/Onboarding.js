@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Animated, Easing, Pressable, StyleSheet, View } from 'react-native';
+import { Animated, Easing, PanResponder, Pressable, StyleSheet, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { Mark } from '../components';
 import { onboardingImage } from '../library';
@@ -22,9 +22,10 @@ const INTRO = [
   { body: 'Search and filter by what you\u2019re looking for, narrowing the archives to the images you need.', top: 229, width: 271 },
 ];
 const STAGE_MS = 3400; // each line shows this long, unless tapped on sooner
-const STREAM = ['radiolaria', 'cat', 'peel', 'ib', 'baseball', 'deer']; // in the frames' order
-const CROSS_MS = 9000; // one photo's trip from the left edge to the right
-const GAP_MS = 2000; // between photos setting off (about 105pt apart, as in the frames)
+// The frames' six photos in their order, then more from the library to keep the stream full.
+const STREAM = ['radiolaria', 'cat', 'peel', 'ib', 'baseball', 'deer', 'plant', 'saint', 'falls', 'jewel', 'herbal', 'street', 'enamel', 'stack'];
+const CROSS_MS = 5200; // one photo's trip from the left edge to the right
+const GAP_MS = 1150; // between photos setting off (about 105pt apart, as in the frames)
 const PHOTO_W = 108; // at the crest; smaller at the ends
 const PHOTO_H = PHOTO_W * (450 / 330);
 // The arc, traced from the photos' places across the frames: centre x, centre y and width.
@@ -32,6 +33,31 @@ const ARC = [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1];
 const arcX = (u) => -40 + 470 * u;
 const arcY = (u) => 482 + 168 * (2 * u - 1) ** 2;
 const arcW = (u) => 60 + 48 * (1 - (2 * u - 1) ** 2);
+
+// Positions come straight from the Onboarding 7, 8 and 9 frames: [x, y, width, height].
+const TOUR = [
+  {
+    year: '1969', tilt: '12deg', color: COLORS.blue, yearColor: '#fff', disc: [45, 370],
+    cap: 'Photo from Apollo 11 mission', capY: 625,
+    front: 'park',
+    park: [73, 391, 247, 230], cyan: [296, 400, 271, 212], tree: [460, 406, 172, 207],
+  },
+  {
+    year: '1906', tilt: '-7deg', color: COLORS.tan, yearColor: '#fff', disc: [298, 365],
+    cap: 'East side of Washington Street, north of Kingsbury Street', capY: 629,
+    front: 'cyan',
+    park: [-167, 391, 247, 230], cyan: [50, 395, 294, 230], tree: [307, 406, 172, 207],
+  },
+  {
+    year: '1910', tilt: '10deg', color: COLORS.oxblood, yearColor: '#fff', disc: [80, 349],
+    cap: 'At the Saliuktin Mines. On the Outskirts of Samarkand', capY: 675,
+    front: 'tree',
+    park: [-420, 391, 247, 230], cyan: [-227, 395, 294, 230], tree: [75, 395, 229, 276],
+  },
+];
+const STEPS = [0, 1, 2];
+// The → on the first two frames: [x, y] of its 37pt box.
+const ARROW = [[308, 490], [320, 491]];
 
 function Splash({ onDone, shift }) {
   const [rise] = useState(() => new Animated.Value(0));
@@ -155,13 +181,83 @@ function Reasons({ onDone, shift }) {
   );
 }
 
-// Logo → intro → "what brought you to Rummage?" → home. Returning users see only the logo.
+// Logo → intro → "what brought you to Rummage?" → the photo tour → home. Returning users see only the logo.
+function TourPhoto({ name, pos, step }) {
+  const at = (i) => pos.interpolate({ inputRange: STEPS, outputRange: TOUR.map((t) => s(t[name][i])) });
+  return (
+    <Animated.Image
+      source={onboardingImage(`onb-${name}`)}
+      resizeMode="cover"
+      style={{ position: 'absolute', left: at(0), top: at(1), width: at(2), height: at(3), zIndex: TOUR[step].front === name ? 2 : 1 }}
+    />
+  );
+}
+
+function Tour({ onDone, shift }) {
+  const [step, setStep] = useState(0);
+  const [pos] = useState(() => new Animated.Value(0));
+  const stepRef = useRef(0);
+
+  const go = (next) => {
+    if (next < 0 || next >= TOUR.length) return;
+    stepRef.current = next;
+    setStep(next);
+    Animated.timing(pos, { toValue: next, duration: 550, easing: Easing.out(Easing.cubic), useNativeDriver: false }).start();
+  };
+
+  // Swipe left or right between photos too.
+  const turn = useRef(null);
+  useEffect(() => { turn.current = (by) => go(stepRef.current + by); });
+  // The ref is read only when a swipe ends, never while drawing.
+  // eslint-disable-next-line react-hooks/refs
+  const [swipe] = useState(() => PanResponder.create({
+    onMoveShouldSetPanResponder: (_, g) => Math.abs(g.dx) > 12 && Math.abs(g.dx) > Math.abs(g.dy),
+    onPanResponderRelease: (_, g) => {
+      if (g.dx < -40) turn.current(1);
+      if (g.dx > 40) turn.current(-1);
+    },
+  }));
+
+  const t = TOUR[step];
+  const discAt = (i) => pos.interpolate({ inputRange: STEPS, outputRange: TOUR.map((x) => s(x.disc[i])) });
+
+  return (
+    <View style={styles.tourRoot} {...swipe.panHandlers}>
+      <Pressable style={[styles.fill, { top: 0 - s(shift) }]} onPress={() => go(step + 1)} accessibilityLabel="Next">
+        <T style={styles.curious}>Curious to{'\n'}dig deeper?</T>
+        <TourPhoto name="park" pos={pos} step={step} />
+        <TourPhoto name="cyan" pos={pos} step={step} />
+        <TourPhoto name="tree" pos={pos} step={step} />
+        <Animated.View style={[styles.disc, { left: discAt(0), top: discAt(1), backgroundColor: t.color }]}>
+          <T style={[styles.discText, { color: t.yearColor, transform: [{ rotate: t.tilt }] }]}>{t.year}</T>
+        </Animated.View>
+        <T style={[styles.cap, { top: s(t.capY) }]} numberOfLines={1}>{t.cap}</T>
+      </Pressable>
+      {step === TOUR.length - 1 && (
+        <Pressable onPress={onDone} accessibilityRole="button" style={[styles.next, { top: s(712 - shift) }]}>
+          <T style={styles.nextText}>Explore</T>
+        </Pressable>
+      )}
+      {step < TOUR.length - 1 && (
+        <Pressable onPress={() => go(step + 1)} accessibilityRole="button" accessibilityLabel="Next" hitSlop={s(8)}
+          style={[styles.arrow, { left: s(ARROW[step][0]), top: s(ARROW[step][1] - shift) }]}>
+          <Svg width={s(37)} height={s(37)} viewBox="0 0 37 37" fill="none">
+            <Path d="M7 18.5h21M21 11.5l7 7-7 7" stroke={COLORS.paper} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+          </Svg>
+        </Pressable>
+      )}
+    </View>
+  );
+}
+
 export default function Onboarding({ returning, onDone }) {
   const [stage, setStage] = useState('splash');
+  const [reason, setReason] = useState(null);
   const { shift } = useFit();
   if (stage === 'splash') return <Splash shift={shift} onDone={() => (returning ? onDone() : setStage('intro'))} />;
   if (stage === 'intro') return <Intro shift={shift} onDone={() => setStage('reasons')} />;
-  return <Reasons shift={shift} onDone={onDone} />;
+  if (stage === 'reasons') return <Reasons shift={shift} onDone={(i) => { setReason(i); setStage('tour'); }} />;
+  return <Tour shift={shift} onDone={() => onDone(reason)} />;
 }
 
 const styles = StyleSheet.create({
@@ -178,4 +274,12 @@ const styles = StyleSheet.create({
   boxOn: { backgroundColor: COLORS.blue, borderColor: COLORS.blue },
   skip: { position: 'absolute', left: 0, right: 0, top: s(678), flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: s(5) },
   skipText: { fontFamily: FONTS.sans, fontSize: s(15) },
+  tourRoot: { flex: 1, overflow: 'hidden' },
+  curious: { position: 'absolute', left: 0, right: 0, top: s(188), textAlign: 'center', color: COLORS.blue, fontSize: s(40), lineHeight: s(48), fontFamily: FONTS.serifBold },
+  disc: { position: 'absolute', width: s(72), height: s(72), borderRadius: s(36), alignItems: 'center', justifyContent: 'center', zIndex: 3 },
+  discText: { fontSize: s(28) },
+  cap: { position: 'absolute', left: s(20), right: s(20), textAlign: 'center', fontFamily: FONTS.sans, fontSize: s(9) },
+  next: { position: 'absolute', left: s(105), width: s(180), height: s(69), borderRadius: s(42), borderWidth: 1, borderColor: COLORS.paper, backgroundColor: COLORS.blue, alignItems: 'center', justifyContent: 'center' },
+  nextText: { fontFamily: FONTS.serifItalic, fontSize: s(32) },
+  arrow: { position: 'absolute', width: s(37), height: s(37), zIndex: 4 },
 });
